@@ -619,13 +619,11 @@
   ],
   "totalBackfillTasks": 616,
   "remainingBackfillTasks": 0,
-  "lastAttempt": "2026-11-30T07:05:09+09:00",
-  "lastSuccess": "2026-11-30T07:05:09+09:00",
+  "lastAttempt": "2026-11-30T22:12:57+09:00",
+  "lastSuccess": "2026-11-30T22:12:57+09:00",
   "articleCount": 12000,
-  "newArticles": 43,
-  "errors": [
-    "direct-3: ParseError"
-  ],
+  "newArticles": 204,
+  "errors": [],
   "ai": {
     "ai": 0,
     "reason": "무료 AI 키 미설정 — 모든 기사에 규칙 기반 기초 기술 설명 적용"
