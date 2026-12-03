@@ -675,10 +675,10 @@
   ],
   "totalBackfillTasks": 672,
   "remainingBackfillTasks": 0,
-  "lastAttempt": "2026-12-02T15:42:50+09:00",
-  "lastSuccess": "2026-12-02T15:42:50+09:00",
+  "lastAttempt": "2026-12-03T20:06:05+09:00",
+  "lastSuccess": "2026-12-03T20:06:05+09:00",
   "articleCount": 12000,
-  "newArticles": 288,
+  "newArticles": 343,
   "errors": [
     "direct-3: ParseError"
   ],
