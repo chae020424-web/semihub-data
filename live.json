@@ -1,13 +1,314 @@
 {
   "status": "partial",
-  "lastSuccess": "2026-12-05T02:53:34+09:00",
+  "lastSuccess": "2026-12-05T11:53:23+09:00",
   "news": [
+    {
+      "title": "트럼프, TSMC 美공장 기공식서 \"반도체 지배해야 미래 지배\" - 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pUDh4MXJfWThacDZmLUlwWlZIVEFMcExJLWRYYXJMaVhmSEFwRnBwN3RPU2FJQVhwUjV6bXFyNVA4bm92empLa1ROeDFsS0dtNVVYWWZ3VXhWRlJNT3RLZTZGeHBQMUE?oc=5",
+      "date": "2026-12-05 11:45",
+      "company": "TSMC",
+      "source": "연합뉴스TV"
+    },
+    {
+      "title": "김영훈 노동장관, 첫 '임단협' 이어 '상생협약 체결'한 리노공업 방문 - BBS 불교방송",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WblBkeE5FTk0ybFgyZ3dvaDVCOENrQ3NnLUoycHZmRi1xVHl0WTRHRUh2VHBwNGxfZjlMS0oyTHNxX3hhM0Zlb3Z3cWlrRXU1YkNScnpOaUpLcy04RnQxUzhhLUo4Yll1R2Fz?oc=5",
+      "date": "2026-12-05 11:13",
+      "company": "리노공업",
+      "source": "BBS 불교방송"
+    },
+    {
+      "title": "트럼프, TSMC 미 공장 기공식서 \"반도체 지배해야 미래 지배\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13OWhRSTN4QW9TRTdPeW83NnM2VXpnbnI5dExiMnQ5b0k3RlJsYkpZaVFZRnAtbW5vNDN1TFN5cU02VWlqbDhiVTVneEI1VXJFUTJqam5hRzdmdFUzV18xU2tVVlRmSlB2aVA2a2w2cHBUOU5sNDhaZQ?oc=5",
+      "date": "2026-12-05 10:30",
+      "company": "TSMC",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "트럼프·TSMC 회장 “美 투자 3650억달러”…회사 공식자료는 2650억달러 - OBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53ZThONlZqRzlaSHR3el93WEpJbXd2N29tNEJnM1V3UGwwR3FiS3lzMk5EdXhjcTFfZHl4YnJWWUgxNjJrb210YXVPRXBQS1k1R2hJUDUtMEZIaGdOSndsSlRTVG1MMl8tbXc?oc=5",
+      "date": "2026-12-05 10:21",
+      "company": "TSMC",
+      "source": "OBC 뉴스"
+    },
+    {
+      "title": "트럼프 “반도체 지배하는 자가 미래 지배”…TSMC 애리조나 1.4나노 공장 ‘첫 삽’ - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9INDZwR21yTnM1R3V5V3FnUnJkckQ3TDBXcVRjY3NldWJDbVc0T3VIemN6dk5yWWx5R3hxLVdEenM5am9LdjV1akE2dXN1dw?oc=5",
+      "date": "2026-12-05 10:08",
+      "company": "TSMC",
+      "source": "매일경제"
+    },
+    {
+      "title": "네덜란드, ASML 유지보수 허용 양보에도 미국안 거부 - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12TUdBUEVYNkNHWEpITi1VVFA0MHRoVmU5RnRyVEIxUFFJQmU5RW5lSnZjODhjVXFpb1VBNEhrNTBFUE5BNms4Q255OHd3QUpjNU1B?oc=5",
+      "date": "2026-12-05 10:01",
+      "company": "ASML",
+      "source": "شبكة تواصل الإخبارية"
+    },
+    {
+      "title": "TSMC, 미 애리조나주 반도체 생산 거점 확장 기공식 - 워크투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfeGFKUVFuRzFQa3lvMzVhdXU5UVY1WjZiUTZTV0ZaemZkSHhhNUVIQXI5Wi1WVWRaTV9ibGpHZEtYRWFSOHdkbHA4YW9ac0JubTd2TTYwU3dTNV9wWlV4d3JlaW5XU2ItNE82Vg?oc=5",
+      "date": "2026-12-05 09:56",
+      "company": "TSMC",
+      "source": "워크투데이"
+    },
+    {
+      "title": "트럼프 \"TSMC 애리조나 투자 3650억 달러로 확대\" - 토큰포스트",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSRlZOeDhrWW1fYUNkLWU1dl80bHdTVXhqWWZYR3pTV0F6NzBrUzVYU0p5LXo5c0YzS1dVNnRWMDdzUkhjeGlsU0NXUnFLZ2M1U1hKU2hXTUVXMUY2X3pCN3ZKZGFuQdIBZkFVX3lxTFBSRlZOeDhrWW1fYUNkLWU1dl80bHdTVXhqWWZYR3pTV0F6NzBrUzVYU0p5LXo5c0YzS1dVNnRWMDdzUkhjeGlsU0NXUnFLZ2M1U1hKU2hXTUVXMUY2X3pCN3ZKZGFuQQ?oc=5",
+      "date": "2026-12-05 09:53",
+      "company": "TSMC",
+      "source": "토큰포스트"
+    },
+    {
+      "title": "[속보] 마이크론 4.47%·AMD 8.01% 급락…미국 기술주 줄줄이 하락 - CBC뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aVEtpR0dPRWtjdm91WFN2ZEl1Z1E5ZW5ZVkloZjRmQ3BzQzZYYkpmYkhIOWRjLVozQm5XMk01OUVsU1FfMlpoNFVhRXRFTldhYkJmZ2RtWmpyakZJX00zWTZFR2NSa19x?oc=5",
+      "date": "2026-12-05 09:51",
+      "company": "AMD",
+      "source": "CBC뉴스"
+    },
+    {
+      "title": "TSMC 공장 기공식서 첫 삽 뜨는 트럼프 대통령 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yaU44N3Bxd0hiV29YcWdoSU14VTFpSW1JelMyQlR1ZHBrRENHSm5Kd0tTWXNhb1hlcHU2X2I4blVuS19iZ2tMY25GWVkzVWFScWlWbzBxRWl6eU8wZnczeA?oc=5",
+      "date": "2026-12-05 09:47",
+      "company": "TSMC",
+      "source": "뉴시스"
+    },
+    {
+      "title": "TSMC CEO와 함께 공장 기공식 첫 삽 뜨는 트럼프 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WME9EVXc4ZTZ6cmg2QkgxYUdqaXRNRDNwM3hXd1BaZFVzel9BZ2o4ZEYwaWkxVDFMM0pYbkFiaTVnZ1RBU0ZCaXZzUFZTcXFXTkNKWFlqcThJRUoxWXZ3ZzRSdXUwdw?oc=5",
+      "date": "2026-12-05 09:47",
+      "company": "TSMC",
+      "source": "뉴시스"
+    },
+    {
+      "title": "\"네덜란드, ASML 중국수출 규제 완화안도 거부…폐기 입장\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00UW5CWXRvTUhSUUwtQldubE5YZ3UwQ1U0OWlBTWVWVWg2TzFxVWQ0TnVlNWM3VklzVEFQaTBwb0NVRWN4ODd2OW9xZGpHWngwWXdCYW9vWmktUXPSAWBBVV95cUxQSDNsZjNtemRHR0NHWkdRNk5Ub1hqVzYwWllqMkprMXdSTi1lV3lsTG5tNDh4bldtS2htWEVyRkoweEs1VjhXLVpKOENNUjk2bUROMTNuSjY2UEJNQzg5N0g?oc=5",
+      "date": "2026-12-05 09:34",
+      "company": "ASML",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "SK하이닉스 손자회사 솔리다임, 59조원 미국 투자 철회 - 스페셜경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IcG54eFVOc3QzN1Z1NHM1cmFQN0IydmhGMGJwZUVGbW5uWEs3cndXYmRETU9OTjVLMVJVbGlNMnR3RUZiQ3RGcG14OE42TlY4LXhoSC1KMTVPemxoRG5kTVFlX0V0d2s1SVNsTg?oc=5",
+      "date": "2026-12-05 09:28",
+      "company": "SK하이닉스",
+      "source": "스페셜경제"
+    },
+    {
+      "title": "“SK하이닉스 솔리다임, 59조 원 美 반도체 공장 계획 철회” - 채널A",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fTnVZMzJiWE1vNTZ0TWJLOHRNbFZYMUgxZXdYUld6a0ZoWkpwMEJvYkxpYmxXWENrbVhrOVgzOUdqYnBWMGU4RU1uWHBEZ2ZjamczVWVkTGl5UEc5R3fSAWNBVV95cUxNbHVHTVBGNEkxNGtGa2REU1hNRkxOaW5iOUVHZ0xmQmdFZDNhWFpyQnFCMGI3dXl1WFNaYWdraS02ZHBIbkkwaWVsMkNORE01QU4xT2YzSG52Y0c1cTN0N095OGs?oc=5",
+      "date": "2026-12-05 09:12",
+      "company": "SK하이닉스",
+      "source": "채널A"
+    },
+    {
+      "title": "뉴욕증시, 엔비디아 공시 지연 우려에 기술주 하락 - 스페셜경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00THdxa2dZQy1nUzVjYU55cnlyWGY5UGdnRlNXT2ZkYU10RmV0b2dLZEMxdGktczg1aWY0U25RZjFWYURZUDdqR0VpS0pLUG9yOVVIUHQ5Q1JBWEotb2l1aEVoS1FGOTN6bHB4bQ?oc=5",
+      "date": "2026-12-05 08:51",
+      "company": "",
+      "source": "스페셜경제"
+    },
+    {
+      "title": "오픈AI 성장 둔화 우려에 AI 인프라주 급락… 반도체도 휘청 - 천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zN3N2OHdUc2JaS1hrTXNjU1lqTzhKbDZJWkIzZ3RmRlM3QW5wWnBtT3lYeTlzRElFMDJzbVNtYTNTbVNYaXFGekllUzhSRVpQbFBoUy10RGlSUWJRMkQwVThycDhCUUxrQlE?oc=5",
+      "date": "2026-12-05 08:37",
+      "company": "",
+      "source": "천지일보"
+    },
+    {
+      "title": "TSMC, 美 반도체 생산에 1000억달러 추가 투입…총투자 3650억달러 - 블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00TTZsalVpVmhkYlQyc0xXWW9sNERONGxtemZnSnhyQ1BiV1Rsa3pXWmd3SGNqa0tkZWU0NE9rNlZleE8tNzV1SjhaX3JWdDZi?oc=5",
+      "date": "2026-12-05 08:31",
+      "company": "TSMC",
+      "source": "블루밍비트"
+    },
+    {
+      "title": "'넥스트 ASML' 키울 자본이 없다...유럽중앙은행서 나온 자성론 - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EQnBGZlRGd3FULXJHVTl3YVZNckVDTnBIelh5WDIyWF9tazNDcUVCb3Raa25PaEV2WXRuLXhSSTZseExlZW93QW1rd3IzeTlzS1JEWWF3?oc=5",
+      "date": "2026-12-05 08:30",
+      "company": "ASML",
+      "source": "지디넷코리아"
+    },
+    {
+      "title": "트럼프 \"반도체 지배해야 미래 지배\"...젠슨 황 초대받지 못해 - YTN",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82SU5ETXVtbzdXbjFsb0dZTjhPd3lkMU03YllIaGVsTFp4Q0lIblBDcTQwbElDMkVRa0xwZGVtTmVkdUlINlF3MFlxYUlGTkQwRDdwSXhGRGt6cEMwWTFtTEdwd05PUVNJclBEMEdXeUpsYll6VkE?oc=5",
+      "date": "2026-12-05 08:19",
+      "company": "",
+      "source": "YTN"
+    },
+    {
+      "title": "美 필라델피아 반도체지수 6.4% 급락…엔비디아·AMD 동반 약세 - 싱글리스트",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9obENGSTR6REVydkZHUF9XS0gzQ3Z2YS0tbWNJODZDYTNYdmJneG9mcDNaYUdvUGY4Sms5RXFMNXJLZVowUW9ZdGFXbGpUaHVCSjlldTc4a3pFNkFTekJYaWotTXdUQQ?oc=5",
+      "date": "2026-12-05 08:12",
+      "company": "AMD",
+      "source": "싱글리스트"
+    },
+    {
+      "title": "[美특징주]트럼프, TSMC 반도체 착공식 참석…기대했던 젠슨황과 회동은 없을 듯 - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOajRyOVJMa0pWbzVqMGZQLXA0ZEY5R092MFFMenZ0Vy1ibF9XcFdWVG0wS1JNNE1nWXhJVDVpQUx0VGstamljRjNPc1g5SkhiQUN5WTRla1pMbWE1VXhhQUsyYVhlenhGTHZZTGZkT3U0VE1CUnFjR3NIckxvNHotdQ?oc=5",
+      "date": "2026-12-05 08:01",
+      "company": "TSMC",
+      "source": "이데일리"
+    },
+    {
+      "title": "미국 공장 기공식 TSMC, 1000억달러 추가 대미투자 3650억달러로 확대 - 아시아투데이",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZHhjREhuQlN2QjZDU1NwLVJ4VVBrZ0ZPOWxZM0dQdktUbGNVRGpWckRTWjNFcER6amRrZVlMNVlocFdjQURyRFhKVUNzcmVqbFF1TGxaWkFDcnFOdFJaTWp3Y1RyeldCdUNRbFktMjN4c1c3dGZmWF9Ed19MbF9MaXFCU25PWmdFZnJxbmJkX2tBZmNiNlRXM0toY1o?oc=5",
+      "date": "2026-12-05 07:59",
+      "company": "TSMC",
+      "source": "아시아투데이"
+    },
+    {
+      "title": "트럼프 “반도체 지배하는 자가 미래 지배”…TSMC 美 공장 기공식서 연설 - 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UUWI4NVdOYWZuRnJGVEwwUEM2cDZPZnVjZDQzY2tiRG0xTW03WGhlRnV2REY1NVVPT2pjZFN0c2NLSlRvaE1nT1UzUncxaFp1YUllSw?oc=5",
+      "date": "2026-12-05 07:56",
+      "company": "TSMC",
+      "source": "이투데이"
+    },
+    {
+      "title": "트럼프, 젠슨 황에 변심했나…반도체 행사서 제외 - bnt뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkUWVpa0tjN2xJMU5VV3JEUHFHZmV6cDJlOXljdW10c1ZfdDFCeVUza21oR0tsdUhwV3p3MV8tREs0QTkza3R4dm1OT3ExQ09wNk04X1Z4ZzlNMmxsc1lrY0RPZUs?oc=5",
+      "date": "2026-12-05 07:42",
+      "company": "",
+      "source": "bnt뉴스"
+    },
+    {
+      "title": "트럼프, TSMC 미국 공장 기공식서 “반도체 지배해야 미래 지배” - KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IOGM0QVZoVFA4eEx1ZWYyeU1tbnJJWVVxNDZ6aE1kbGJ2R09jbTQwWFZSUzVZb0RZNnJOcTZRdlBJS19SOVo0bEJ0ZXNiaHM2UjNNWHk5Nk8wVzA?oc=5",
+      "date": "2026-12-05 07:36",
+      "company": "TSMC",
+      "source": "KBS 뉴스"
+    },
+    {
+      "title": "트럼프 “반도체 지배하는 나라가 미래 지배한다” - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aWmdTRHE3ZUFBNF9fMUJqajhGaUc5ZDBlbnRvOWRtQ0QtMTZWNWFsVXlsMkZod3JVZHYyMEhyRk5QRF90RmFLQ3owMmFMUllaZlNB?oc=5",
+      "date": "2026-12-05 07:36",
+      "company": "",
+      "source": "شبكة تواصل الإخبارية"
+    },
+    {
+      "title": "텍사스 인스트루먼트, 4%대 하락 마감 - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lTmZmbkpKZ1R5TW9jNU1RcnFFWnFLeURxY0h3RzFRcGRIeFJBeW9wSlRiTnJXTUNsWXVMeXduanhDNElRVWtqSU1LX3VneUdNTllJ?oc=5",
+      "date": "2026-12-05 07:11",
+      "company": "",
+      "source": "شبكة تواصل الإخبارية"
+    },
+    {
+      "title": "KLA, 반도체 장비주 동반 약세 흐름 속에 5%대 하락 - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9udXpNQmZfS19hZDdQTG5vODNKa29ZV1FsNDJ2aWNsdEZhTENQUElBcXowc3R6N0lILUFjZjVHU3NTZ1VHWXBnNXVXQXhFOW9HeHdr?oc=5",
+      "date": "2026-12-05 07:01",
+      "company": "KLA",
+      "source": "شبكة تواصل الإخبارية"
+    },
+    {
+      "title": "트럼프, TSMC 美공장 기공식서 \"반도체 지배해야 미래 지배\" - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZSFNXeTREcHlQS3pUTUs3NkVRZGFZTHhlLXVnNnhsb0ZzN3QzVTc0RlVQVlIzTDllMElhRWI5UEFxeXhSaGg3dU1TQ0tXYV8xeUE?oc=5",
+      "date": "2026-12-05 06:59",
+      "company": "TSMC",
+      "source": "매일경제 마켓"
+    },
+    {
+      "title": "TSMC, 뉴욕 증시 하락세 속 4.63% 하락 마감 - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lblJIYmZkcjhDV2Z3dW5TZi16cUdaak1yVDBrRzVMT3pMSFNSNUxsZUdjdzA4U2NZRHA1QVhSMHdCYk1CVC1rUWtiNkstZXBFRDFV?oc=5",
+      "date": "2026-12-05 06:59",
+      "company": "TSMC",
+      "source": "شبكة تواصل الإخبارية"
+    },
+    {
+      "title": "SK하이닉스, 美 60조원 낸드공장 계획 철회…반도체 투자전략 변수로 - 뉴시안",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DcVh4blhvS1EtQXNIT3ZDb1JpeENYU1FYaGdTb2JELUhXemtILUVXZm11TXM3R0xpSWhWbEJiUHNPYXdHNTBRUFNRZVlSRnQ1VTllTE5BNVh6RFdkaHNDMjNObkZmaHMxQkVrQg?oc=5",
+      "date": "2026-12-05 06:54",
+      "company": "SK하이닉스",
+      "source": "뉴시안"
+    },
+    {
+      "title": "엔비디아·브로드컴·AMD 동반 급락…뉴욕증시 AI 반도체 매도세 확산 - 제민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fRktLOFo2YXdKdTRUYXMyZFRhbml5YTNaY0d5Qm4wUzJXRFFIWTY2NXEtdW1MaWtTUjJXeGktZDg5Tmh2RVpLSklpeFlLTXQwU1BYMzNLOXFKMW0zUE0xQmNfamFoZjA?oc=5",
+      "date": "2026-12-05 06:40",
+      "company": "AMD",
+      "source": "제민일보"
+    },
+    {
+      "title": "TSMC \"美애리조나 반도체 공장에 1000억달러 추가 투자\" - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1QlAxNjZnY0E2ejlHWWRVaXMwLUF1dnpiT0hpNjdKV1E5NmRKOFphSjZQc1hFU0JlQUR4R3Fqd25fUWFURm9fMWQ2UXcydEJQcUFpME8xb1U5Rnp4NDUwbNIBeEFVX3lxTFBjc3pJdloyZTU3el9ieUNmaDFQUElfcHVKVE5uX216Y2RyT29yN25ReU5HU1ZmUTZUREUwZnJ5d0t3YmlYOFo5RHJTQWVSYUtBbm1HRElKOEt4YzRJWVpxY3dYVDJlRVpZZEdGUTFzVDBWLU5HeVRzcg?oc=5",
+      "date": "2026-12-05 06:25",
+      "company": "TSMC",
+      "source": "뉴시스"
+    },
+    {
+      "title": "AMD, AI 관련주 동반 약세 흐름 속 8%대 하락 - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wdmYwc2ZMQzhtRnl1QklwNzhFSGJKUlV0MjMwN0hIYk84NnRGRkRHTkNjbl9HV1o5NFBNSUd3X1d6LUh1aTJ2ZW9VeXd5MElJV0lv?oc=5",
+      "date": "2026-12-05 06:23",
+      "company": "AMD",
+      "source": "شبكة تواصل الإخبارية"
+    },
+    {
+      "title": "암 홀딩스, 10% 넘는 하락세로 거래 마감 - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mN0dHbVdmdHhJUGR5NEhhbmRGUXNDeDU1NmkwWEd6UnpES1FjNWdaTW5YOTBCd3JHdndBeTFtNEY3NWlvaThuUlJtTzd4bjByMUlR?oc=5",
+      "date": "2026-12-05 06:07",
+      "company": "",
+      "source": "شبكة تواصل الإخبارية"
+    },
+    {
+      "title": "TSMC, 애리조나에 1000억달러 추가 투자…첨단 2나노 美 현지화 - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5maEhEMk81RkJBUXN5bHVzVGh3NElMRFJJWC11cXR2NHVhaXJYSjBNMnJ3SkViNUF4UjlqQWtsZTF4V3I4Y05HeVdyOFJpdjlHd2RnR0J0aG5Odw?oc=5",
+      "date": "2026-12-05 05:51",
+      "company": "TSMC",
+      "source": "파이낸셜뉴스"
+    },
+    {
+      "title": "TSMC, 美에 132조 추가 투자…삼성 '긴장' SK하이닉스 '기대' - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbTlETmZaRmZyQ2U2OF92NE1SUE4zZEVaSmc2SkRkYjdkRTgtYzg2ZUFFSXNOdTMwOVhCVXdrR0x6cTR4bUNmRE82eEdNMGUxcUtYM1BOdElEbU01SV9XY1RqSzJUVU5YbkVVcUdwaDRxYkZ4T0hqcXNYNUFzZ2R3QQ?oc=5",
+      "date": "2026-12-05 05:48",
+      "company": "SK하이닉스",
+      "source": "이데일리"
+    },
+    {
+      "title": "트럼프 TSMC, 텍사스에도 반도체 공장 하나 지을 듯 - SBS Biz",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mNU9hWGZhX2ExSWlXVkt1RkZ0ZHlGNzJ5Z0dlMVIxWUdLZ1EzZEstOTZrNUl1b2t6ak5YRWFuenN5S0JNTFpDcDgyUEdfQ0hHUmFF0gFYQVVfeXFMTU1zMW8yd1lVODBTNGltWTZMcHJEb25ucldra3llelNxWUlsczdnRlVVSVpNZ1dGODZqRERsOFpCOUNDTXRPWHFnc05ucGdlYzdFVi13VEpCZA?oc=5",
+      "date": "2026-12-05 05:28",
+      "company": "TSMC",
+      "source": "SBS Biz"
+    },
+    {
+      "title": "EU, ASML·지멘스 등 8개사와 칩·산업 AI 프로젝트 8건 추진…자금 출처는 미공개 - 위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRcUZ2bjUzaDE3Q2tNZ3p0SjIwQkU1UTZoNG9KdGJXcjNTcU5ya1Z3VkRXSWxqOUJNcGFyb2hia1hiZS1yZWxaZnZfLWhMNm1CMTduQkhB?oc=5",
+      "date": "2026-12-05 05:23",
+      "company": "ASML",
+      "source": "위키트리"
+    },
+    {
+      "title": "엔비디아 논란에도…트럼프, TSMC 착공식서 美 반도체 띄운다｜Global Money Club - 중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDY3ZuTUVMZEtFamswVVpvYnhGXzFEdkhyOVlySk5aRXRVOEN6N2t2bDBYQU11VmtOb1FickQ1MnhYVmtfQTlTc2pQNGZ6QldKZ29FNU14RS10X1U?oc=5",
+      "date": "2026-12-05 03:44",
+      "company": "TSMC",
+      "source": "중앙일보"
+    },
+    {
+      "title": "ST, AI 서버·산업·자동차용 전력 변환에 최적화된 80V MOSFET 출시 - 올포칩",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LemgwOVhhdDZYS1AtVDU1SlU4LWMzd2xSYnRZSkVPM3NMNFExN2VxVmcwT2tsX2xEOHBkb0VsYzlCWWZ2RGNPOGE3U0tkUGVnbGpvWlE1YnFrTHV2WWlPbw?oc=5",
+      "date": "2026-12-05 03:06",
+      "company": "",
+      "source": "올포칩"
+    },
+    {
+      "title": "트럼프 “TSMC, 텍사스에도 반도체 공장 하나 지을 듯” - KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mdE1aTlFMUUlMSzl4S1pubGV6QThtYkVjMkJnZ3ZPM2VkckljVERKeXkxLUc5RDBoQjRlRVIzNEJxN1dYb1ktZnNidmFLZEk0Wi1TZGRIdkhTSFU?oc=5",
+      "date": "2026-12-05 02:54",
+      "company": "TSMC",
+      "source": "KBS 뉴스"
+    },
     {
       "title": "트럼프 \"TSMC, 애리조나 이어 텍사스에도 반도체 공장 건설할 듯\" - 뉴스1",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qcmJJeGJpT1FfaXVNZUJJSEJMZXRvOEdMQlh5UC1CZ0VFNlJnYU9udC1WNUdTdnJYZXhEeWtraF9uRnA1Y0drZEJiZEdhZEhGLVBaaWwyNHE?oc=5",
       "date": "2026-12-05 02:31",
       "company": "TSMC",
       "source": "뉴스1"
+    },
+    {
+      "title": "Arm Holdings PLC (ARM) 주식 움직였습니다 하락 8.75%에 12월4일: 핵심 원인 공개 - TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ09MMUNuemdaZFRXYnY2NkFRbE9XU3ZMbTdscl9hbUFuVGVmN3B6NlpNTDJyRnJ0MzlKUG5faXhfRWwyX0xralc4YTFyWGtFVUNBS1hlYXF2aHl6Y1dnYWZ3V0NpYWZEVkNQUW9jSC00dVBEdGVmSi1YZVBBN1NDVzFXNEZBaTJuaFZYZU9B?oc=5",
+      "date": "2026-12-05 02:17",
+      "company": "Arm",
+      "source": "TradingKey"
     },
     {
       "title": "[세계의 지도자들] 리사 수의 AMD는 왜 삼성전자와 손잡았나…AI 반도체와 HBM4 - 강릉뉴스",
@@ -31,6 +332,13 @@
       "source": "YTN"
     },
     {
+      "title": "트럼프 'TSMC, 애리조나 이어 텍사스에도 반도체 공장 건설 가능성' - Dosya Haber",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Lb2hDajBjSmpHY2tCdDRxWGh4VFNoVDlGbzlvTWx5Yk91Q3BxWFRVYmFtUUhQbEctUFBUeEU2TzEzd1Z5MG1qM3NlM1FZbl9NTWMySkVOOE4tTUFuUzZ1VTRnbXN3TmM?oc=5",
+      "date": "2026-12-05 01:34",
+      "company": "TSMC",
+      "source": "Dosya Haber"
+    },
+    {
       "title": "트럼프, TSMC 텍사스 공장 가능성 직접 언급 - شبكة تواصل الإخبارية",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sSkV6X2MzSzRldlF5cTdMdzVzaUNpYmkzMUtkVUtzcHdoM3hoLW9RZWxJUDAwQ0hvZWN5S3RBdWc0bnlXNDFpUUtmRzJnU3pDOFlR?oc=5",
       "date": "2026-12-05 01:19",
@@ -43,6 +351,13 @@
       "date": "2026-12-05 01:13",
       "company": "SK하이닉스",
       "source": "SBS 뉴스"
+    },
+    {
+      "title": "Onsemi JFET, Nidec 하이브리드 차량 전력변환기에 채택 - remio",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OWkt0Wkl0MF84NXpueFdHTUpkUHM3MGNzNHBRQjllV0tWc1RWZmlmU24yME0wTDU0M2tDaXlxRENaay1JeTBBN1ZBNUU4OTE5TnQ3elBTTEcxN2JIWWRrSTFjZ2VmVnhXUF80SHFDTzJtVTJTRlV4OGVOcnE4V1k?oc=5",
+      "date": "2026-12-05 01:07",
+      "company": "onsemi",
+      "source": "remio"
     },
     {
       "title": "삼성전기(009150) - 매일경제 마켓",
@@ -74,7 +389,7 @@
     },
     {
       "title": "트럼프 \"TSMC, 텍사스에도 반도체 공장 하나 지을 듯\" - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLNzMyZDVwTG1KWlc4cHpzYUgwUU9sdmZoLUpQa0hkZGlHNkN0dlBERkFQTHZoM0lyOUJ2bWNKcS1tRlBtZG90alhVaTJHTWY0ZHFuZWxmWFJEMGVfR2xtbtIBYEFVX3lxTFBLNzMyZDVwTG1KWlc4cHpzYUgwUU9sdmZoLUpQa0hkZGlHNkN0dlBERkFQTHZoM0lyOUJ2bWNKcS1tRlBtZG90alhVaTJHTWY0ZHFuZWxmWFJEMGVfR2xtbg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vRG43TTNCeHFlSmpSTlo1NkF4TEdFRWNvOGJSUzNEQS1KNEtRcWQyeURtOEM3NkstdjYzYXZUcGc1YmlkM1kwbGJWNnRubEU1aE84bVluQkMyS2_SAWBBVV95cUxQSzczMmQ1cExtSlpXOHB6c2FIMFFPbHZmaC1KUGtIZGRpRzZDdHZQREZBUEx2aDNJcjlCdm1jSnEtbUZQbWRvdGpYVWkyR01mNGRxbmVsZlhSRDBlX0dsbW4?oc=5",
       "date": "2026-12-05 00:35",
       "company": "TSMC",
       "source": "연합뉴스"
@@ -85,6 +400,13 @@
       "date": "2026-12-05 00:26",
       "company": "SK하이닉스",
       "source": "이코노미트리뷴"
+    },
+    {
+      "title": "Applied Materials Sinks 6%, Lam Research Down 7% as OpenAI Revenue Shortfall Hits Chip Stocks - TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUVJOX2hiUWlpa19hdWlVWnZreVRxMjZ5Q0xsNzhGNWxPazZ3OFF0XzdnUmM4N2dLaU4tVy05T2JvTTYtVlEzSDBiTW5ndVZabE9nX3lGV0pveHZPbnZJaXVxN2lLajZfREswcGZTZXJiWXdqamJSYklXX0dJR1VveGVURHVHSTlKTTg3SnNpSldDVUhpUVBkc2JhM3lfS0wxeGFmQmJwOUNZaDRsYnhqcEtkenlOQzVfb1V5cg?oc=5",
+      "date": "2026-12-05 00:11",
+      "company": "Applied Materials",
+      "source": "TIKR.com"
     },
     {
       "title": "[속보]AMD 8%대 추락, 마이크론도 비상...반도체 관련주 비상, 뉴욕증시 혼조세 - CBC뉴스",
@@ -99,13 +421,6 @@
       "date": "2026-12-04 23:51",
       "company": "SK하이닉스",
       "source": "뉴스1"
-    },
-    {
-      "title": "Taiwan Semiconductor Manufacturing Co Ltd (TSM) 주식 시작했습니다 하락 3.61%에 12월4일: 핵심 원인 공개 - TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSE10RndKMnpFTTROTWptLWNNelZNcEdST1dBbHhGazZWUEdJNVU2YjdCRmlMSVlXQVM4UTdydm10eEVLY3hObXJ2dGw4cHVYcmdrY25oanA4bWNnVkVQWnlPbEdNQ2EwbF9PQ0x4VnBmVlNOeHZQZlBlVl9jOUpNdGI3SnBHemtQVUVnYlhB?oc=5",
-      "date": "2026-12-04 23:49",
-      "company": "",
-      "source": "TradingKey"
     },
     {
       "title": "Advanced Micro Devices Inc (AMD) 주식 시작했습니다 하락 8.67%에 12월4일: 핵심 원인 공개 - TradingKey",
@@ -136,6 +451,13 @@
       "source": "www.dt.co.kr"
     },
     {
+      "title": "트럼프, 미국 반도체 산업 육성 전략의 핵심인 TSMC 애리조나 확장 프로젝트 착공식 주재 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mYWVNR0dhOHNZS2tSaXRXbGxneE15NzkxQUZLU281MHZ6dHNEV3dzbWNjank1ajc3LUlnY1J6RXdLNktmRHRXX3hSRGFoM3VGZ2REX1NQeVhNRlEtS0gwS0huYXdJQ3ZTSzhxMVlHb0xqNlZhbXRj?oc=5",
+      "date": "2026-12-04 23:12",
+      "company": "TSMC",
+      "source": "TradingView"
+    },
+    {
       "title": "ISC, '1억불 수출의 탑' 수상 - 디일렉",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByOEI2MUNCRXdHYzFPSmdRVFlySGI2cEpXcnAwVVU0M19sT3BWMmg3V3l2YW5OV2gtdVU0TzhLekdCZElfUy1lOU1BOGkzd1ZhODNiLXB2WUNoWGU1WlJEWFN0UUc2dw?oc=5",
       "date": "2026-12-04 22:32",
@@ -150,7 +472,7 @@
       "source": "토큰포스트"
     },
     {
-      "title": "SK하이닉스 자회사 솔리다임, 뉴욕 450억 달러 반도체 공장 계획 철회 - Investing.com 한국어",
+      "title": "SK하이닉스 자회사 솔리다임, 뉴욕주 450억 달러 반도체 공장 계획 철회 - Investing.com 한국어",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jU3ROcmxFWWxudXBSRVQ5Y1JObF9rcFRtbGJ3d1ZlTE1IY09jbG5KcmlrR0c3ZTVVSnBJMEFuaV84REtQcE10ZGh5Wm5oMXNZZlVqWXlURWNzY1hKTUhvWWNfQm0xM1ExSS1Qd2NIVF8?oc=5",
       "date": "2026-12-04 22:10",
       "company": "SK하이닉스",
@@ -185,6 +507,13 @@
       "source": "한국신용신문"
     },
     {
+      "title": "Analog Devices Inc (ADI) 주식 마감했습니다 하락 4.32%에 12월4일: 핵심 원인 공개 - TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOG5ibDF5dTh5X2JxOEo4OEFjSkJpUTREZm9RUWZwTUpOeml6cHFOaFRiYUJleHZncWNLaEJIdF9FUFZNM3k3MzYtZUtmTk1wbDBiRW5VZDFnRzJvX0p2YlBfUUg3R2tabzRlZldpNWxpd0RkdTZNejdFTU1WSXlkOHgtUG10cDFILTN3RjhR?oc=5",
+      "date": "2026-12-04 21:17",
+      "company": "Analog Devices",
+      "source": "TradingKey"
+    },
+    {
       "title": "[서학개미 레이더] 엔비디아 주가 4% 털렸다…오픈AI 쇼크, 이제 고용지표 - 코인리더스",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA4U082TWJ1VFlVN2pjZHlHRkRFRXB0aDJjdmV4bHgtV0FWaW9MczdlckI0SzZxYlRtX1BCQ1Z4WlRNXzZEN2gtZWdB?oc=5",
       "date": "2026-12-04 21:17",
@@ -214,7 +543,7 @@
     },
     {
       "title": "시노프시스(SNPS) 주가, 긍정적인 실적 전망에 힘입어 17% 과대평가되었을 가능성 - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcUtTYW5JdnlPR2lhNksxbVVEbUxhZzNXTFhBRDZrSm1EWjllaDBhcGpuUUVKQ1lhcXM2SWVScEQxcFY2UHZValRrQXhTOHA4WWFhOEJsVDJoX0RmY01KcTdaNHA3MXNTdW5MMTNxRlpSTlZVVFB3MjZTWkhfbzNhZi0xMHYtekMtWkNNaDRtZ9IBlAFBVV95cUxQaEFvSGpDc2d3NjM0YjBSMUU2dGVsT1B4WllEaHJTUzMzM05pOG9VaHVTMHBKVExlbGZGNDFBNEROSUJHOVlBQ0xTTEFSNUZIMGNlUjRONXR1eGExRnhlazBfNmZxcUpseUQ4VEgyZ1NoQWY4UWN3a1BCNTNERmFWU3o0TF90ZHc3NHdsUkVQemp6UUZC?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaEFvSGpDc2d3NjM0YjBSMUU2dGVsT1B4WllEaHJTUzMzM05pOG9VaHVTMHBKVExlbGZGNDFBNEROSUJHOVlBQ0xTTEFSNUZIMGNlUjRONXR1eGExRnhlazBfNmZxcUpseUQ4VEgyZ1NoQWY4UWN3a1BCNTNERmFWU3o0TF90ZHc3NHdsUkVQemp6UUZC0gGUAUFVX3lxTFBoQW9IakNzZ3c2MzRiMFIxRTZ0ZWxPUHhaWURoclNTMzMzTmk4b1VodVMwcEpUTGVsZkY0MUE0RE5JQkc5WUFDTFNMQVI1RkgwY2VSNE41dHV4YTFGeGVrMF82ZnFxSmx5RDhUSDJnU2hBZjhRY3drUEI1M0RGYVZTejRMX3Rkdzc0d2xSRVB6anpRRkI?oc=5",
       "date": "2026-12-04 20:12",
       "company": "",
       "source": "Simply Wall St"
@@ -228,7 +557,7 @@
     },
     {
       "title": "트럼프, 미국 반도체 산업 육성 전략의 핵심인 TSMC 애리조나 확장 프로젝트 착공식 주재 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVWTk0UC1Hblc0eFFfcDZpVzhRTGtBX2tuSTduTTVpU19rdkMwbnktOFpWcmZpYURYVGdpN1ZfM2ptY0hlY25jYnRtcVpmckpGN21ENkxwLWRDVVZGVmlULTl0YlV3cjZOU2hwdks2cV9sVnBBVGxSXw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WYjVVMG1WWlRBMVhmWEpwYnR5MXQzTEJmeTNjNkZZbEJYRmF1RGF2ZWc4TkZlSXhfc243bms4ZzFPeUdDdkNSNHViZ3dMMTNHdVJ2SFhZUm95c3EwNm5lNWZLVGRnQjZPNXBPeVhhOVVpVDVuUWQ0?oc=5",
       "date": "2026-12-04 20:01",
       "company": "TSMC",
       "source": "TradingView"
@@ -262,13 +591,6 @@
       "source": "머니투데이"
     },
     {
-      "title": "호남 반도체산단, 2029년 첫 가동 목표..전력·용수 확보가 관건 - 포쓰저널",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2eG9jRVpuR2MwV3hzWGc4dGE4dThMeVdYbWtPalRxeE9zOEFNaGdZcVdBRGR1dUlHQ29EUnluc21iajRoQzFydVlhcVdPTUFWMnp5V01uM2VjLTNsdjQwZ2FhMUE?oc=5",
-      "date": "2026-12-04 18:25",
-      "company": "",
-      "source": "포쓰저널"
-    },
-    {
       "title": "\"전선 회사 아닌가요?\"… 삼성전기가 電氣가 아닌 이유 - 뉴스톱",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HeXBTQmhVNlE2ZkRYQ0ZmemZzclUzR3YtemtjSnNKNk9NbE9nVlN5alhTdVRvSVZCOU9rNER2WXUwTVRyU2x4a2l6bkFTLUEyY2UtdFIwcDdGOU9ob3c?oc=5",
       "date": "2026-12-04 17:59",
@@ -297,13 +619,6 @@
       "source": "뉴시스"
     },
     {
-      "title": "TSMC, 1.4나노 공정 이달 첫 공개 예정…전력 25~30% 절감 - 이코노미블록",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ZVVFxWW01VU9oVFgxd0phZXNQU3ROUlgyaW5UNk5ucWRDbGFoSHVaLXJFQnlDY1dMOGVXLXlETXRuYVNlcl9pWVpJWWI?oc=5",
-      "date": "2026-12-04 17:33",
-      "company": "TSMC",
-      "source": "이코노미블록"
-    },
-    {
       "title": "미국 반도체 규제에 중국산 AI칩 수요 확대 전망…삼성·SK하이닉스도 경쟁 변수 - 뉴스21일간",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxZ1VZS0dMbU8xQ1JSV2oxdlFEa0QzOGVMZWZwdnFocEt5c0h2MWdSLVZtalMxWjdINHpxaXlKWVVBM3BrZ2twdVFiMWVZdw?oc=5",
       "date": "2026-12-04 17:19",
@@ -318,11 +633,18 @@
       "source": "유교신문"
     },
     {
-      "title": "이석희 인텔 부사장 \"메모리 3사 HBM 탑재 검증 완료\"…TSMC에 도전장 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43bTdHNTU0UmVITU1KRVdITVJ2UjZjRUN1eU1BNXpoTEhRU3gtMTJIMGVVMGJSZmNabEtaTnM3bUt6U0d3Y2VnSnI5djNkMTl0REE1NlJPWWNmNWlRU1psdDR6Ry1ybm5MM0FKY9IBbEFVX3lxTE43bTdHNTU0UmVITU1KRVdITVJ2UjZjRUN1eU1BNXpoTEhRU3gtMTJIMGVVMGJSZmNabEtaTnM3bUt6U0d3Y2VnSnI5djNkMTl0REE1NlJPWWNmNWlRU1psdDR6Ry1ybm5MM0FKYw?oc=5",
-      "date": "2026-12-04 17:00",
-      "company": "TSMC",
-      "source": "머니투데이"
+      "title": "SK하이닉스 강진수 부사장, ‘무역의 날 기념식’서 금탑산업훈장 수훈… 해외 생산 기반 확보해 대한민국 수출 경쟁력 강화 - SK hynix",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wUm5iNy1SOXIycWFDMzhmeWNkTGRKUzNYZFJ5dFktcEc5WGNsbl9iNXRxTEc0bVNYNTE0SlZuVkh3bjlnTWZUOFlzLVJNdXkyM1RJZQ?oc=5",
+      "date": "2026-12-04 16:59",
+      "company": "SK하이닉스",
+      "source": "SK hynix"
+    },
+    {
+      "title": "젠슨 황 청문회 여파에도…엔비디아·K-AI 반도체 협력 순항 전망 - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OcDk3SkgxZVVjcWIzUnZTRGNjWUpQa2hnbUg5VHVFcXpIWG1PdnlpOVpNQ0JoN2lyTDI0dUZYazQ4dEtVZzhIWFhuRTJ1LWg1V25RQVFR?oc=5",
+      "date": "2026-12-04 16:38",
+      "company": "",
+      "source": "지디넷코리아"
     },
     {
       "title": "'수출 1조 달러 달성 주역' 삼성전자·SK하이닉스·HD현대중공업·LS·삼양식품·효성 등 '수출의 탑' 영예 - 글로벌경제신문",
@@ -353,13 +675,6 @@
       "source": "네이버 프리미엄콘텐츠"
     },
     {
-      "title": "테크인사이츠 \"내년도 첨단 패키징 공급 부족...PLP 2029년 이후 양산\" - 디일렉",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPNFdSMlNCNGhvUVVfNk0tNlhhY09qVVlXazVRbzNRUW1LQ0dTUkZJY3lDT09haERBbUtwNTBKb29FSzhlU21UREdXWndwYVRzUWRzN1hxXzJWX2I2YVdtX1hRNUZpZw?oc=5",
-      "date": "2026-12-04 16:08",
-      "company": "",
-      "source": "디일렉"
-    },
-    {
       "title": "TSMC 해외 투자자 비중 2005년 이후 가장 낮아졌다 : 기업·산업 - 재경일보",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1OWVVsNEVWMzN3UU5rLUdPOFdkTzE3QnJqTDd4Zlo5Wm5ia29DcWp3Nnhkb0ppVkZQQTEwTEpLQ1JHdHJTdE4wc3E1VQ?oc=5",
       "date": "2026-12-04 16:01",
@@ -379,6 +694,13 @@
       "date": "2026-12-04 15:54",
       "company": "ISC",
       "source": "Naver Blog"
+    },
+    {
+      "title": "다시 주목받는 부품주…삼성전기·대덕전자·심텍 '반등 기대' - 한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GRTJ0MGZiS1lCY0g3WHhBT0RaRUhBX0pvOC1CbDlLd1JMWmVFSHZqTlFyOWJMc3ptZ2c1Y2NRUmpDTXlyZm9wYWhvTktXYzhFeTR2eVgyai1wUQ?oc=5",
+      "date": "2026-12-04 15:53",
+      "company": "삼성전기",
+      "source": "한국경제"
     },
     {
       "title": "아이에스시(ISC), ‘SEMICON JAPAN 2026’ 참가 - 뉴스로드",
@@ -416,11 +738,11 @@
       "source": "매일경제"
     },
     {
-      "title": "\"美의회, 국방수권법에 칩규제 3법 넣기로 의견 접근\" - 매일경제 마켓",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UTHZyTmE0T19seWR0Y25lZHhKVUh1NDQ2VEhMS3BISXJSSWVfT0w0aVdUS3lfdzg3VEtTTURJbU85NXVDLU9razU0bUhrdl8zSXc?oc=5",
+      "title": "\"美의회, 국방수권법에 칩규제 3법 넣기로 의견 접근\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xYWNwYjkyaVJRX1ZRbmIydkdCLV9oRHJmcm0yQUZwMjRMUzV1XzZNTzZ6U0xiMXlHSk8xamt6RnZvMHRfYzM0aFVkbFNKS0dzcjNkTUVleGJHcmvSAWBBVV95cUxOelFHZVhLNmZyOVBhMk92bDFRdzZyaEoxX3JobkJZcDdFMjNaaF9qUlJUNExqQ0RDN2F3c2liS25BZkNQeHY0ckVFZTgxaXhweEZXdlJSMUxWb1R6X0E4azM?oc=5",
       "date": "2026-12-04 15:06",
       "company": "",
-      "source": "매일경제 마켓"
+      "source": "연합뉴스"
     },
     {
       "title": "피에스케이 | 반도체 신규 팹 투자 확대, 2027년 장비 수주와 이익 성장 본격화 - 네이버 프리미엄콘텐츠",
@@ -437,6 +759,13 @@
       "source": "디일렉"
     },
     {
+      "title": "와이씨 | 삼성전자 P5 투자 확대와 MT8311 공급 증가, 2027년 이익 성장 본격화 - 네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTG15ZFg4ZlEyd25FUVcxaEFXMUxlWjd2aC0xSUpLN2FTR3Q4ZDZUYk9VdFQzdktyOGdOTWYtUmowOFQwVGxrcXo1NFd1eUtfbS1WM0p1TU8zYmpZMVBwckd5ZzR1dkhKSVFlTmNrODRUaloxbnk2VVdWazFGbE1kRnpJcTkxMmJs?oc=5",
+      "date": "2026-12-04 14:52",
+      "company": "삼성전자",
+      "source": "네이버 프리미엄콘텐츠"
+    },
+    {
       "title": "美 의회, 대중 반도체 규제 3법 사실상 합의…엔비디아·ASML 대중 수출 제한 전망 - 아주경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrTmp6TjEtc1JrZDA4M1pLSmp0bkFfMlQyYTRUT2VMbHZ1RlU0MUdwa205R0Rvd0dyaUVPa3lTUzZKQ3ZYRFdIQ1RlaF8tMnN0Y3ZYeElHVnV2Z9IBWEFVX3lxTE5Qd3M5SjV1a3dGYVFvVWZ5N2xWRXRrbHp5UElxNnotSWMtVXlFYWtSaThUeVVndFNLTlJKbm83ckJyeTJ4NENFYjRZSzBSWmltWi1RNFVDUFk?oc=5",
       "date": "2026-12-04 14:39",
@@ -444,11 +773,18 @@
       "source": "아주경제"
     },
     {
-      "title": "SK하이닉스, 지정학을 경영의 전면에 세웠다 - OBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56X1JfdUp2c0hGQTRid2lfbEl3eDEwNVBHTGp6QmxlRVNRU2xsOGxvWGI5UHZpRnVwRk5QaEdJWmNVeG1Wc19EazZrRXlTOTR3Z3Zrb1c4X0wwV0tCTHZodWNoVUs0YUFVc0E?oc=5",
-      "date": "2026-12-04 14:32",
+      "title": "엔비디아 막힌 中, 年26조원 ‘자국산 반도체’로…삼성·SK하이닉스에도 새 경쟁 변수 - 세계일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BV05TWEpQb2k5cFZDZTZ1VjJjdzVPSzNZcHR3akJaTVJkLWRiS0VubmFLOXRNVFRoMXRreWVBM05ENVJHS1p2VVNiMERBekdMeFRWTTFHNVTSAVRBVV95cUxNMzJfaDYtSDhHTTFzS1NNMGxoOEFucWp2aTBId3FrSWV6U2R3VjNKTjg0UjNfT19FTEhZYnBPeHNDakNDcHB5ZXI5ZlMtUnF0am40aVU?oc=5",
+      "date": "2026-12-04 14:04",
       "company": "SK하이닉스",
-      "source": "OBC 뉴스"
+      "source": "세계일보"
+    },
+    {
+      "title": "삼성전자·SK하이닉스 성과급 7억 추산, 세금만 3억…지급일은 1월 말~2월 초 - 경제시그널",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55N1lJMDBIaUtPTV9KUWczTG9ZU004QlExRFdUQUFuMElpeWpWREZYRmZpZ1RFcWVkcDA1SzFUbUJLOUF6bTZYSTVCc1EtTVFnRURYcHhodmhOSWtDRnZ2VC1zcWhzR2pwNldTSDE1cmRqMlU?oc=5",
+      "date": "2026-12-04 14:00",
+      "company": "SK하이닉스",
+      "source": "경제시그널"
     },
     {
       "title": "미국 매체 \"SK하이닉스의 솔리다임, 뉴욕에 메모리반도체 공장 건설계획 철회\" - 비즈니스포스트",
@@ -458,25 +794,11 @@
       "source": "비즈니스포스트"
     },
     {
-      "title": "삼전닉스 반도체 수출 비중 50% 육박에도 소비 '마이너스'…K-양극화 경고등 - 파이낸셜포스트",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tdmFuQmcwWENSNDNJLS1zdjZyWU1PVzVXT1NxVEVjcHpHTlZZdUdkejU0UnFwUUlEdEUwUU1fblJGQkZ6ZXFRWTBXX0Jsd3VlR2o3WWMtS2hnYm9FVURUY0pQVVRqMXAxVlh5dmVjT3NiLUFX?oc=5",
-      "date": "2026-12-04 13:45",
-      "company": "",
-      "source": "파이낸셜포스트"
-    },
-    {
       "title": "제주반도체·AP시스템, 2028년 베트남서 검증까지 노린다 - 글로벌이코노믹",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUUF2YVdkTzdhWHVYS2pCSjlqUHhXUFEwRWhFUWxQb1JQbm96MEVFTXBVbFVMUHJfaGlCN1VoTzZ5SWFFWEViMUM4X0NmVGdLUHJpekVMQ0l1b2x3ZGcybW1iblpwY0pwYVdOamdabTVBYzRLb1Nxc3BtUlZXQ2pwN0xoSVE1UFYz?oc=5",
       "date": "2026-12-04 13:43",
       "company": "제주반도체",
       "source": "글로벌이코노믹"
-    },
-    {
-      "title": "미니맥스 신형 AI에 화웨이 칩 탑재…한미반도체·삼성전자 기회 '쑥쑥' - 핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tYkNrTzF0OC1CYlN4dkgtakh1cDlmWDYwR2ZPd3VyejA1Si1ISFFDOXVXTHAwZXpicVVQcm9zN3ZvamlDclUwbV8tQWV6bVhhUTZ4UVdYYno2MEpvTVdTTnVYZkM5NFYxRFdqNTRiSG05UmpycVZJ0gF3QVVfeXFMTm1iQ2tPMXQ4LUJiU3h2SC1qSHVwOWZYNjBHZk93dXJ6MDVKLUhIUUM5dVdMcDBlemJxVVByb3M3dm9qaUNyVTBtXy1BZXptWGFRNnhRV1hiejYwSm9NV1NOdVhmQzk0VjFEV2o1NGJIbTlSanJxVkk?oc=5",
-      "date": "2026-12-04 12:39",
-      "company": "한미반도체",
-      "source": "핀포인트뉴스"
     },
     {
       "title": "미니맥스 신형 AI에 화웨이 칩 탑재…한미반도체·삼성전자 기회 '쑥쑥' - 핀포인트뉴스",
@@ -493,25 +815,11 @@
       "source": "TIKR.com"
     },
     {
-      "title": "“삼성 반도체 핵심기술 유출 연루”…대륙아주 김대희 대표 구속 - 디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhU09rYkxwbWJJeVFJY0d3WmFHbF9seHlKMmoxdXp5VFpzWDVoLWpSTU55UjFvX0JjUU5LancxWmwtVGlST1Rpc09EV3ZwSHJieXJMb21TVldrcHYxeFFvc1UwTjY?oc=5",
-      "date": "2026-12-04 11:53",
-      "company": "",
-      "source": "디지털데일리"
-    },
-    {
-      "title": "씨앤지하이테크, 삼성전자와 425억4146만원 규모 반도체 제조장비 공급계약 - 디지털투데이",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BMjZ2ZG83c3lzUjlwOGtGQmlaVHJNV0plOEw1a3pCYW9lSWNDWDg4RWFLUjJ0MktwYk9EakJWLU9fZE12dFl6OGQ3aUZCaUItUTRoZmdlR0s1d0daeDczaUJDeFdqNlNRMndIRTZRdlg3d3RQVkdQVlJyNA?oc=5",
-      "date": "2026-12-04 11:50",
+      "title": "[넥스트 CEO] 삼성전자 반도체 '28년 공정 전문가' 이종명 CTO, 최대 실적 너머 zHBM·초고단 낸드로 기술한계 돌파한다 - 허프포스트코리아",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WRkl2Y2xMODhkQlcta21JakV6LVNpOW1ydXNnYlNwRnM1bGVldEpwNDIxMFpuYTh0OHNzY3dhOU10V2pScjU3VDM3Nms0cWhwVG5wdnFWaw?oc=5",
+      "date": "2026-12-04 12:00",
       "company": "삼성전자",
-      "source": "디지털투데이"
-    },
-    {
-      "title": "씨앤지하이테크, 삼성전자와 반도체 장비 425억 원 공급계약…매출액 대비 21.68% - 파이낸스투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XaU5HSjBYQWJiYVNuVElJc1N0S190enlHTGlhU003S0lWUzZrZE9XWUVTMU9lWmM1MTc1UHc3YlRZalZlVTlET1JBVDNWbjlzVVVaNlRRdjhtdzE3VHlUb0dsT0FRZDlQOVVOLQ?oc=5",
-      "date": "2026-12-04 11:36",
-      "company": "삼성전자",
-      "source": "파이낸스투데이"
+      "source": "허프포스트코리아"
     },
     {
       "title": "삼성전자 2000억달러·SK하이닉스 700억달러…수출 1조달러 주역들 - 스트레이트뉴스",
@@ -570,16 +878,16 @@
       "source": "뉴스핌"
     },
     {
-      "title": "SK하이닉스 원천기술 조직 신설…김종환 CTO 승진 - 자본시장뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JVXJhalJ1YlR0TlFzV3FkOS1WSmI0b21fSDVvWmFobFB2Mm84UjMyZWNGWlhBMFI0V0RRcGF4R0QtMDJweV9Rd3JoeHVick41dFNPNmR0dGk4LXNJTXVjcUxCSWczbHM?oc=5",
-      "date": "2026-12-04 11:00",
-      "company": "SK하이닉스",
-      "source": "자본시장뉴스"
+      "title": "[종목해부시리즈] 테스, 평평한 HBM을 드립니다 (feat, 장비탑픽의 이유) - 네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaXZLZ0tnZkN6c0pZVmRrMXhwS2EtM0t5czk5YWd6OEVySk1QLWREZlNBM3JFeW9LMEpDWkhYcXlQM3VyUGJ2Z3ZaTWRKODJKR2p1NjlYSlI0bm5nUXJrSG5ReGJUdnMyMXZtdHRVeWZQODViUjBGb0pqQ3hESVJESFk2c3F3dw?oc=5",
+      "date": "2026-12-04 10:48",
+      "company": "",
+      "source": "네이버 프리미엄콘텐츠"
     },
     {
       "title": "아이폰에 AI 입힌다…삼성전기·인터플렉스·와이엠티 수혜 '눈도장' - 핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLcm1pbFFVM1JWLTdvN21CejM0Q05ucFMwWWFlREdpOFBXejU4ejlzWUNGUDZUMnZIOHdxT3c2c3VMN1FwcE9RSmlEWkZ6Y3JReVUwcGZQTjQ2aVBnWnpTal9oMHJhQ2hfT3VqZXJIM3VGTUHSAXdBVV95cUxQa3FCTmFGcWhSbGZMeW0wYUVGU2JZX1JGMTlJT1l2VnQ3R3VUeW5VaE9Oeml6c042MUxKaDlqYnMwWGptNTFhdy1OUWR5MWd5ZWNpRWZCMWF3OFRrWGhsalpwdFdTclRSR0Z6ODJ0Q3RMRFhBaTFZaw?oc=5",
-      "date": "2026-12-04 10:44",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrcUJOYUZxaFJsZkx5bTBhRUZTYllfUkYxOUlPWXZWdDdHdVR5blVoT056aXpzTjYxTEpoOWpiczBYam01MWF3LU5RZHkxZ3llY2lFZkIxYXc4VGtYaGxqWnB0V1NyVFJHRno4MnRDdExEWEFpMVlr0gF3QVVfeXFMUGtxQk5hRnFoUmxmTHltMGFFRlNiWV9SRjE5SU9ZdlZ0N0d1VHluVWhPTnppenNONjFMSmg5amJzMFhqbTUxYXctTlFkeTFneWVjaUVmQjFhdzhUa1hobGpacHRXU3JUUkdGejgydEN0TERYQWkxWWs?oc=5",
+      "date": "2026-12-04 10:48",
       "company": "삼성전기",
       "source": "핀포인트뉴스"
     },
@@ -598,11 +906,11 @@
       "source": "Queen 이코노미퀸"
     },
     {
-      "title": "한미반도체 주가, 12월 4일 장중 187,600원 2.40% 상승 - 중앙이코노미뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54ODFEUWZmT3RLMVJQVVpKalNiOGFpNGtNNkJuWlVGRmdrMWhOcmlnZ1ZqSURKa2tPTDQwd2xnY0ZqZnlxWGIzYUcwM0Y3MWRKZXQyejYxUEJMZDJPWW1qa1dlRjZRTGltT0Qta2t2NGdqdw?oc=5",
-      "date": "2026-12-04 10:35",
-      "company": "한미반도체",
-      "source": "중앙이코노미뉴스"
+      "title": "AI 반도체 다음은 뉴로모픽…삼성전자와 중소형 설계주 움직인다 - 핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hZlpMMklBR3F6NTNNQXB2VVhkNWN5WGRjdHE1WUVseUw4X2ZMWGtOVFNXR0F3Mkptd0xUbldNNkVrdFJ0MnpaRmV6Z1FqNGxaUVJzUHJkODRYczhLbDlOUkxZaFYtTEVZeFltd0ZYa1Z6eWcxaE440gF3QVVfeXFMT2FmWkwySUFHcXo1M01BcHZVWGQ1Y3lYZGN0cTVZRWx5TDhfZkxYa05UU1dHQXcySm13TFRuV002RWt0UnQyelpGZXpnUWo0bFpRUnNQcmQ4NFhzOEtsOU5STFloVi1MRVl4WW13RlhrVnp5ZzFoTjg?oc=5",
+      "date": "2026-12-04 10:36",
+      "company": "삼성전자",
+      "source": "핀포인트뉴스"
     },
     {
       "title": "[특징주] 엑시콘, 美 필라델피아 반도체 급등·증권가 고성장 분석에 6만 9,900원 돌파 - 와이드경제",
@@ -610,13 +918,6 @@
       "date": "2026-12-04 10:35",
       "company": "엑시콘",
       "source": "와이드경제"
-    },
-    {
-      "title": "AI 반도체 다음은 뉴로모픽…삼성전자와 중소형 설계주 움직인다 - 핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRLTR3RGY5dmJxWGZHZ2xoa2tnSkd4b2pibkxwNjJOS1FKQ1FXbFZ1REE3ek9NQ2FLREhub3lOZlg2Q1hUeFdjd19aOUFHMTVsMDhiNmRxOERvQ1NvT0dHQzVoelNLdlFSUUpibjlPUnJCQlXSAXdBVV95cUxPYWZaTDJJQUdxejUzTUFwdlVYZDVjeVhkY3RxNVlFbHlMOF9mTFhrTlRTV0dBdzJKbXdMVG5XTTZFa3RSdDJ6WkZlemdRajRsWlFSc1ByZDg0WHM4S2w5TlJMWWhWLUxFWXhZbXdGWGtWenlnMWhOOA?oc=5",
-      "date": "2026-12-04 10:34",
-      "company": "삼성전자",
-      "source": "핀포인트뉴스"
     },
     {
       "title": "외국인 SK하이닉스·삼성전자·삼성전기 8,000억 넘게 매수! 연기금과 동시에 쓸어 담은 반도체·전력 TOP 10 (12.02) - 네이버 프리미엄콘텐츠",
@@ -627,7 +928,7 @@
     },
     {
       "title": "코스피, 미국발 반도체 훈풍에 5600선 탈환…삼성전자·SK하이닉스 동반 상승 - 세계일보",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9INmpYUENHQmQ5c00wd21xSExFMmxseTU4cjNteEs1SzFRTnd4eHptYk1VR1htdVhRS08wbDJIcy1Lbm9HNlBQTW81QWI5SnJVTDRSeW5zQ3LSAVRBVV95cUxQS0gtU09uYTdWQjE1UHR2TDVNc1U4ZjNqZkYtS2FLNzA5SHhHQ1RTX3Ryd2JibmpaQmJWY05wTzZqS1RTc1F6Uk5Vc2J5aHNlRnVNVkw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLSC1TT25hN1ZCMTVQdHZMNU1zVThmM2pmRi1LYUs3MDlIeEdDVFNfdHJ3YmJualpCYlZjTnBPNmpLVFNzUXpSTlVzYnloc2VGdU1WTNIBVEFVX3lxTFBLSC1TT25hN1ZCMTVQdHZMNU1zVThmM2pmRi1LYUs3MDlIeEdDVFNfdHJ3YmJualpCYlZjTnBPNmpLVFNzUXpSTlVzYnloc2VGdU1WTA?oc=5",
       "date": "2026-12-04 10:26",
       "company": "SK하이닉스",
       "source": "세계일보"
@@ -661,6 +962,13 @@
       "source": "뉴스핌"
     },
     {
+      "title": "하이닉스 140만원 찍고, 삼성전자 21만원 ‘조준’…반도체 투자심리 훈풍 - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VZzY3SHhMOWgxNF9ET1JGQ29YVXl0b3ZRUGd6WnhTTDhOMjZlTmZjS3ItNGExbjNqZXZkMEgzbURNRUVWcWt4a0tZYURfNm5xUXc?oc=5",
+      "date": "2026-12-04 10:15",
+      "company": "삼성전자",
+      "source": "매일경제 마켓"
+    },
+    {
       "title": "AI·차량용 반도체 수요 확대에 시스템반도체 폭풍매수… 라닉스 상한가 직행 - 핀포인트뉴스",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13dnd1TTM1Ym5LUnY1T3pRb25GYnhZVE53U0djM0k2cWhzVHdLblJFSkhkMW9VcDlsUHZSMDNfemozMkVVYXhsTjRUMFFfX0tEQmZwam5mY2JjeENfSjk2elNrcnc1RDFNSkVFbGlQR0QzcFI5RmJv0gF3QVVfeXFMTXd2d3VNMzVibktSdjVPelFvbkZieFlUTndTR2MzSTZxaHNUd0tuUkVKSGQxb1VwOWxQdlIwM196ajMyRVVheGxONFQwUV9fS0RCZnBqbmZjYmN4Q19KOTZ6U2tydzVEMU1KRUVsaVBHRDNwUjlGYm8?oc=5",
       "date": "2026-12-04 10:15",
@@ -668,11 +976,11 @@
       "source": "핀포인트뉴스"
     },
     {
-      "title": "하이닉스 140만원 찍고, 삼성전자 21만원 ‘조준’…반도체 투자심리 훈풍 - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nRWIwdGZSMGozdVk2WG45anVYQlQyNEl4ay1xZUlKc3pvZUdUeVd3dWlYMi12cHFfWjFKRF9PS1RaQlJmVkJQNDF3UmVORVVtQnc?oc=5",
+      "title": "HBM 증설 기대에 반도체 밸류체인 들썩…케이씨텍·펨트론에 매수 봇물 - 핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16N3owaFA5RW9TX20yRUZmSW5fMU5rTWNPNDF1ZUZVb001QUxLeHQ1UWRndjd4dFpRSmZvVUcycG43ZWZvSHRWbjg4WUFtdERoMDZZY1NDWFZRNnJKeTFiMy1jTHFjMkh5dUdYQkw5ZVlfbi04Mndr0gF3QVVfeXFMTXo3ejBoUDlFb1NfbTJFRmZJbl8xTmtNY080MXVlRlVvTTVBTEt4dDVRZGd2N3h0WlFKZm9VRzJwbjdlZm9IdFZuODhZQW10RGgwNlljU0NYVlE2ckp5MWIzLWNMcWMySHl1R1hCTDllWV9uLTgyd2s?oc=5",
       "date": "2026-12-04 10:07",
-      "company": "삼성전자",
-      "source": "매일경제"
+      "company": "케이씨텍",
+      "source": "핀포인트뉴스"
     },
     {
       "title": "美 기업 독점 깨뜨릴 기술 뭐길래…14% 뛴 한국 기업 [종목+] - 한국경제",
@@ -680,20 +988,6 @@
       "date": "2026-12-04 10:06",
       "company": "",
       "source": "한국경제"
-    },
-    {
-      "title": "美 기업 독점 깨뜨릴 기술 뭐길래…14% 뛴 한국 기업 [종목+] - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43V2ZDQ1pUQXNLWTd2SFVqelY0X3pRRk9KekxtRmc4MDNhOER3RjdmRG4tMUg4MVN2UExCVWZkSXIzMndZNGVuVFVDT29DOVA5bU9yWk9TTEVaUDh5ZnAyUS1lbHpqcGJS?oc=5",
-      "date": "2026-12-04 10:06",
-      "company": "",
-      "source": "TradingView"
-    },
-    {
-      "title": "HBM 증설 기대에 반도체 밸류체인 들썩…케이씨텍·펨트론에 매수 봇물 - 핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4dWdoWUlYNW04a2RLUGtJa19OMUdtWklXNWI1MFlnMkZOVU91MUUtQVN5WTFqY21INzAtRkFXVHRNMlZnVG5LNDJOeGhHRm0zLW1qWDFRa1pKdDNnTi1uenpNSXVCdWNxNHR0cjhPVlhiYmfSAXdBVV95cUxNejd6MGhQOUVvU19tMkVGZkluXzFOa01jTzQxdWVGVW9NNUFMS3h0NVFkZ3Y3eHRaUUpmb1VHMnBuN2Vmb0h0Vm44OFlBbXREaDA2WWNTQ1hWUTZySnkxYjMtY0xxYzJIeXVHWEJMOWVZX24tODJ3aw?oc=5",
-      "date": "2026-12-04 10:05",
-      "company": "케이씨텍",
-      "source": "핀포인트뉴스"
     },
     {
       "title": "[미국 특징주] PANW·AMD, 반도체 훈풍 - 센머니",
@@ -710,6 +1004,13 @@
       "source": "핀포인트뉴스"
     },
     {
+      "title": "셀리업, 생성형 AI·국산 NPU 결합 ‘크로스보더 커머스’ 솔루션 고도화 - 데이터넷",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYS04wZzAyRHp4T3A5WFNHZ1M4Nm8xVnBzTVZkODVCTDdVVC1IY0RTdXFXcUhLbG5oaW0xLVNDM0h4YndiVTRKYXhHZl9zVHd2RXBub2Z0S3JkdW1pQUs0SDdIMXBHOFBjQTVqcg?oc=5",
+      "date": "2026-12-04 10:04",
+      "company": "",
+      "source": "데이터넷"
+    },
+    {
       "title": "[특징주] SK하이닉스, 미국 반도체 훈풍에 6%대 강세…삼성전자도 21만원선 회복 시도 - 센머니",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PNnFHY1gwc3F4dVp4SzBOODhyRFJ0WmVhWGtzX2lWNVNDblE5MUFmcEVCSFVWYnUtbUR2SnhPRlBoZUc0LXJ5aVplanI4YV9fWjVYMFg5NlM3LTBLdUlmMEtGWjJHeVhUcnZ0Ng?oc=5",
       "date": "2026-12-04 10:02",
@@ -718,7 +1019,7 @@
     },
     {
       "title": "수출 1조달러 시대 연 무역인 628명 포상 … 삼성전자 '2000억불 탑' - 뉴데일리 경제",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtTWMwLTRLZEkwVEE4QnJDUHJTYzY2NHFWTFhmUUFZUkEwc0djeXhmOVlYbTFqVW0zTVgwNWZlMm02T3pwSWdzVml4Q2pDZWV2bTU5TXJNb0dEVGZCY2QxYUplOXhRaWNrV2JMLWxQTFdjTHROWWJCNkZNNNIBgAFBVV95cUxQR3NtQ3VwbzNXdkI4TnVUVVdNNnVFR0NsU0hDakNVUkFUQjZ3d1hjaFdmTDNnbE9VdW51enJvMVYtWGUyUGU4N0NpZGpHLUhyaEtkNTVBV1BpWnRhVUdnNVo3cUFYZWhUQ2ZGLWg1M2wxMkE1dTVvb1ljb3ZLcko0Uw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR3NtQ3VwbzNXdkI4TnVUVVdNNnVFR0NsU0hDakNVUkFUQjZ3d1hjaFdmTDNnbE9VdW51enJvMVYtWGUyUGU4N0NpZGpHLUhyaEtkNTVBV1BpWnRhVUdnNVo3cUFYZWhUQ2ZGLWg1M2wxMkE1dTVvb1ljb3ZLcko0U9IBgAFBVV95cUxQR3NtQ3VwbzNXdkI4TnVUVVdNNnVFR0NsU0hDakNVUkFUQjZ3d1hjaFdmTDNnbE9VdW51enJvMVYtWGUyUGU4N0NpZGpHLUhyaEtkNTVBV1BpWnRhVUdnNVo3cUFYZWhUQ2ZGLWg1M2wxMkE1dTVvb1ljb3ZLcko0Uw?oc=5",
       "date": "2026-12-04 10:00",
       "company": "삼성전자",
       "source": "뉴데일리 경제"
@@ -731,16 +1032,16 @@
       "source": "비즈니스포스트"
     },
     {
-      "title": "[특징주] 삼성전자·SK하이닉스 4~6%↑⋯골드만삭스發 반도체 훈풍 - 이투데이",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5UVVHOVFxOUpjeEdtNU9YbWJYNkQ2aHR2U19OMWdPdzh5VnVpclBCUU0yVnkxZ1BiRU9yRDJOZTlTUTYweHMxVjA5aEJpd25TTFh5Yg?oc=5",
-      "date": "2026-12-04 09:50",
-      "company": "SK하이닉스",
-      "source": "이투데이"
+      "title": "국민성장펀드, SK바이오·퓨리오사 투자 확정 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kN05xSDZUUW5ackl3QkJNVW00OUlKaTFTVTFhUXd1ZzVOV0xOc3BWUk9ZR01zRW1wOFh2STFDcmwzcW1fUFhwMnd6N2k1Z2t6a2NHeDlJSDNZdUlXd3VkUDZJVGhWcnpU?oc=5",
+      "date": "2026-12-04 09:51",
+      "company": "",
+      "source": "TradingView"
     },
     {
       "title": "테스 9%대 상승… SK하이닉스·삼성전자까지 전력반도체 테마 무슨 호재 있나 - 핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rQ3lvQUVOYUVZWERqSlhjWnJVZ3NyTlNVYW1zaGZRX1NUS0VnTkVMT1BQT1N0TFF0Slhja1lHZEl0cXhjVU1kNHd6VHp6OXZnTUlaZXlvelA1elVfeGM2MTRRMElOSzBzdnR5ZkZGUlBGdFXSAXdBVV95cUxQWmNjcTZCd0hPcmRXSWQxX2FWSFZXMXJrck11NjZlRjhVVEdOdXp0eTluZ09td05wWlpCbURIZ2VGb3dYcXVUVVhsUDdfY2ZPeUlVdUt5clFRbGtZZVQ1NFZiNmNwaGp1dE5DWU9BVUdLWEphdFZoMA?oc=5",
-      "date": "2026-12-04 09:48",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaY2NxNkJ3SE9yZFdJZDFfYVZIVlcxcmtyTXU2NmVGOFVUR051enR5OW5nT213TnBaWkJtREhnZUZvd1hxdVRVWGxQN19jZk95SVV1S3lyUVFsa1llVDU0VmI2Y3BoanV0TkNZT0FVR0tYSmF0Vmgw0gF3QVVfeXFMUFpjY3E2QndIT3JkV0lkMV9hVkhWVzFya3JNdTY2ZUY4VVRHTnV6dHk5bmdPbXdOcFpaQm1ESGdlRm93WHF1VFVYbFA3X2NmT3lJVXVLeXJRUWxrWWVUNTRWYjZjcGhqdXROQ1lPQVVHS1hKYXRWaDA?oc=5",
+      "date": "2026-12-04 09:50",
       "company": "SK하이닉스",
       "source": "핀포인트뉴스"
     },
@@ -752,25 +1053,18 @@
       "source": "지디넷코리아"
     },
     {
-      "title": "삼성전자, 4나노 광엔진 구현…반도체 삼국지 ‘빛의 전쟁’ - OBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OY1dZRGEwNnp1ellWWFF3eEN3bGhsZlBEWmhILUVsOGJLWm5rcDJ0WnVxcWdPNlpsRkZWd0xxU3Izc3VPRzdvWWZidGdFbFJmTzdJT25aQXhUTVk4dWFYZEg1aXVNRFRNNlE?oc=5",
-      "date": "2026-12-04 09:38",
-      "company": "삼성전자",
-      "source": "OBC 뉴스"
+      "title": "삼성전자·SK하이닉스, 7거래일 연속 상승…美 반도체주 강세 영향 - 산경투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nSE1HSUdOam1oRkpNQW1yREh6TG9KS1FkZE0wZUNYZzVRdEd2WmVZY3lvdllFdVNjUC1lNGRLVEt3d3VKOG9UbTlodHpTMlNwcW1sb29KQ2VmQWNvc2FWWGw5M2J4RWlVOGZjMUNmdnrSAXRBVV95cUxNdXV3aWRLTENMZjJkeS04VFlwaWlHVkdWVmR6dElManY0Z0JCTEpzRU1VXzh6T3YzaVk1akp4aDBiTjBsQTBFalBoaHBxUHNHZFR0bnZpVjZaQjVfcVBCaGh6UDJrVmRWaUhkclhRcFl5RHhldA?oc=5",
+      "date": "2026-12-04 09:30",
+      "company": "SK하이닉스",
+      "source": "산경투데이"
     },
     {
-      "title": "“엔비디아 주문 줄어들까 걱정” TSMC 외국인 지분율 2005년 이후 최저｜Global Money Club - 중앙일보",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04SjZPNFRITlJXSWtERU9GRzhMQlB2ZVd6bkJ6UkY3R0RyYWNGTFMwZW1DQjVRNjFsUnVnMEJ3cFh5VUJkcGUxZ3ZCcGNVeHBROGx1OGxXdzVqSVk?oc=5",
-      "date": "2026-12-04 09:36",
-      "company": "TSMC",
-      "source": "중앙일보"
-    },
-    {
-      "title": "젠슨황 사태에 TSMC 외인투자 이탈…외인 지분율 21년만에 최저 - 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvd3hJRWhHV1NPeHJ2OGFTY2RTUVJ6dGN0YjN4MUxnSG9JeVVwT290bnVEZXg3SEtPTExxMHB6Q3JtS3dIRzAxTkl1Uml0QnRHZVdvQ0lxa1VyUXMyc3FqM1E5LXBIODQ?oc=5",
-      "date": "2026-12-04 09:33",
-      "company": "TSMC",
-      "source": "뉴스1"
+      "title": "코스피, 美 메모리 반도체 훈풍에 5600선 회복...삼성전자·SK하이닉스 강세 - 핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9oNGM2bEZCZ2dSalFRQU1FNWhmdFQ3M1ZkU08yVXcwcm1wQTRRTGxpSzhiNWd2akJKUENWa2RIaTZISE1aRVRmWnZBYnRYYUlkOVZ2eUx1QTlHMXJBN3NWYzBDTF9EZ2xRTU41WE1LMTREeDhiYW9n0gF3QVVfeXFMT2g0YzZsRkJnZ1JqUVFBTUU1aGZ0VDczVmRTTzJVdzBybXBBNFFMbGlLOGI1Z3ZqQkpQQ1ZrZEhpNkhITVpFVGZadkFidFhhSWQ5VnZ5THVBOUcxckE3c1ZjMENMX0RnbFFNTjVYTUsxNER4OGJhb2c?oc=5",
+      "date": "2026-12-04 09:24",
+      "company": "SK하이닉스",
+      "source": "핀포인트뉴스"
     },
     {
       "title": "엔비디아 CEO, 반도체 우회 수출 가능성 인정 - NHKニュース",
@@ -785,13 +1079,6 @@
       "date": "2026-12-04 09:23",
       "company": "제주반도체",
       "source": "아시아뉴스통신"
-    },
-    {
-      "title": "코스피, 美 메모리 반도체 훈풍에 5600선 회복...삼성전자·SK하이닉스 강세 - 핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DQk1USlJ2czJkTzkxZFdoU0wyb2h5UC1lNzZqT25wWkxUMUhkbE9jMVA4M1FDWVNtbzduaElMUnlneEVKVEZHM1JOaUZYclE2Tk1DVlBiaEtYak5DeXdlaTZTemZBM1FqZnRvbGlXQTRVSjjSAXdBVV95cUxPaDRjNmxGQmdnUmpRUUFNRTVoZnRUNzNWZFNPMlV3MHJtcEE0UUxsaUs4YjVndmpCSlBDVmtkSGk2SEhNWkVUZlp2QWJ0WGFJZDlWdnlMdUE5RzFyQTdzVmMwQ0xfRGdsUU1ONVhNSzE0RHg4YmFvZw?oc=5",
-      "date": "2026-12-04 09:22",
-      "company": "SK하이닉스",
-      "source": "핀포인트뉴스"
     },
     {
       "title": "SK하이닉스 139만원 돌파 시도…그린리소스 급등, 반도체주 무슨 일? - 핀포인트뉴스",
@@ -857,20 +1144,6 @@
       "source": "네이버 프리미엄콘텐츠"
     },
     {
-      "title": "SK하이닉스 ADR 6.88% 상승…HBM 후공정 한미반도체 다시 주목 - 핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KNlBMMEJiUXBiazkxQ2p6a2U2b2JoVjloUlF0U2hCc25kaWg2UVNYSGtIcnI5SEF2UkVVZ2FNS282ejNzSXpYVkE1N3JTUlJBbDQ1OFZuaWNiaVg4OXR0M1B3RkQ0TlgybUJRUGxqZmw3RHPSAXdBVV95cUxOZTVCc0dPZ01WM29WVWRldW4xU2p3eHZ0Q1hVcmo0NEFSekJIQUg0UHNVbmRjcVpCWmFXRThQd0hUR2doVEY0YXVfQ2t1WlVpZ0hDV3RxZW0tY2s1aEZ2S1JvQ1puZmRRVDRhNWhiU3lNcG94akx1aw?oc=5",
-      "date": "2026-12-04 08:41",
-      "company": "SK하이닉스",
-      "source": "핀포인트뉴스"
-    },
-    {
-      "title": "테스, 램리서치 독점 'BSD 장비 국산화' 주목…\"연내 HBM향 출하로 내년 최대 실적 경신\" - 프라임경제",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lYk12MHVHNVdtXzlDbEY1NjhUVVphT2VtazdxUzZtczh6eWxTTjFJbllYLXJrY1FWcHBjUXl4X18waWc4NzAyU3NxODVmVU1qUGxycnhnWVAwRGRUMUpGRkl6ZEI?oc=5",
-      "date": "2026-12-04 08:41",
-      "company": "",
-      "source": "프라임경제"
-    },
-    {
       "title": "엔비디아와 손잡은 세레브라스… 한미반도체·이수페타시스까지 매수 뜨거워지나 - 핀포인트뉴스",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFc0l4T0lWejd3TWU4X3Z5c3lYZ05TT2lMdWdvZFJESUZXMWJVSk9ka25sV1BCS1hNUlg0OFRFSXRzS0gwLURtLTExNm9FMVo2Q2NQbTYzWGd4WDd1VC11akZDdVJtY01JRVZJVFZmdnUtSnRoN2440gF3QVVfeXFMUEVzSXhPSVZ6N3dNZThfdnlzeVhnTlNPaUx1Z29kUkRJRlcxYlVKT2RrbmxXUEJLWE1SWDQ4VEVJdHNLSDAtRG0tMTE2b0UxWjZDY1BtNjNYZ3hYN3VULXVqRkN1Um1jTUlFVklUVmZ2dS1KdGg3bjg?oc=5",
       "date": "2026-12-04 08:32",
@@ -899,6 +1172,13 @@
       "source": "알파경제"
     },
     {
+      "title": "엔비디아 CEO 제안이 몸값 높였다…르네 하스, 파격 보상 계약 체결 - 알파경제",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwTi1VNUg1WnhINVl6czJmc3ZGZTFJV2lldDJ6SlNJQzF6RWxPOFkzTFNwMDA0S045YUMzVjFKdGhmZHBVemt1RllLcHlfbm9fQ0UzT2c1OFhjR2F1bmhJQjZJUy1jbmlaa1NHb0tR?oc=5",
+      "date": "2026-12-04 08:14",
+      "company": "",
+      "source": "알파경제"
+    },
+    {
       "title": "美반도체 훈풍…프리마켓서 삼성전자 3%↑ SK하닉 5%↑ - 뉴시스",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Fc2QxR3FZeW1RMlJKT1lVZm5MREtaT1RBNFI2c3cwR0ZUMDFZaURvQ2Ztd0Z3SHpXLVFNVUw2Uzd2UWR6bWhraFVNZTNkVWJBcF9KbXBqVU80Ukx3VVRoMjJwYnVLaHI4b2tIekFXRThrWXZFRFlZRdIBeEFVX3lxTE9Fc2QxR3FZeW1RMlJKT1lVZm5MREtaT1RBNFI2c3cwR0ZUMDFZaURvQ2Ztd0Z3SHpXLVFNVUw2Uzd2UWR6bWhraFVNZTNkVWJBcF9KbXBqVU80Ukx3VVRoMjJwYnVLaHI4b2tIekFXRThrWXZFRFlZRQ?oc=5",
       "date": "2026-12-04 08:09",
@@ -907,8 +1187,8 @@
     },
     {
       "title": "테라다인 5.78% 상승, 후공정주도 동반 강세…두산테스나·테크윙 주목 - 핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QWmNRdjBBQVIyc1NEZmNSZjd0TFFjM2lLbGNYWjJ1aHlVcmdvTFVNY3czMm9qeU1ja0g0V3dTaWRId2Jta2Z4alpqNU5RVGNGblpYeVFfUWdERUI1dFRmSmZpSFlNWUNZNUhWRERtQmtjQjjSAXdBVV95cUxNTktHSDN6MmtEVUJvQzJsSjhHTE9BaGNlYWtsZ1lwRi0tRlhYb1JGMlBDdzhnUUxWWmduNUtTS2E0a3FMZkg0YUNHZFAwRjBDN2dKbVBodTZRcFgxd2szVW9EeEpJUjBFa0hEbTFJdGJLNkdPSmF2aw?oc=5",
-      "date": "2026-12-04 08:06",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OS0dIM3oya0RVQm9DMmxKOEdMT0FoY2Vha2xnWXBGLS1GWFhvUkYyUEN3OGdRTFZaZ241S1NLYTRrcUxmSDRhQ0dkUDBGMEM3Z0ptUGh1NlFwWDF3azNVb0R4SklSMEVrSERtMUl0Yks2R09KYXZr0gF3QVVfeXFMTU5LR0gzejJrRFVCb0MybEo4R0xPQWhjZWFrbGdZcEYtLUZYWG9SRjJQQ3c4Z1FMVlpnbjVLU0thNGtxTGZINGFDR2RQMEYwQzdnSm1QaHU2UXBYMXdrM1VvRHhKSVIwRWtIRG0xSXRiSzZHT0phdms?oc=5",
+      "date": "2026-12-04 08:09",
       "company": "테크윙",
       "source": "핀포인트뉴스"
     },
@@ -918,6 +1198,13 @@
       "date": "2026-12-04 08:02",
       "company": "AMD",
       "source": "제민일보"
+    },
+    {
+      "title": "‘용인반도체클러스터 라온프라이빗 파크원’ SK하이닉스 최인접 입지 ‘눈길’ - 리얼캐스트",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85XzdDd1poV0duQUNNQ0lsTlEzN01mSm5fUEFJeks1NFM3YXROYmd2WjdlWGoxSF9NUnNvRk1TakxjWmNNYnpmaXJKdGVCWURkT0JtdXdxSjhOaEd1eUp1Q0haRi1vQkl00gFsQVVfeXFMTlN3cFMxd0RiUDdPcWFLbWx0SVJyYVBiZ2pKTm1QZGhwc3JydmZ4RU1YTmpUTExOY1VHYWRqSS1jd3JNQ2dxaGRmcmFlRms1RzVkdUNkeTJ0X016Sl8tNjNsNkZQbDVIal9FbnVF?oc=5",
+      "date": "2026-12-04 08:00",
+      "company": "SK하이닉스",
+      "source": "리얼캐스트"
     },
     {
       "title": "엔비디아 영입설에 깜짝…ARM, '연봉 800억' CEO에 추가 보상키로 - 이데일리",
@@ -934,11 +1221,18 @@
       "source": "شبكة تواصل الإخبارية"
     },
     {
-      "title": "AI 암호해독 공포에도 美반도체지수 4% 상승…AMD·마이크론 급등 - 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tb2tjVFhLUDZuM3NxUEFWVFJEUkIxMnJQWFNrQVRITUtMOFl4WVNjVDQ3dl82MXpXSmxRQlcxTGxPOTBhTmt2NFI3RnM3bGYyTVlUTVBySEJzSFJWNVdKU2lYbE9sck0?oc=5",
+      "title": "반도체주 반등 속 암 홀딩스 3.51% 상승 마감 - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kMHQ5WVNadlJmdmVpaFlGUDdqT1hzYjRWZUtGNUNXY0J1Qk1ZcWkzeTgzNm1NbzhIWm9aUjdUTEdKZ1lpbThVcC02aWdZUkFweWhR?oc=5",
+      "date": "2026-12-04 07:19",
+      "company": "",
+      "source": "شبكة تواصل الإخبارية"
+    },
+    {
+      "title": "AI 암호해독 공포에도 美반도체지수 4% 상승…AMD·마이크론 급등 - 부산파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzSUlGWVRTR3ZtTm5OMDRLbmtWLXlwYzVfRmxzTDZCc1JrYU9lM1E1bHRFRlM4ZDFBTGtSbVEtZ0ZYVllmYW1Jd0JJRGtTOEl2cGJsWGJtWkdod01u?oc=5",
       "date": "2026-12-04 07:09",
       "company": "AMD",
-      "source": "뉴스1"
+      "source": "부산파이낸셜뉴스"
     },
     {
       "title": "뉴욕증시, AI발 보안 위협 우려 속 혼조⋯AMD 7%대, 마이크론 5%대 급등-팔로알토 14%대 폭등-애플·MS 1%대 하락 - 이코노뉴스",
@@ -962,6 +1256,13 @@
       "source": "شبكة تواصل الإخبارية"
     },
     {
+      "title": "삼성전자·SK하이닉스, AI 투자 선순환 수혜 기대-KB證 - PRESS9",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tcUk3a0UydGpXTExheHM5YnQ5T3BlaG5qeVRRVDBnOUFGaXJ5b09UdU5RWHgtbk1jelhYREFBQU1jU3VMWjUtTldDdngwV2xORlF5a05WSk94bHZCbV9PZjBMWDM?oc=5",
+      "date": "2026-12-04 06:57",
+      "company": "SK하이닉스",
+      "source": "PRESS9"
+    },
+    {
       "title": "[뉴욕증시 마감시황] 나스닥 반도체주 급등, 코스피 랠리에 '주마가편'되나…하이닉스 ADR 6.9% - https://www.moneystorm.kr/",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnZXdiWUtPYmlpR2t3M0lySFQ0MUI5X0RadjJJMnU1UWtIcFhVYm16Z1NYVnNEMGNuRXhUaU5hODJxaFFqNDQzUzhsdzZJVEZXNjNIVGNWREo2R1VocDZUbWFfZC1yTUxBS0E?oc=5",
       "date": "2026-12-04 06:55",
@@ -977,8 +1278,8 @@
     },
     {
       "title": "미국증시...반도체ETF·AMD·NXPI·샌디스크 '점프', 무슨 일? - 초이스경제",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRWDI0alZ5b3hNN3JDdHJOSVFRZkhfbkdqTjRLaVNvZHpuUDhsT3dLb3BNQjRTdXhIZi1ZUm92cHk5Qy1GMGtJajZtbWM2dUthLURhblpuQXFmNmRkV3ZRdGhRWEg2ZkRrSHNxdkdMdHfSAXNBVV95cUxPSzFmYUtmcS12YWd2SWE5a1d3MXlOMUo5d0R5ZzdkRy0wY0RZTzhLODNubmZTNlJDZnVKdGh0dFEwdXRWZFVtYXRwdUVzZmdTdXlYUzg3UXZ6Z2NzeldVbjhWRmtwSjBzRlMyUTRRbDRZV20w?oc=5",
-      "date": "2026-12-04 06:35",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LMWZhS2ZxLXZhZ3ZJYTlrV3cxeU4xSjl3RHlnN2RHLTBjRFlPOEs4M25uZlM2UkNmdUp0aHR0UTB1dFZkVW1hdHB1RXNmZ1N1eVhTODdRdnpnY3N6V1VuOFZGa3BKMHNGUzJRNFFsNFlXbTDSAXNBVV95cUxPSzFmYUtmcS12YWd2SWE5a1d3MXlOMUo5d0R5ZzdkRy0wY0RZTzhLODNubmZTNlJDZnVKdGh0dFEwdXRWZFVtYXRwdUVzZmdTdXlYUzg3UXZ6Z2NzeldVbjhWRmtwSjBzRlMyUTRRbDRZV20w?oc=5",
+      "date": "2026-12-04 06:45",
       "company": "AMD",
       "source": "초이스경제"
     },
@@ -1088,6 +1389,13 @@
       "source": "글로벌이코노믹"
     },
     {
+      "title": "Hunterbrook·The Bear Cave, SoftBank의 Arm 지원과 AI 투자 부채 부담 지적 - Investing.com 한국어",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ONE5pMVE2VFZWWldCejNaeDBZdTJVd1ZkQVFNZjgzS1l0T0lfWG53c0dQTW1TZm51aWtYSS1icENJMFNiLXZMYVdqT2dUTVZrV0RBLUhUaUduMmpJQlFsSlJyX09wV1VBOUVkQlZBcWg?oc=5",
+      "date": "2026-12-04 03:32",
+      "company": "Arm",
+      "source": "Investing.com 한국어"
+    },
+    {
       "title": "Analog Devices Inc (ADI) 주식 움직였습니다 상승 3.25%에 12월3일: 전체 분석 - TradingKey",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOai1KTEhudlFaakFwVnRFWUZxVVFjUEZxamFGRzNrU002VURDbTROOUlPaTJnNVdFLUJjRTdlZDZqVHNQLVZuZTlsRGwtWGJzSmx1VW9JSmNwYTBWUWtSUkY4dkViTjFLekJGMXc0MTJBZWZocHd5VW9vM1V2WWRUaHdEV0NFLVF6UjlrRVpR?oc=5",
       "date": "2026-12-04 02:17",
@@ -1144,11 +1452,32 @@
       "source": "중앙일보"
     },
     {
+      "title": "10대 로펌 대표 구속, 반도체기술 유출 사건 연루됐다 - 미주중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QRUhfLXBUUFpnXzJLVTdCSWhDbGZ4NVpRVzFPZElacDFZcm95Y1N2bDNzRjM0WFRfNWJLYU5Ram1tNVUtX0hOV01LOUxsQ2NGNlZpcWtZS19ydEZEVGs5bGVR?oc=5",
+      "date": "2026-12-04 00:22",
+      "company": "",
+      "source": "미주중앙일보"
+    },
+    {
       "title": "KLA Corp (KLAC) 주식 움직였습니다 상승 3.44%에 12월3일: 변동을 뒷받침하는 사실 - TradingKey",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVkJ6MnppTTVKZldrRWpQVXpKWXE4YVQ1NHJyclk4VlFISmN3XzFWWDZpUTBUdGFiaXFNNEJfVHVqRGZTT1VRNkdlUXBYQ0NCa2FNeWY1MGZnQ29DVlhGZUhrYjNtcWVTWW43REtvTTZzeWtic2g3RmdVS0w5RVBieFB3YlRwSFNKVnVBYkZ2Zw?oc=5",
       "date": "2026-12-04 00:16",
       "company": "KLA",
       "source": "TradingKey"
+    },
+    {
+      "title": "실적 호조가 KLA(KLAC) 투자자들에게 어떤 조치를 요구할까? - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdGcyX2NQd25OUTNkMFpYNDlsQlQ5VWZxeEFZLUVncllmWVYwM0VZUTdxSnpib0FuTmlEbjktb3ZkeFNkdnZkQmJZVnpDQXJMS2F0LTZGY3lNQlM5NHYxODF3bExnV0g5SnFvbmlyemJHQTRtaTVGQk9aMEtScnd6eEpyd1BveHF0R3Y0Zkk0ajPSAZYBQVVfeXFMTm90dFdkQUNLYkx2NnBLdjhPakhkT0lsZE9IeFNwX2l6U19yeFdfM3lseXpFdnYtMW1sYUVHQTc0Z0tkRXBLWnBxNEd3cnk4SUdoSC1BSUZZdk9ncnY1ZVhpVGRRY2h0SXVqYmlLWlVOckQ5ZmZZZzVvNUJkY1BzWUk4TXpGLU5FRE9CUkRKdEhvZW1VTnN3?oc=5",
+      "date": "2026-12-04 00:15",
+      "company": "KLA",
+      "source": "Simply Wall St"
+    },
+    {
+      "title": "세계 독자 AI 모델·자체 AI 반도체 개발 경쟁… 대한민국, AI 기술주권 확보에 나서야 - 아시아통신",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81RmQyd0ZhVUF4bno1SXdVLWhpOGMtanUzME1CS2t4NjE2SW0wZ0dyUDVlSGdybGNhQWJzMkR4SU4yOWlVejRIM19SMkFoMXBydzVYWjIzaXNrMGM?oc=5",
+      "date": "2026-12-04 00:02",
+      "company": "",
+      "source": "아시아통신"
     },
     {
       "title": "골드만삭스, 반도체주 등급 조정…마이크론 테크놀로지·MKS 상향, NXP·Onsemi·Camtek 하향 - Investing.com 한국어",
@@ -1177,13 +1506,6 @@
       "date": "2026-12-03 21:51",
       "company": "",
       "source": "Investing.com 한국어"
-    },
-    {
-      "title": "삼성전자 “美 반도체 공장 11개 지을 땅 있다”…추가 투자 재확인 - 헤럴드경제 미주판",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qLU9JYlJ2ME9uZ0o4Uk44QjJMaTdzZjBlUXpmb2t1ZzJPWGgxaHdRZzI2Q1JTMk9lUFVIWGRyLXhDTmdMRlNDTXd6TW9FQUZ1a0ZhZVJfUVJkcEhMSmNWVQ?oc=5",
-      "date": "2026-12-03 20:43",
-      "company": "삼성전자",
-      "source": "헤럴드경제 미주판"
     },
     {
       "title": "SKC, 반등 경영 역량 집중으로 임원 조직개편…반도체 사업 리더십 승부수 - 메가경제",
@@ -1226,13 +1548,6 @@
       "date": "2026-12-03 17:39",
       "company": "SK하이닉스",
       "source": "디일렉"
-    },
-    {
-      "title": "한미반도체 주가, 12월 3일 애프터마켓 182,700원 3.51퍼센트 상승 - 중앙이코노미뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4cDh0VEVXWWF6NFJkOGFDWW9ETmJONGxkRHROSlM2XzdLWVdkdGgzRHBOcC1RVGNHVXFVbjFqWktOMW1yTUw0RVJveXBrTU9SOE5vMWdHV2hraHliQ3pJZmJkVjFYRUFOQlRUMHYzOUZSdw?oc=5",
-      "date": "2026-12-03 17:37",
-      "company": "한미반도체",
-      "source": "중앙이코노미뉴스"
     },
     {
       "title": "[어바웃C] SK하이닉스, CFO 직책 신설…김우현 역할 커지나 - 블로터",
@@ -1284,13 +1599,6 @@
       "source": "전자신문"
     },
     {
-      "title": "대만 반도체 성공, 산업정책이 남긴 교훈 - 캐어유 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0UVRwdnFrTUV4aGlsT0I5eTdLbEZHTi1lT0dSSjRqREVKMVBpODIzTVRFNGswcjVWZ05qSWxjVkdnemplSW5tLUdic3VWa3M0NUZPbmExN1BBQlpfTkkzMUpfZ1VrWUFieERMb3h3?oc=5",
-      "date": "2026-12-03 17:00",
-      "company": "",
-      "source": "캐어유 뉴스"
-    },
-    {
       "title": "SKC, 2027년 정기 임원 인사…ISC 이상락·SK리비오 최달병 - 소셜밸류",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XZjBTSXNMTXBPSm9fM0htMHd5NUREY2drV1Y5NVNIWktiTFVEdzdZVEM1NFQ0dW91aVhqWlhBTXZtdlpMclJZM19LZktRWGt6MFdpaXFOeXJNcVhkc3FTN1pkamdfdkJxRnVOX9IBbEFVX3lxTE1XZjBTSXNMTXBPSm9fM0htMHd5NUREY2drV1Y5NVNIWktiTFVEdzdZVEM1NFQ0dW91aVhqWlhBTXZtdlpMclJZM19LZktRWGt6MFdpaXFOeXJNcVhkc3FTN1pkamdfdkJxRnVOXw?oc=5",
       "date": "2026-12-03 16:56",
@@ -1298,18 +1606,25 @@
       "source": "소셜밸류"
     },
     {
-      "title": "MLCC 생산능력 최대 60% 키우는 日 무라타…삼성전기와 AI 승부 - 마켓인",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40X2I4WHBtczVxTnhZYmc3alEyYWg2M25wNXZXbEplc3VsTENhM1Q4OEJZeFp3RWVuaVQtX3JxVHZmT3ExVkktOHdNTEY4cC1aQ1RiUDNBaEZQdnJwajVxdkNNRFZOZkN0N2t2a3k3YTltcTQ?oc=5",
+      "title": "MLCC 생산능력 최대 60% 키우는 日 무라타…삼성전기와 AI 승부 - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQkxhV0lVVnpQUGFlWlkwbzFuSlJ0M25IdmkxQl9xYnFzVUY1VkJSR3F4WlBBQ0lsWE5xcUltc1pzVXFoME0zUlpCdGpIWl9TQmhnR0tYOW42cG5QdUpLM2ZXaE5ZdXB1RGtqU1AxQUJ3U2h1dW5XTEdlVm56TzNqWQ?oc=5",
       "date": "2026-12-03 16:55",
       "company": "삼성전기",
-      "source": "마켓인"
+      "source": "이데일리"
     },
     {
-      "title": "[르포] ST, 미래 엔지니어에 ‘진짜 개발’을 건네다…세종대서 ‘STEM your way 2026’ - e4ds news",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NSlZTdXNUV1dPRmdyT3Z6YUJ1RDVrOFFoTk81UjVBVWdoN0NHOVpZRzV1V3BjaXZqMU5hX1JUM0dWRkh1TVpKejktY0RnZFktcVhsejlR?oc=5",
-      "date": "2026-12-03 16:36",
+      "title": "[다시 뛰는 K증시-上] 실적·환원 확대에 금리·환율 ‘꿈틀’···삼전·닉스 중심 K증시 딜레마 - 시사저널e",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HclUwOVdVeFBBWU9MYlozQnoxU2pLOE54WGVjeE4ySGZ5eldoY2hXWWt6NG1LNHUtVlRSSVhjNTZPMEFxQUZMN1ZEY1Exd3VETFFBMV9XSGpNTjB2QTBjVHZXa29fTVcweVQ4aWxKQjdpd9IBdkFVX3lxTFBkMWNxbzg0WlltOWxkbVZxdWxnYVBaUjBBNEdoVWlHeEg0ZGJuR1BWVl85bFQybFVTMjNHaGNPV2IxSDRKSHlaUkZ5UTJhWS13UWtJRTZWbUxUX2NsMDdtZ3l6Tk5tQ24zbDFFRGJtQmlPVEtFZHc?oc=5",
+      "date": "2026-12-03 16:41",
       "company": "",
-      "source": "e4ds news"
+      "source": "시사저널e"
+    },
+    {
+      "title": "삼성은 ‘개발 직할’, SK는 ‘고객 밀착’…차세대 HBM 조직개편의 두 해법 - 비즈한국",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU0p4d3p5U195VUFJNlRMbTlodTdnY3lKOENNdVZiN2N0X25yb2V6emk1SnktU3JMU2ZvR2VhLXNKNmhobS1WMzBGdXdlaWlGRU9UbVE2R1g0bnF4aFY1NUV0RmFwdUI5TFozek1WYU1HQjlHVU5aMm1KcHBsc1NCcQ?oc=5",
+      "date": "2026-12-03 16:34",
+      "company": "",
+      "source": "비즈한국"
     },
     {
       "title": "케이씨텍, 삼성전자에 332억8600만원 규모 반도체 제조 장비 공급 - 디지털투데이",
@@ -1331,6 +1646,13 @@
       "date": "2026-12-03 16:14",
       "company": "케이씨텍",
       "source": "톱스타뉴스"
+    },
+    {
+      "title": "SK하이닉스, 美 빅테크 전담조직 신설…맞춤형 AI 메모리 공략[종합] - 아이뉴스24",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqeXc0aEtsTENFdFVfTzJUa1J2SGt3UkgzZlExbjM4WkFfNXNMVWd1RS1Pb1IyTm1FRXlxNzBvVTR6TDVhNGFVZUtiNA?oc=5",
+      "date": "2026-12-03 16:10",
+      "company": "SK하이닉스",
+      "source": "아이뉴스24"
     },
     {
       "title": "케이씨텍, 삼성전자와 332억원 규모 반도체 제조 장비 계약 - 데이터투자",
@@ -1359,13 +1681,6 @@
       "date": "2026-12-03 16:01",
       "company": "SK하이닉스",
       "source": "OBC 뉴스"
-    },
-    {
-      "title": "\"성과급만 7억, 세금만 3억\"…삼성·SK하이닉스 반도체 직원 '역대급 보너스' 언제 받나 - 경제시그널",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wcGcwRlJXMWl0YWVOV1lyVkszbUdlMUJzb3pMTk9POTRMc2pBOFpiNUVaZkFVdlZSd20zeVVWS2xmQzJOM2lZU2dpUGxaYzdRREQyalBWSUhELUhaMnZGUkk0RTc0Qm1HU050YmctNFozMU0?oc=5",
-      "date": "2026-12-03 16:00",
-      "company": "SK하이닉스",
-      "source": "경제시그널"
     },
     {
       "title": "[Why] 美가 견제하려는 건 中 반도체인데… 네덜란드가 반발하는 이유는 - Chosunbiz",
@@ -1410,11 +1725,11 @@
       "source": "비즈니스포스트"
     },
     {
-      "title": "[마감분석] 주성엔지니어링 3.56% 상승 17만1400원 마감 : 기업주식정보 - 재경일보",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GRkhaZXRSTS1QQVZLdjJqb1dsWnhfMGc3WV9vazhtTUUyTnZqd3RFYU1zTlJBNloyc3FHeG9zbGVtTlYtckl1LU9Cbw?oc=5",
-      "date": "2026-12-03 15:50",
-      "company": "주성엔지니어링",
-      "source": "재경일보"
+      "title": "[풍문레이다] 대륙아주 김대희 대표, 삼성전자 자회사 중국에 반도체 기술유출로 구속... 돈만 되면 다 하는 법조계의 파렴치한 민낯 - NBN미디어",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WSnZ1UFJ4bWhNdzhlMkV3bWVONzZCV0haaGV4RGZHNVBpbXdnVkpTX3A2VVpOZ3A0TGE3d3c0LWdYQm5Dd1Q4NDVZWjhQWGc4SktfVGcxWXZZaE85LU5fOVBPWXRqZ9IBakFVX3lxTE4tZVJCX1ZReEw4TXFabVE1dEs1WkhndXl1UVhaWTJ0b1ZRSENrT1dDaGhWVGxJOXNOa1R0R0NEd01RSEx4OUMzV3JuNUtqdnRWOGsxdjBnSXZLWkhmUFNscUpvaVlkN20yT3c?oc=5",
+      "date": "2026-12-03 15:42",
+      "company": "삼성전자",
+      "source": "NBN미디어"
     },
     {
       "title": "SK스퀘어, AI·반도체 투자 역량 강화…SK하이닉스와 인력 교류 - 파이낸셜뉴스",
@@ -1425,7 +1740,7 @@
     },
     {
       "title": "한미반도체 주가 6,700원 상승 후 장마감 - 아시아뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BcER4bmFNYndIZVhXelY0Ull0NHpqZUtVM2V1bDlsX3lQWVN0RWVJRVZNNWxzMGlneUNBWXJZdFF2OFJGWElpNjYwb1ZBaTdtTjJoOURsSW1PM0tr?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WQ2NvNG85SnpsT25pOVJVTTk2Z2tpVVJIeTAxeFFVUGl5MHc4UGFKTUotTjViLXZLbGV2LTNPdXQ0ZW1RLVNCeUlyM2puQVdtX0REYjR1S21UaXY2MUQ4R2pKZm4zWjFhdHlnWXJrSFBHMTFM?oc=5",
       "date": "2026-12-03 15:37",
       "company": "한미반도체",
       "source": "아시아뉴스통신"
@@ -1445,8 +1760,15 @@
       "source": "핀포인트뉴스"
     },
     {
+      "title": "반도체 회사가 시공까지 직접…SK하이닉스, 팹 건설 전담 조직 신설 - 아주경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJd1kyZ0ptNlBiZ0pLTXFzMkhseW14S0E5UXBFVGVYNHMxNHhKZFcwb0RieG8yUEtsX3I2eU9nWF9JRklRcGc5VXV0aUY5WUx6Sk0yU2VmS0FIUdIBWEFVX3lxTE1YMGZuUnpNSmt6YTV3VjZOdkN4b2MzZXFsWXo1NTBKLThZTlF5VGc5N3JyWVh2LS10UHoyMGRNeFJ3ak1ZRlFWSHY2UzQ1RGxGSGllQUxDeWQ?oc=5",
+      "date": "2026-12-03 15:06",
+      "company": "SK하이닉스",
+      "source": "아주경제"
+    },
+    {
       "title": "SK스퀘어, 글로벌 AI·반도체 투자 강화 … SK하이닉스와 인력 교류 - 뉴데일리 경제",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9nVjhoc2JpTDE1Y2paZVVCeGNiUkVzeDJEWUFLQ1Y5RTZyWE1FQmZsQk03Vk5fd01XYy0zd2hGUjlxNm9Zc3hDZjhvTFd2bWg1bmJCMmMwYndiX2diZno1cURNUnZUSmwyUHNRWVRNZXhLbXQxbzdXa0NsQdIBgAFBVV95cUxOdTJRUmExWFVtbEI3akgzNHJ5S0hwRnB3VmNWcXp1OFVLWTZLejBQN0Q1aEJEY1ktbldpYnNKUkdqN2RyWVdoa0hxYndpNVprX0FOZk8zckZMRmZtS1c3cmd5UUd3MGM1bnJRd2tDUWhoeVJZQkR1Y1FmYVJ3c3hJRQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdTJRUmExWFVtbEI3akgzNHJ5S0hwRnB3VmNWcXp1OFVLWTZLejBQN0Q1aEJEY1ktbldpYnNKUkdqN2RyWVdoa0hxYndpNVprX0FOZk8zckZMRmZtS1c3cmd5UUd3MGM1bnJRd2tDUWhoeVJZQkR1Y1FmYVJ3c3hJRdIBgAFBVV95cUxOdTJRUmExWFVtbEI3akgzNHJ5S0hwRnB3VmNWcXp1OFVLWTZLejBQN0Q1aEJEY1ktbldpYnNKUkdqN2RyWVdoa0hxYndpNVprX0FOZk8zckZMRmZtS1c3cmd5UUd3MGM1bnJRd2tDUWhoeVJZQkR1Y1FmYVJ3c3hJRQ?oc=5",
       "date": "2026-12-03 15:02",
       "company": "SK하이닉스",
       "source": "뉴데일리 경제"
@@ -1466,6 +1788,20 @@
       "source": "뉴스웨이"
     },
     {
+      "title": "삼성전자·SK하이닉스, 내년 영업益 1000조 돌파… 반도체 수급난 지속 전망 - 미디어워치",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wX0tlamtvMVNPcERkT3BWc0JsR18tRFRNQXNBZ3dLb2JkcmU1MzVkRE1jbWczLW1NNEJxUTRHMzJ4VHd1cGRfc1dZU08yc28teC1fVmxkU3ZMYlVncllVUHRWbw?oc=5",
+      "date": "2026-12-03 14:50",
+      "company": "SK하이닉스",
+      "source": "미디어워치"
+    },
+    {
+      "title": "‘삼전닉스’ 조직개편에 드러난 AI 반도체 경쟁의 ‘새 판’ - 중소기업투데이",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfeWRhS3VVVmVrMUgtc1hSRlJKUlJ0akRZRzR0MDlMRTRhNk1PWUhUcDJBdHZzYTk5ZTZRU0xCRlZ2dnhablBpMXB5ZnJ1ZjR2Q1dDeVUwTk5rOG9IZkgwRWRzUGZMVUF00gFsQVVfeXFMTVU0Mm5BRkdCRlphYWFtb1ZmMEVJMzg5RndfNHJ2b2Vzd2xCdFBHRkFmUFRTVE5MYUYzZzFPVEh3MjNRRDhHMTl0V1I3dUEta2NGMXZKNGpod3doNVJ4bG02dUJjU1RtOUFjVFNu?oc=5",
+      "date": "2026-12-03 14:48",
+      "company": "",
+      "source": "중소기업투데이"
+    },
+    {
       "title": "또 회사 주식 사들인 곽동신 한미반도체 회장… ‘노림수’는 - 글로벌에픽",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTbWFfLWhmdlYwbUluRUhzLXpuWGZNMDBjbmVGRmdWYzhIUVZFN1M0cW5YVEEwT29rZDk2YWtIQ2prcF90dkNnZHRIRTFraXhWOEppa1dxSnA2MktfSy1UdjNxV2dGUHByMF8xZTRUSG1nLWdFRkdYZldpRUU?oc=5",
       "date": "2026-12-03 14:45",
@@ -1478,6 +1814,13 @@
       "date": "2026-12-03 14:45",
       "company": "SK하이닉스",
       "source": "파이낸셜포스트"
+    },
+    {
+      "title": "[단독] 삼성전자, AI로 반도체 계측 오차 잡는다…美 특허출원 - 뉴스저널리즘",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpS0MzcHJCeGxJVWhuTWsxWWFPNy1fUVAzU01aVzVLN3c1RU5BNS1tU3o0N2JxVHRzQksyOGw0SWktSDZld3JCYTYtTEE3c0JLVEg1NW5wOUxvSG1qMmNEZmxCUDVjZ1g2SlNr?oc=5",
+      "date": "2026-12-03 14:44",
+      "company": "삼성전자",
+      "source": "뉴스저널리즘"
     },
     {
       "title": "일론 머스크 '테라팹' 시작부터 삐걱…ASML 장비 반입 지연에 합병 변수로 - 디지털투데이",
@@ -1543,6 +1886,13 @@
       "source": "서울경제"
     },
     {
+      "title": "SKC, 조직개편·정기 인사…ISC 대표에 이상락 - 데일리한국",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KSl8xcVpmeW1sQUFZZ2pVX3ZYTlN0VzZQTmdQTnRLVjNHVkhabFUtUXZwV2dCT2dDMDhqeHN1MTNjZXpXclp1c1hmS1lpX0JCMEpGTGRQdEk5X0tqOUFOM3d0RkRFVDY4LThlYmV3UdIBc0FVX3lxTE5IVUEzeVc0NFl4Y3I4aFJZaFJhcWlBNWZYYlRBWEpCN182QnNKR1lBVVZXcVlnb0lNbWM2YkZ2TGtvSy1rZkFUN3Awa0wxSUNVRHVzVk9fb2N2QzlYZXR0bmVNeV9vX1NfRGhRQ0RfTEo3eHM?oc=5",
+      "date": "2026-12-03 14:15",
+      "company": "ISC",
+      "source": "데일리한국"
+    },
+    {
       "title": "제주반도체 장중 고가 5만8900원…5.37% 올라 - 잡포스트",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pVzBWTHNpX1A1UFByR3JkQzJCVTJJQjhOSG1lVjlEdzVmNllUc0xzUFhPbHNDMEhXNVNoRWl3d1c3UnEteTVLcllfYzFRNGkweEdpckFhbllLWE9QT0txNE5xMUx4SnFzUlNPcnV30gFyQVVfeXFMUGRZUUI0OE0teXZJcmN6R0JUWVg1RWNZbkxkY1doZUMxV3lWQUk1SktCNy0wdkFEZUZFVnRPX1lvMVpieXJFOGw5NVI5R0hxTUVyUll2Yk1SdWd1MXdYMnpTMS12UUowR0UtaXZQWDE1SWdR?oc=5",
       "date": "2026-12-03 14:14",
@@ -1555,6 +1905,13 @@
       "date": "2026-12-03 14:11",
       "company": "SK하이닉스",
       "source": "지디넷코리아"
+    },
+    {
+      "title": "[기획]반도체부터 전력기기까지 'AI 올인'…거품 꺼지면 어쩌나 - 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jOU14ZTMxOFRsU3JNOVQ3QlpkVXd2Z1FXMzZXUVYyWHRCUHRLMmhiNGV4N0Z0T244QUV1U1FDU01odFZxU05WT0wwTC1HRE55RnNQbXdfa2dULXlFTWZXRUcwTGo?oc=5",
+      "date": "2026-12-03 14:09",
+      "company": "",
+      "source": "매일일보"
     },
     {
       "title": "SK스퀘어, AI·반도체 투자 조직 재편…SK하이닉스와 시너지 강화 - www.ebn.co.kr",
@@ -1592,6 +1949,13 @@
       "source": "핀포인트뉴스"
     },
     {
+      "title": "SKC, ISC 신임 대표 이상락 영입 [SK그룹 임원 인사] - 헤럴드경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oVFNhYmVjenZPZkc4WUVhaTZVX01LbW84LVV2Tm1VZDVoUnlpN2l2R3BMVG1acmpHNnpza2U3cEd1dWtxLTdLVTBDWmppTXY3dzZwSDVn?oc=5",
+      "date": "2026-12-03 13:52",
+      "company": "ISC",
+      "source": "헤럴드경제"
+    },
+    {
       "title": "SKC, 반도체 테스트 투자사 ISC 대표로 이상락 SK하이닉스 부사장 선임 - 연합인포맥스",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92U3B6dzdwRVp5LUZNeFVMZ1c3dWhNdHpHYWpNbHA1VmttZzBMNWktSEJaRWZwWl9MbEw0eUZWcHdjYS1XSk44ajBaOEVXbWVVTFU5TVM2Uml6ODZwRjAtY2NIbGt2dE43Ri1iajE4aG0?oc=5",
       "date": "2026-12-03 13:51",
@@ -1607,7 +1971,7 @@
     },
     {
       "title": "SK스퀘어, SK하이닉스와 핵심인력 교류…AI·반도체 투자 강화 - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xaFdwMnVGOThvMGNZM0lzT3Nyem95X2x6UnRVRDEtTEpQUnVMSFlzeUpubU15S1hJdzZSdlU3azBJNnd0dzVrQ3lzbVlHNXF6SFBwLXB6Rl8ydE04RmUyeWJFSmVtYjdjbktSa9IBbEFVX3lxTE9xaFdwMnVGOThvMGNZM0lzT3Nyem95X2x6UnRVRDEtTEpQUnVMSFlzeUpubU15S1hJdzZSdlU3azBJNnd0dzVrQ3lzbVlHNXF6SFBwLXB6Rl8ydE04RmUyeWJFSmVtYjdjbktSaw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wUkxsTkxRc3djdkpuUFkzOW5vNUU4V3FXby1iMnZtbFp6TDA0UjV1allDdURkUFVTWXdEb3VGdU0zdU8zNTFvV0pDYzZBcXdkS2xXaEZxZERzeG1zUHhOaUFFUGIzRVHSAWxBVV95cUxPcWhXcDJ1Rjk4bzBjWTNJc09zcnpveV9selJ0VUQxLUxKUFJ1TEhZc3lKbm1NeUtYSXc2UnZVN2swSTZ3dHc1a0N5c21ZRzVxekhQcC1wekZfMnRNOEZlMnliRUplbWI3Y25LUms?oc=5",
       "date": "2026-12-03 13:47",
       "company": "SK하이닉스",
       "source": "머니투데이"
@@ -1618,13 +1982,6 @@
       "date": "2026-12-03 13:45",
       "company": "SK하이닉스",
       "source": "전자신문"
-    },
-    {
-      "title": "SK하이닉스, 임원 32명 발탁…해외 AI 연구거점 신설 - IT조선",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpcGpZYjd5eTZjT3c3Vk9lTEZrcHJfeTM2bXFIMmdaNmFSQnYxeVZFNlBSOGRINE9EeGIwZ0lyYzI5TlFOWllSMTU3YU01MElXT29MRjdZVUZzWWVvU3oxQVBlSTZvSzd3YkY0c3BUNXDSAXRBVV95cUxPclp3RFgyd242SHNrck9KbTlEWS1iUlZscS00dkRZbGlTY0t1bDgwcWVpWUxYM05TODBJbmd6MlBpR2VSRUNSMENRX04xeDY2UHA5akM3QlkyZG1Yd2ZiRjRJUE9HaTJnZmNnNWM5dDZPUXRJRg?oc=5",
-      "date": "2026-12-03 13:41",
-      "company": "SK하이닉스",
-      "source": "IT조선"
     },
     {
       "title": "삼성전기 108만5000원…엔비디아와 AI 기판 협력 - 잡포스트",
@@ -1662,25 +2019,11 @@
       "source": "비즈니스포스트"
     },
     {
-      "title": "SK스퀘어, AI·반도체 투자 중심 조직개편…SK하이닉스와 인재 교류 - 이데일리",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONndRSnIzMmtTTlZJSTl2dWJtYnczT3NYQ1NaMkRsNENOM21lemRDdzhra1BkaDU5MTlqUm5pMzJmMmR4WnhDRzFHaXJoZzNUV0t4VmtkU1pENVVGRGotTHhaRFQwWjlWalJLQlZaVXdZNDFUbmNkSFNEUXJJcy1xOQ?oc=5",
-      "date": "2026-12-03 13:22",
-      "company": "SK하이닉스",
-      "source": "이데일리"
-    },
-    {
       "title": "반도체주 시장 견인 속 목요일 미 증시 혼조, 필라델피아 반도체 지수 10,000 탈환; 앤스로픽 8% 상승, 샌디스크 12% 급등 - TradingKey",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcWZYZ1hhemktUlBneVF6b0FHT2wwQi1qNlhzNGtPTVVaQThpcjZyVjczOFh2aGFLeEpXNGl3NUhLRXM1T3o4R3JtNmdrcnFQaHVQOVRFV085SHpKUUx5bC1MTWFkNE42bFM4MmRLMG5ocWNUbThyLU1qTVNjNDFqVHZvQWhNQUJfQ09UVlJIYXVuWDdSNnBzSC1zblFLOENscWYtWGhXWmE0d25DRnVZVDBWVVZSMzZlXzFNcFFkVG5QelJjYk4xazBNeXhaWVBCZTlrdEJGOA?oc=5",
       "date": "2026-12-03 13:15",
       "company": "",
       "source": "TradingKey"
-    },
-    {
-      "title": "아나로그디바이스, AI 네이티브 엔지니어링 ‘프로젝트 솔라스’ 공개…피지컬 인텔리전스 개발 가속 - 인공지능신문",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzS3N0ZV9MNGFnMUZEMkxuMHd2WEVEYm5la196TnZqLUt0VjRMajZ3d1E3NkVoUTRaLWpHUXdQZTE0enRtbG9wU3ZpcndmVlZldTIxZFhPLXNxQ0dmYWRUaC1vUXVOYm8?oc=5",
-      "date": "2026-12-03 13:15",
-      "company": "",
-      "source": "인공지능신문"
     },
     {
       "title": "텔레칩스, 한규한 전 삼성전기 부사장 COO 영입… 글로벌 차량용 팹리스 공략 - 디지털데일리",
@@ -1697,6 +2040,13 @@
       "source": "디지털데일리"
     },
     {
+      "title": "AI 데이터센터가 키운 MLCC 시장…삼성전기·삼화콘덴서 폭풍매수 - 핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2eS1NQkNZNEpIR1lFdkNRWGNEWFdmZHRyUVhoQ2FFSEpnU1FNTHlwLVVtcWZsUjBoRDR6RXJnX21Jd0VuY3BSNFpiYkZ0dGtnVExzcUEwS2J4ZUtLR0FDMElpblRpbG93eXR0dWl4QjIxM3o3WERz0gF3QVVfeXFMUHZ5LU1CQ1k0SkhHWUV2Q1FYY0RYV2ZkdHJRWGhDYUVISmdTUU1MeXAtVW1xZmxSMGhENHpFcmdfbUl3RW5jcFI0WmJiRnR0a2dUTHNxQTBLYnhlS0tHQUMwSWluVGlsb3d5dHR1aXhCMjEzejdYRHM?oc=5",
+      "date": "2026-12-03 12:47",
+      "company": "삼성전기",
+      "source": "핀포인트뉴스"
+    },
+    {
       "title": "이수페타시스·심텍홀딩스 주가 급등… AI 가속기 기판 수요 기대 확산 - 핀포인트뉴스",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ndnloRG1ORlYxYWdnSmxncXQ3Mk51eTE4VmFibF9fY3M0WnlHMFZlRjI1dm92b0NTOVNsZjVjUnVhTWlMMjFOMzRENWd2NGttTHN4R21PWFh1cDRiTnkyVTdqbkp5dEtnM1Vwd2Q4eWpRbXFLbG930gF3QVVfeXFMTmd2eWhEbU5GVjFhZ2dKbGdxdDcyTnV5MThWYWJsX19jczRaeUcwVmVGMjV2b3ZvQ1M5U2xmNWNSdWFNaUwyMU4zNEQ1Z3Y0a21Mc3hHbU9YWHVwNGJOeTJVN2puSnl0S2czVXB3ZDh5alFtcUtsb3c?oc=5",
       "date": "2026-12-03 12:37",
@@ -1709,6 +2059,13 @@
       "date": "2026-12-03 12:36",
       "company": "SK하이닉스",
       "source": "에너지신문"
+    },
+    {
+      "title": "IBK운용, 삼성전자·SK하이닉스 등 3종목 투자 ETF 출시 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTTmY0NzNuQldKWWJTbS1oUGsta3VlMUItdEhCRVhIM3JKRGh6WVhmQVVJNTNtS0pQV0pFZHo2Rkx2N0ZKSkdxVVpTajFsN3JhTmJrYXQ3LURMdm5X?oc=5",
+      "date": "2026-12-03 12:30",
+      "company": "SK하이닉스",
+      "source": "뉴스핌"
     },
     {
       "title": "대형 로펌 대표 변호사, 삼성전자 자회사 반도체 기술 유출 가담 - 문화일보",
@@ -1753,6 +2110,20 @@
       "source": "헤럴드경제"
     },
     {
+      "title": "[검사장비 삼각구도②] 와이씨, HBM 수혜에 샘씨엔에스 지배력 강화 - 블로터",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hajhSTE5jMlNiaGwyTkdPc2htQ0NZRHpxYXE1bkdMb2NnNFU3NzFfSlpiUzJaWXM0c25KRzUtR0I4SmJ0a1hfUXRTc01maklkQkpNZmR6SkFJWl8ybWFsdXlBMmhvVkZpMUpCS9IBbEFVX3lxTE1hajhSTE5jMlNiaGwyTkdPc2htQ0NZRHpxYXE1bkdMb2NnNFU3NzFfSlpiUzJaWXM0c25KRzUtR0I4SmJ0a1hfUXRTc01maklkQkpNZmR6SkFJWl8ybWFsdXlBMmhvVkZpMUpCSw?oc=5",
+      "date": "2026-12-03 11:23",
+      "company": "와이씨",
+      "source": "블로터"
+    },
+    {
+      "title": "[전시] IFA 베를린, 국내 기업 대상 ‘IFA 2027’ 참가 독려… “한국 혁신 기술의 글로벌 도약 지원” - 리뷰타임스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54RksyTWhERElNOWlzaHRmNW8wZzE3QTItV0V0UXJUOGJzSWdMazlPUVI0eU1PU3JFeWh0SS1IbGtrSTZRRmZwYmVKeDVwLTlubVFObERZcGQ2ZE0yWG1OYTFndGRXal9RT0E3enVRNDQ?oc=5",
+      "date": "2026-12-03 11:13",
+      "company": "",
+      "source": "리뷰타임스"
+    },
+    {
       "title": "곽동신 한미반도체 회장, 자사주 100억원 추가 매수…지분율 33.68% - 연합인포맥스",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zZFZfN1pDdEQ1OUVTOEhpVG43YmhuS2VEZ2UyMm9WNmgzZzF6TDgweTY4a2NlaUsxWjFZTUgtVUZldm1oQkl6SlRXMm9IRXA4aWt3MkRhazNhNjQ4M2RlYVUtNlJLamdEeGhuOVRDcko?oc=5",
       "date": "2026-12-03 11:10",
@@ -1781,11 +2152,11 @@
       "source": "블로터"
     },
     {
-      "title": "[특징주] 주성엔지니어링, 2.54% 상승한 169,700원에 거래 - شبكة تواصل الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sWVZpLURYeUVnM3A3RVJ2TVkwbEQ2YUVZNktDNTJaX01hZkxHRUtZMXhOVGxYWGg2SjFoWFhUVkFzYkYzMUJJMHlRRHlkQUdVZnNZ?oc=5",
-      "date": "2026-12-03 10:38",
-      "company": "주성엔지니어링",
-      "source": "شبكة تواصل الإخبارية"
+      "title": "“외국인 다시 반도체로” 황제주 귀환 - 한경매거진",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XcnRPRWlNSkZMWDgxdjhFQUdJbF94b08wSHljOW5tZEoxTWg3NEdib1BDSlptcklwOWRHR05odERSUnduWFhVNjJvNUwzSlE1ckYzMy0wTG9naU1TUDFzdUltRkxhdXNhakxKYg?oc=5",
+      "date": "2026-12-03 10:35",
+      "company": "",
+      "source": "한경매거진"
     },
     {
       "title": "인텔과 AMD '메모리반도체 공급 부족' 난제로 꼽아, AI 데이터센터 투자 축소 우려 일축 - 비즈니스포스트",
@@ -1802,18 +2173,11 @@
       "source": "한국경제"
     },
     {
-      "title": "글로벌 반도체 장비사들 달라졌다…SK하이닉스 '전담 인력' 확보 경쟁 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16VWd4a2t3M2dhMUtTeUtlaVI4UDlVRnNKY3c4eVZERU9HLXFtbThJNlFBNTVsWTJHaWw4WThtaFY2aFYwNUZaeldid2l1eVpZaFBha1ExY0pNNERo?oc=5",
-      "date": "2026-12-03 10:24",
-      "company": "SK하이닉스",
-      "source": "뉴스핌"
-    },
-    {
-      "title": "삼성전자·SK하이닉스, 반도체 지수 급락에도 장 초반 강보합세 - 데이터투자",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MaUU1Q1RJM1Y4d3dKRWR6MFZQZlBoOV9RckhkUU1KelBBN283UjF0Rm1BS01vVU4xWEstN3FzbGhvT2FXWlFuWUFhNlVta2d2UnZybDhuMmhpeV9SRnRQbnNRQi1lT1gxY2VLZHM1LUszS0E?oc=5",
-      "date": "2026-12-03 10:24",
-      "company": "SK하이닉스",
-      "source": "데이터투자"
+      "title": "코스텍시스, 매출 45% NXP 철수 1년 만에 '뒷북 공시' - 리드경제",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02ZHVYRDVZcE5kWHgzcmxKb0ZoZjQtYmpoTkN1NDg0S2ZxV0N5Z192cnpocUp3SDhXQjlVM25UOTdZaHFkMnh2ekhocWtvcHJta0RtUnllTVRJMVh2cWJqdVNFLUFaUV9LY3JfTWxZX1g?oc=5",
+      "date": "2026-12-03 10:21",
+      "company": "NXP",
+      "source": "리드경제"
     },
     {
       "title": "삼성전기 100만원·SK하이닉스 130만원 돌파… AI株 랠리 재점화 - 현대경제",
@@ -1872,6 +2236,13 @@
       "source": "데이터투자"
     },
     {
+      "title": "삼성전자 반도체 핵심기술 유출 의혹, 대형 로펌 대표 변호사 '구속' - 뉴스로드",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ncVZlUFdMU3lTWmNDRV9aMGNyUGhhQV9rd052Y1BCaU8yMy0yZmV0NGpJdUE5V3JZc1FCdEpFQWNZVzRILWhpcXJ6VEl0NHlUWG4yclEyc1ItU2NoVVN5WUpzbnA4SUZGUWU1adIBb0FVX3lxTE9ZYlBweGVkQi1KWmJZbVVDTG0zM0h5bG0tek1XSWFldzlQSnI5ZHJWelJDcDhSRU5kOGtHc0Q2bVBjbU9Bd3J3YktFYWNqT19TUGxpcVB3RWZreThITEppdDdYTTZLNnFPaUl5MDFFcw?oc=5",
+      "date": "2026-12-03 09:29",
+      "company": "삼성전자",
+      "source": "뉴스로드"
+    },
+    {
       "title": "백석대, 하나마이크론(주)와 산학협력 협약 체결… AI반도체 전문인력 양성 나선다 - 백석대학교 인트로",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2X1RWTDJFZkZxY0NWNF8wblMyUHFlYTdROXBhTDJPVmdUYkpqRnBhNWU0SW1icEJFakhfSkZpY3FqUHAxajRoczNuVEQyQm53Qmh2blNZMlVFdmg0MlVaQ3dhWXUyZw?oc=5",
       "date": "2026-12-03 09:28",
@@ -1893,6 +2264,20 @@
       "source": "아시아뉴스통신"
     },
     {
+      "title": "SK하이닉스, 반도체 세정장비 추가 발주…용인 팹 양산 준비 속도 - 뉴스저널리즘",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HdzJUbFR2a0xnV2RBZ2J6am8yTVk2M0lXb2E3MG5XRm9ta0tZVDVhLTZLbFp1MzhtamwyVG5fSGNnb3d5VGNhWk9MV25GaWRkNlJXMUs4TWZoQllEU05tUERLTHV1dFRLS3g4?oc=5",
+      "date": "2026-12-03 09:14",
+      "company": "SK하이닉스",
+      "source": "뉴스저널리즘"
+    },
+    {
+      "title": "삼성 자회사 반도체 기술 유출 가담 로펌 대표 구속...업계 \"경각심 가져야\" - 아시아에이",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rT1p3a2hwRnNNZlVUMFJVbnItdzZrc0VMNVE2UjB5eEctclJ5dVdYbHBTVjVVZzVTellaVktkME9rSnp4TU5nWG1WZ2hpeEUyYmMya25KenRVbHV2VnJJYVd0NWtmMms3Q2RPTThB0gFuQVVfeXFMTWtPWndraHBGc01mVVQwUlVuci13NmtzRUw1UTZSMHl4Ry1yUnl1V1hscFNWNVVnNVN6WVpWS2QwT2tKenhNTmdYbVZnaGl4RTJiYzJrbkp6dFVsdXZWcklhV3Q1a2YyazdDZE9NOEE?oc=5",
+      "date": "2026-12-03 09:09",
+      "company": "",
+      "source": "아시아에이"
+    },
+    {
       "title": "OCI, SK실트론과 8000억원 공급계약…“중장기 실적 개선” [한국투자증권] - 에너지경제신문",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OLS1wb3lvbVpTSjhCdVNYbXJ0M3JRUGxvMWJiMXZYVE1yaVRQbjhadmExNnp4U3ZPNVYyV3UtdU96UzhkVTB4em5fQV8zUmhSSEd5SHRIYlpvRWc?oc=5",
       "date": "2026-12-03 08:57",
@@ -1907,16 +2292,16 @@
       "source": "Chosunbiz"
     },
     {
-      "title": "\"테슬라, 인텔 파운드리서 반도체 위탁생산 논의\" - 지디넷코리아",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kOE91U3pDbW9Hc1lXR2JJV3NrLU5OZ3lIcl9JZUJpQUpJZHVTYlNEcVhxUVZQRzBHU0tuSGtZTXVNT1A5aDF3MTloaHJzaDF2eXFLcmdR?oc=5",
-      "date": "2026-12-03 08:39",
-      "company": "",
-      "source": "지디넷코리아"
-    },
-    {
       "title": "[모닝 리포트] \"디아이, 해외 반도체 검사장비 수요 확대\" - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MTGY0bC0zWmZYbE45VGt0MTlNbW1NX1RwNWllZ0pQUTVCWDFMcDBxUXhqQ3BQSlhwR19aQjdNS19TeEk1MlBsenhTYzZ6eXBuZFl6YVpFRnVyNjV3?oc=5",
       "date": "2026-12-03 08:35",
+      "company": "디아이",
+      "source": "뉴스핌"
+    },
+    {
+      "title": "[리포트 브리핑]디아이, '자회사가 증명했고, 이제 본사 차례다' Not Rated - 하나증권 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLWWN5UkJIUGVaQm5aUGdLLWFxS013eFpBR09UZEw4Vy1iV1NZeTh6WVQxSGw2Ym1QVklxZDh2eEFOUU1Zd1l5U0dWbmc4SEZscWpQdll4V0Zxd3dW?oc=5",
+      "date": "2026-12-03 08:31",
       "company": "디아이",
       "source": "뉴스핌"
     },
@@ -1933,6 +2318,13 @@
       "date": "2026-12-03 08:23",
       "company": "삼성전자",
       "source": "현대경제"
+    },
+    {
+      "title": "엑시콘, 국산화 넘어 대량 공급 '주목'…\"올해 역대 최대 매출에 내년 고성장 지속\" - 프라임경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFRjhkYmpkV2FsWm9qbC1RUVZnSzBLNlFZTngtN2lSY0xHTHNpbEdHNm9pT2VpODRXVXY2YUxCTkptSGhlbzZRNXJIdFMzOUFsYWU3MEswS0RTNmlNaGF0ZEZYblJrMm94NFYwLQ?oc=5",
+      "date": "2026-12-03 08:17",
+      "company": "엑시콘",
+      "source": "프라임경제"
     },
     {
       "title": "곽동신 한미반도체 회장, 100억원 규모 자사주 추가 매입 - 서울경제TV",
@@ -1961,6 +2353,13 @@
       "date": "2026-12-03 07:52",
       "company": "",
       "source": "이투데이"
+    },
+    {
+      "title": "디아이, 범용 번인 수요의 해외 확대…매수 기회-하나 - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNU5LQnhFbWxWMmpoTUxUWUlhNE9jZkpjbTZsS0V0QjY4U1BOU1RvUGo5aUpUV09VcjBSOXlwRVpER2ltSkM3OVlaRmhWcVFBZ0lYSVRXak5tNnZDTEY4RVBzWEJTOUtuSW5RN3dIQUtSTUV6Y0lwckx4dXNXZ25jYQ?oc=5",
+      "date": "2026-12-03 07:50",
+      "company": "디아이",
+      "source": "이데일리"
     },
     {
       "title": "삼성전자, 12월 반도체 상장기업 브랜드평판 1위…SK하이닉스·한미반도체 순 - 빅데이터뉴스",
@@ -2047,410 +2446,11 @@
       "source": "شبكة تواصل الإخبارية"
     },
     {
-      "title": "Does TSMC Have “One of the Best Moats of All Time”? Its Gross Margin Is the Test - TIKR.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQclNMdVNYUzR2ZWJ3bXotOG9uN0EwVEs5NGhwYWdKNFVrZGpoSmZ5RGJ1OV8yY1cyYnZteGl0TUZCc040Q3A5ZEtXdjQzRFY4MzVWVWFIMVBBaVdwLU9sS0EtOWhvcVBRNFduSVpjVDJPV0FhNW1DWC1ITGptLWFKM0lkbGZQb0FaaTNnM2J6bnpLUFp4dkpfalhWVkl5S1YzTmtWSHl2bE5rQQ?oc=5",
-      "date": "2026-12-03 06:56",
-      "company": "TSMC",
-      "source": "TIKR.com"
-    },
-    {
-      "title": "마벨 실적 전망까지 발목…삼성전자· SK하이닉스·한미반도체 투심 위축되나 - 핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mSGNENTdpRkxPcGRnYUQ5aW5oVWg1S19RUTAwYklwaUtRM3U5bnFGbmpNMjJwWU51ejAtazh0aHZVSzdGbExJZVlQNTFldWQxX3RzTW5KU0hYMDdQZXhackFWQ1NIMHlSSzR1Rk1ERjl1MmpfWlQw0gF3QVVfeXFMTWZIY0Q1N2lGTE9wZGdhRDlpbmhVaDVLX1FRMDBiSXBpS1EzdTlucUZuak0yMnBZTnV6MC1rOHRodlVLN0ZsTEllWVA1MWV1ZDFfdHNNbkpTSFgwN1BleFpyQVZDU0gweVJLNHVGTURGOXUyal9aVDA?oc=5",
-      "date": "2026-12-03 06:44",
+      "title": "삼성전자 반도체 브랜드평판 1위…SK하이닉스·한미반도체 順 - 핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fa1BQX2FNWVZTUFZNbG5BSVpCVU1mT2hWQjNsbnljSVpDSEYwc3IzYkNKcU9Bem9jdWVsdDJRb3NYS2FDUVh5T1hXTjJFZE5NdjlRbHlVYzdxeEFDaWozMllNNHBmWmNGaW5PUy1pNlpKcE3SAXdBVV95cUxQQnlxZEM3Yzd4bkpxRVZDSGsxdDg3SDZEN0g5SWIyeGc3T25Rd2dCTXpLU0g4OHQtLV9maXRXazN5b3VOSk9kM25GSlZPdlJhRDNfeG5rNkgydzB3RUxSczlVN0VRdV9JSFNsQzREbzdKTzB0cm1saw?oc=5",
+      "date": "2026-12-03 06:53",
       "company": "SK하이닉스",
       "source": "핀포인트뉴스"
-    },
-    {
-      "title": "마벨 실적 전망까지 발목…삼성전자· SK하이닉스·한미반도체 투심 위축되나 - 핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qQ1hPVUExVmM4R2VUNEdaUHNad040V0VfdEp0QlkweG1yZEE4cE0wbVB5b0JKX2NEc3dFNTE1NzRUWFhEX0U2VnlmVkdQcll3RGhLclhsbXdvS3pZWWRWSU40Vzl0WFcyTnAyS0RLRERMTEHSAXdBVV95cUxNZkhjRDU3aUZMT3BkZ2FEOWluaFVoNUtfUVEwMGJJcGlLUTN1OW5xRm5qTTIycFlOdXowLWs4dGh2VUs3RmxMSWVZUDUxZXVkMV90c01uSlNIWDA3UGV4WnJBVkNTSDB5Uks0dUZNREY5dTJqX1pUMA?oc=5",
-      "date": "2026-12-03 06:42",
-      "company": "SK하이닉스",
-      "source": "핀포인트뉴스"
-    },
-    {
-      "title": "프랑스 마크롱, AI 기술 자립 위해 유럽 기업 소집…ASML·미스트랄, 컴퓨팅 역량 공동 개발 - 디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TcGNYblJQWVBfdGlsaEJaV1lHX1BSY2M0aUl5YXhJWVczYzZfU19BVGJmeF9jRjNfd0l3Z1BhVnVDdk5GNlBZZUZOVFZfTzJ2bllGSEZfWkNDVXo3VVllR2t6ZlQ?oc=5",
-      "date": "2026-12-03 06:34",
-      "company": "ASML",
-      "source": "디지털데일리"
-    },
-    {
-      "title": "젠슨황 변수에 엔비디아 3%↓…반도체주도 약세 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MWWZjUjhYTHFycjlIc0dFNTdZRWdLVHN1NWl4ZlZjVld0azMyeFIwckRSSjlxODYyTFRKc0dFa2ZkZWVqT3AyRnFVblpwZzk4XzRzZEpVZS1HNGvSAWBBVV95cUxQN3Qzbkg0MFdvS19NYjNFcFRUYVV6dGdGdENQN053Q0MwQ3VqMXNDeFphWEMwUmlnbHh2LUU1alBHdGlpOXJtbnBMZDVUSU56aHBhVzRVRkVMZWVUazc1aDU?oc=5",
-      "date": "2026-12-03 06:29",
-      "company": "",
-      "source": "연합뉴스"
-    },
-    {
-      "title": "엔비디아 차기 CEO 찾기 속도낸다…\"이사회, ARM CEO 하스 접촉\" > 시애틀 뉴스/핫이슈 - SeattleN",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5IZG5weExuYnhWX0VUMmptd1FrcDkzREp2WkdTeXZfanBPNUFWS19xNVJaWGhaTUh4dE9GWG15WXdVWV9kMTFKUG1n?oc=5",
-      "date": "2026-12-03 06:27",
-      "company": "Arm",
-      "source": "SeattleN"
-    },
-    {
-      "title": "KLA Corp (KLAC) 주식 마감했습니다 하락 3.73%에 12월2일: 전체 분석 - TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNenVuU0NtSUZRWlA4R1VGb1kxSjZWQ0F4ZC1LRXgtb19NZ0N5NzNwckNtanVuaWJLczZ4NmxsZXJBSmswUnNFMlZPUjZ4NkJadGJ2TlZFWFlEQW53V1VPc0pjb21CRTZSYklkREdzdk9WMnRnVy1felNlOGtpWFFrOG94WWR5VmtXdDlHbC1tWQ?oc=5",
-      "date": "2026-12-03 06:18",
-      "company": "KLA",
-      "source": "TradingKey"
-    },
-    {
-      "title": "Texas Instruments Inc (TXN) 주식 마감했습니다 하락 3.44%에 12월2일: 어떤 신호인가요? - TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZjhoMU5aOGJNSDlrQ1ByUXRXY3Rxc05lQ3RjUlE5NktwaHpWeFItVzBtQ1dZNW1Sb1RWVXlycllYeEhvZ2JUSjhDaTNLRXhqUUdzcFM0eVE0aUZJWTd1YmRZNzVFY3dtbTI2d0dJRk1VSGF5UFVWUTgwVC10VUNhMzJ3UDFqN210alBUQmlR?oc=5",
-      "date": "2026-12-03 06:17",
-      "company": "Texas Instruments",
-      "source": "TradingKey"
-    },
-    {
-      "title": "Arm Holdings PLC (ARM) 주식 마감했습니다 하락 3.15%에 12월2일: 전체 분석 - TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNEtGSXJMQTB2SE9tS0RmZjJaMkUzblh5Z1hxLU1zcXdBTUpMYTdzQmNDR0lwYUVYQkZ2SXdIdlRreTRORmgtMUFtVmpDdThyS1NqRjRMVWVBaGhHR1loZUJ3azcwRS04Yk10M214SXB2QlhUX3E2MF9xYUZJaFh1cVJRUkIyRDhnY0RVRXFR?oc=5",
-      "date": "2026-12-03 06:17",
-      "company": "Arm",
-      "source": "TradingKey"
-    },
-    {
-      "title": "삼성전자 반도체 호실적 나비효과… 삼성생명·화재 밸류업 언제쯤 - IT조선",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FUEhLYllfTWVnM2RKOFVMbUZNUzdJcFJYaHFLZW5zaFdaQU15YzJSOGR4alhfMlVFWmJodWxITnlsX2hGZVF0eEdkaFdqRmVMaHBaam1ueUpXZ3B3d0ZFaHc2eEtFdEZhMC02ZnY1eGjSAXRBVV95cUxPVFRQQ1BQQkh6MkQyQk1mQzh6YlM2ejE1eFVMUnNkNjdibC11NDg4THdZMktibnIzbTZnQTVPSUZFSjJwR0hpVnN5a2hrMjRadDJVWU1QSklHTHIyejNmYUJrOGZyaFRVdThqZUkzWmlIdm12Zg?oc=5",
-      "date": "2026-12-03 06:10",
-      "company": "삼성전자",
-      "source": "IT조선"
-    },
-    {
-      "title": "미국 반도체 ETF 급락…SOXL 7.8% 하락에 삼성전자·SK하이닉스 시험대 - 핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1Q0MwQ1p2cEh2U2lxZFFZQlFCUG43amMwY1M5QVl3OGNwWDBsekVMbjJOeG9kRmFQVml6WHF0dmZGWG1veERyY2xTaktORnhHby1LY2ZhQXVPc2N0bG9ZMnhncXczTTZ2eXpSZGkzTDlzTEHSAXdBVV95cUxOQ2F4TjhWSk9oOGZxc25lZEJYZXFlNEI3R2dIRlpGQ1VTS3pRTnpxdlFNdVhzdXBBR3NydW9BcF9hem9TYkFHVmVOR1IzeVBpSVRWam5TTmx2eElVWmpVakFEc0ZNeXZ0Vm4tN0pjenFhYTBVOFY4MA?oc=5",
-      "date": "2026-12-03 06:09",
-      "company": "SK하이닉스",
-      "source": "핀포인트뉴스"
-    },
-    {
-      "title": "Law Firm Managing Partner Arrested Over Alleged Theft of SEMES Semiconductor Technology - 알파경제",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EblRIMlJJd1FHWEpPc216ck1KQVdMZHNXSUNRdkZOVzZqNWdXYnJ2Q0F0NGk3UkNVeGRJUG9tSFp4OU5DQlpjbTJkWFl0WldydC04dU1XQUk4MXZ4OWs4NExfaVY2OHNHeG1FamN3?oc=5",
-      "date": "2026-12-03 06:00",
-      "company": "SEMES",
-      "source": "알파경제"
-    },
-    {
-      "title": "[SKT 아픈손가락 ‘리벨리온’] ②적자에도 손 놓지 않는 SKT…‘토큰 원가’ 절감 열쇠 - 대한경제",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhUDRZaVdlZmVYZnBlNVVLLWwzazNkRUpWSTdhaEh5dWxSYXdfa1RaQ25xN0tXR0xJS2RETXZHLUhsMDhKaUJibmgweFg0SVd2S01WNnFjaWJGVW9nd0V6bWdWRktDOFFkQ3NvTzRuQkdxT1RE?oc=5",
-      "date": "2026-12-03 05:00",
-      "company": "리벨리온",
-      "source": "대한경제"
-    },
-    {
-      "title": "[SKT 아픈손가락 ‘리벨리온’] ①사피온과 합병 승부수에도 장부가 절반 ‘증발’ - 대한경제",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jLTBFWWlyVnZfbXJaY2hBMWZxTzhURjhSZnotc2RsUTM2MWhLVDVaNmh5VUdwTWdTT1lNdFZ6c2FoN093S3RaTjRRSzZHQ201TXhGc0RmRy1MdUdmR2tYd2hCV2ctaXRHQTQ0azZoZ1RjZkZw?oc=5",
-      "date": "2026-12-03 05:00",
-      "company": "리벨리온",
-      "source": "대한경제"
-    },
-    {
-      "title": "Analog Devices Inc (ADI) 주식 움직였습니다 하락 3.14%에 12월2일: 핵심 원인 공개 - TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbTlBVTg2eko0TVlzQTd4THRlMmFWeFpmXzdBWnNFbXBaYWZHSjU2c1d1WjdMQ1NXemxQcjBkUF9RZGxqUDhhOVFHZlRvT2pOWjBRejc4eWh0UkNFOTYyTk5KNTNvVzlHSHBkSi11LThvbDRzTEtZVGlGMG94Q242MW52c3E2RVVVMFdxNUdB?oc=5",
-      "date": "2026-12-03 04:17",
-      "company": "Analog Devices",
-      "source": "TradingKey"
-    },
-    {
-      "title": "[美특징주]인텔, 머스크 반도체 생산시설 구축 지연 소식에 주가 2%↓ - 이데일리",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMGU4Sldqb1FnVzBlNEt0WTd3dzE3cW9iNWhnY2J2MnNhWlRrcUZYam9JVVdLTWZRT3M5Zldrc3k2MFlRMUdRamxPRVMzeVJNOEoycmZaRGNmSDU3RzRwN3lRdWlhSC10WmJQSDZ1QzB6OTFSTXNybzJCZHItZTNvRA?oc=5",
-      "date": "2026-12-03 03:56",
-      "company": "",
-      "source": "이데일리"
-    },
-    {
-      "title": "AMD, HPE와 AI 동맹 강화…엔비디아 독주에 도전장 - 제민일보",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5MWtfNjRqMU5yTkdKSUQ5TWVFeUwxQU9GR3o5b2pGbkRqcUN0d1N2NmxoQlQ1RXFYS05LZEtsQXNSRTJxdDB6VksxTWFwT2RITUZ3cDFFN3k2UWlzSmJvNTQ5eUdCdw?oc=5",
-      "date": "2026-12-03 02:30",
-      "company": "AMD",
-      "source": "제민일보"
-    },
-    {
-      "title": "코리아써키트 7만4400원으로 7.35% 하락…반도체 기판 업황 주시 - 잡포스트",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE82NkRJekhIVV9BMEdZbW4tS25XN1NDakFOUDlBMHV1TlFzOUJ0emlOV1FTX3NvS3hYSGRrbkIwZG04Y3JOXzFCUXhZeDl0M0Y4cFk2b3RXUjZsbmhBa3pFWDE0MUVfSmQzd1FlaWZrSzh0d9IBckFVX3lxTE82NkRJekhIVV9BMEdZbW4tS25XN1NDakFOUDlBMHV1TlFzOUJ0emlOV1FTX3NvS3hYSGRrbkIwZG04Y3JOXzFCUXhZeDl0M0Y4cFk2b3RXUjZsbmhBa3pFWDE0MUVfSmQzd1FlaWZrSzh0dw?oc=5",
-      "date": "2026-12-03 02:12",
-      "company": "코리아써키트",
-      "source": "잡포스트"
-    },
-    {
-      "title": "이름 없는 공장 TSMC와 화장품 ODM - 브런치",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9sWFpxZXIzQnNGSzMwNmkzZ2FJRTFIRV8xYVdXaTE0bWdZaXhmcHBvN3czTHJyeFY1THNOMWJFTjNWN0liT2c?oc=5",
-      "date": "2026-12-03 02:10",
-      "company": "TSMC",
-      "source": "브런치"
-    },
-    {
-      "title": "워런 버핏이 반도체 투자에서 살핀 것 - 광교신문",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aajJXYTdhenVEVWpTcFFUdm11cWJuMm9fMTA3VEJVNDZmQWF2UTZ0Z3UxM2NrLXZwZzcwYTNxalRzaWdPU3ZLTFBNRndXQXh3ZkNha3ZOT3RraE16M0swUDVCY3FpRXdJ?oc=5",
-      "date": "2026-12-03 01:36",
-      "company": "",
-      "source": "광교신문"
-    },
-    {
-      "title": "엔비디아, 美서 최대 5000억달러 컴퓨팅 인프라 생산 추진 - 토큰포스트",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vWWJNdDNFLW1GYzQ1T1Q0TVNVVkt2dFQ5eElVTGNSSmdtemQ4V2lFaWIxWXNWNHE4WTdpeUhKOVAtaVpiNFgzVXBZRzJ3ZVBRbE40Zmtn0gFWQVVfeXFMTm9ZYk10M0UtbUZjNDVPVDRNU1VWS3Z0VDl4SVVMY1JKZ216ZDhXaUVpYjFZc1Y0cThZN2l5SEo5UC1pWmI0WDNVcFlHMndlUFFsTjRma2c?oc=5",
-      "date": "2026-12-03 01:27",
-      "company": "",
-      "source": "토큰포스트"
-    },
-    {
-      "title": "中 빅테크, 美 규제에 엔비디아 예산 자국산 반도체로 전환 추진 - 우리경제신문",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Jc3ZrWHJwUWFMSEtLVGxPNEdlTWoyWVNhQi1iYk5aMnoxY1RlYUdqN2pmZm1aM1NlWlRQYnRRaGtYZWRtSlBjRDIyeXI5c1lrREtYVldoaVg?oc=5",
-      "date": "2026-12-03 00:24",
-      "company": "",
-      "source": "우리경제신문"
-    },
-    {
-      "title": "[종목 브리핑] 코스텍시스, NXP향 RF 패키지 공급 2027년 말 종료 - 비건뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LaGVJVEVNWEN4THhtMGFwc2tLSHVaenZReUJiQXhFdFRVcGRVRmVuQmNnc1d2bFAxSjhNQ2JjNWhYbThUSUtoSzQ3bDNnWlc1SEZ4aTRnbklEUDlFMFdJYlZWZTFSQQ?oc=5",
-      "date": "2026-12-03 00:15",
-      "company": "NXP",
-      "source": "비건뉴스"
-    },
-    {
-      "title": "Applied Materials Inc (AMAT) 주식 시작했습니다 하락 3.93%에 12월2일: 어떤 신호인가요? - TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWnZYU0xaTGFNX1BrMWY1UTlVcTh2bktPZGt2VTB5eGtDTnhteUx2T0FUYVluTHB0SkJCa2NUSHdJenFrOTRfbnllb2Y2aFVUZDFuVUt6Q0ZrRldfa002VDNzN0M1akpuMWdOclkta0NWXzB3cXZ5SEgtS1EzaHNVVkh0U3JGZkhRMXVmVDU1UQ?oc=5",
-      "date": "2026-12-02 23:50",
-      "company": "Applied Materials",
-      "source": "TradingKey"
-    },
-    {
-      "title": "'삼성전자 반도체기술 유출 가담' 로펌 대표변호사 구속…\"증거인멸 염려\" - SBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43V2tSZmp4T2I4MWtsV2hJWjVEWFZnOEotZGxpM3IydXpCcHg3bXRrOXNHejdDZ2Vram5oU3RmS3gtYnJMek1QMEpzWU1GdzAzRTFqNmtXdUJtNUdqOTdNQzh0RTN6WWdDNVE?oc=5",
-      "date": "2026-12-02 22:40",
-      "company": "삼성전자",
-      "source": "SBS 뉴스"
-    },
-    {
-      "title": "[속보] '삼성 자회사 반도체 기술 유출' 가담 로펌 대표변호사 구속 - 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BQlhGbnEzWUg4WlptaTBzS3BSTlNTMFd6NGs4ZG02VkhadDV5ZUhTdDA4NFNLVVo2amJtM1R5bk83dVV4akZHdVB5M3NnaGV1eWpjaHJR?oc=5",
-      "date": "2026-12-02 22:20",
-      "company": "",
-      "source": "위키트리"
-    },
-    {
-      "title": "기업 브랜드평판지수 - 한국기업평판연구소 브랜드평판지수",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Tb3Vpc09rR1luZ0daNVYwbk4weUVyb002NmFoZmEtODdiWjZNOG1uWkhWNnNFSjIwaHRqNkpNZGpjVTQySGNBMm9JZnlNX0xqclkzczBhaTNsM3VIYzQ0YjM2dnRqSTludWU3bQ?oc=5",
-      "date": "2026-12-02 21:42",
-      "company": "",
-      "source": "한국기업평판연구소 브랜드평판지수"
-    },
-    {
-      "title": "칩 설계에서 AI 에이전트 신뢰할 수 있나: 검증, 데이터 품질, 통제 - 뉴스 및 통계 - IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV3B0VmN5WEtZYVRlR1dnNDYyWFl5dVppdWxOM1lHZUlTM1RSalZtSXo1dVVESHJkdHliV3piV3hITUxfQUh3ZTdDTHhVRHVYSGVabW1KRlljeFBfcks3U0t6Z1RJM1JST2ExTk4zN3pyU2o4Q1R3SmhPZzExS1lXX0pMR2V6WXVSUEcxUUhWTVk3Q0w4V1V3X3J2ajh2RHRzNWFYNl9vTXQzMWZyUTAw?oc=5",
-      "date": "2026-12-02 20:42",
-      "company": "",
-      "source": "IndexBox"
-    },
-    {
-      "title": "Nvidia 3% 하락…황 CEO의 상원 은행위원회 공개 청문회 주목 - Investing.com 한국어",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPMmV0bHlwdGY0TnIwWHBGd3VTYW9IeVF5NkU0SWJGWENwZXlaclpXeXNnOF9pNl9GUjBiSWxoOTdhbmtJdmhpYW54RmdPVFE2Tks2Nm9mbEp1VnJwZzd0LVpRUGVPcHpiRGZfS1dDUGU?oc=5",
-      "date": "2026-12-02 20:31",
-      "company": "NVIDIA",
-      "source": "Investing.com 한국어"
-    },
-    {
-      "title": "충북중기청, 메가프로젝트 첫 협의회… 네패스 앵커기업 선정 - 중부매일",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MWC1xaERTUWVhb2tGRnhPLVh5S3prbUtSQ0lDWUxDaUNvMnMyVGplVGJoZW12UkV2QmpKbkRucUJ5MlViRFIwQU9uclJkSXVTSGgwdkc1T3hhbEdXa2VpaEVJb1NSMWRaMGRjMkN30gFuQVVfeXFMTUxYLXFoRFNRZWFva0ZGeE8tWHlLemttS1JDSUNZTENpQ28yczJUamVUYmhlbXZSRXZCakpuRG5xQnkyVWJEUjBBT25yUmRJdVNIaDB2RzVPeGFsR1drZWloRUlvU1IxZFowZGMyQ3c?oc=5",
-      "date": "2026-12-02 19:38",
-      "company": "네패스",
-      "source": "중부매일"
-    },
-    {
-      "title": "올해 SW R&D 우수성과 7건 선정…리벨리온·엘비에스테크 장관상 - Dosya Haber",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BQXZsdjFIWWI4U3JfY3RUS1ZvNURWaS05X3lCUmI4d1BtM2swY2xRd1JidXBoNGJRY1VncFNZVWVTNEdSclQ0bmNxWHpWa2VVSWtnU25rTWpNaHRGY1NaT3BSLTlyZzQtVExrOQ?oc=5",
-      "date": "2026-12-02 19:04",
-      "company": "리벨리온",
-      "source": "Dosya Haber"
-    },
-    {
-      "title": "OCI, SK실트론과 8065억원 규모 반도체용 폴리실리콘 공급계약 - 포인트데일리",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QMWM5dHg0RlFfWlFxeE5Pd3h5aDFiSnhxS0pBWW5JUE85aFJNY0VmcUFQeFd5aE5mUFVGRkpWYS1GUDF2alA5YmZ4VmYtdkxKRkN0N0FrNDhib0gxcS1xVkRHTTdpTXpnaTAxZHpVYjTSAXRBVV95cUxORk4xNmVHWVN4OUlfOHNfNUlrQ3FyVEREX2U1MXI4YWQ2WVR5UlJTQmVvaEFtMnNldXpzTW9sS0M1amtEZ0lXVjlDYUF1bUtUeVdRLXZnSkRxN0gwQ25iRl9MZWZiMTVaSEJTSDFDd3N2enBkdg?oc=5",
-      "date": "2026-12-02 18:58",
-      "company": "SK실트론",
-      "source": "포인트데일리"
-    },
-    {
-      "title": "OCI-SK실트론, 8065억원 규모 반도체용 폴리실리콘 공급계약 체결 - 전기신문",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXNTk3RkxLRVRrODBUTEF6NDZvT3RMeTVrbmpMV294R1ZJT1gyQ3JqVWNic0VDUDU5ajY3T0F2X0dwd09XOVJUUmNtX1g5OTA0T0Q1WXZPMkVOLWF6MjBxemxoRXNnNi1CNHZibEJFdljSAXBBVV95cUxQVzU5N0ZMS0VUazgwVExBejQ2b090THk1a25qTFdveEdWSU9YMkNyalVjYnNFQ1A1OWo2N09Bdl9HcHdPVzlSVFJjbV9YOTkwNE9ENVl2TzJFTi1hejIwcXpsaEVzZzYtQjR2YmxCRXZY?oc=5",
-      "date": "2026-12-02 18:22",
-      "company": "SK실트론",
-      "source": "전기신문"
-    },
-    {
-      "title": "곽동신 한미반도체 회장, 자사주 100억 추가 매입 - 파이낸셜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRX19yNEVKUS1RN3MzS2J5bUVraDJ5cXJpSUVOMlVYdmpUMXRVNmxsb2NRekw1Ykd6NEVCWG0zekM2WS1YZmtERVlTZHZqVnVrU0lQSGVlT015UQ?oc=5",
-      "date": "2026-12-02 18:18",
-      "company": "한미반도체",
-      "source": "파이낸셜뉴스"
-    },
-    {
-      "title": "TSMC는 A14 칩 설계 프로세스에 AI 에이전트를 통합합니다. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOczRhWVFnUjY3NDZhMmprRElSbU15YXNIbnp6LXptT1JiU1pCdVU5MGNxV2RRMjhMamdWY3BXeVdCQ3I4MHU3SXA2anNGbGRnaTB6Y0Jsd1dEb0pfem5tREFoUXdjMzZOWlhEWkZwX0dIa0dOeGxmS2U1S25DYW1HT3RPRHVNejE3Wmc?oc=5",
-      "date": "2026-12-02 18:18",
-      "company": "TSMC",
-      "source": "Vietnam.vn"
-    },
-    {
-      "title": "자율주행 택시 1등 웨이모는 왜 AMD와 손잡았나…테슬라 로보택시와 한판승부 - 머니네버슬립",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kS1c4YUxxb0NKX0RDSy1rdzQ2RzhOOUNWeVhPWm1kTWVCNjMyVE1hUEo2bmk3dmVxWC1iNGIyVWpfcHJHWm42WTNhS3N3Wlp6S0RTdHFCUEFqSkxMWTFGa2Noay0xbk1mRTQwWFFKYnhEeDTSAXdBVV95cUxNdEJlM1VXM1BRZC0xVGhhV2Q5ME9acmNmal9SNk1GWDBQNUkyRjdTNTNZaXU2MHZsMlVPUmdITEZFZmRzM2MxZnJZMTdFWXlVZlNzNmtXak43TnpHWEpfRldSMFE4UlRnWnhValVSTWhBRFk0dFFWQQ?oc=5",
-      "date": "2026-12-02 18:00",
-      "company": "AMD",
-      "source": "머니네버슬립"
-    },
-    {
-      "title": "삼성 반도체 호황, 협력사 ‘온도차’…“공동연구 등 온기 나눠야” - 아시아투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlZHUtMzhsSHVzXy1SSGtiSlVuZnk2TFVLa0QyNzhZc3lPcTVkR2VuQjZpam5uSFBidVFqV2x0c3k4TWJ2UVVpclBlOXFRaFFwd2dkX1dCV3RoZEpGeWdvc0J1WXEwQXE3MXoyLQ?oc=5",
-      "date": "2026-12-02 17:56",
-      "company": "",
-      "source": "아시아투데이"
-    },
-    {
-      "title": "삼성 반도체 호황, 협력사 ‘온도차’…“공동연구 등 온기 나눠야” - 아시아투데이",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JODU0aTBDTzc2V2lUTFd0OWNlXzVKTGtRQ0w2blN5RVJhbHZ4aUhrbHExQmpjVlFXRVM4Wmd0MWwxMXFHb05kNFNtTGdHUGtBQktERTNLbnNZQ3paZW9TWnAyaGZmUG4xS2FTTzhn?oc=5",
-      "date": "2026-12-02 17:56",
-      "company": "",
-      "source": "아시아투데이"
-    },
-    {
-      "title": "수조원대 증설에도 못 따라가는 수요…반도체 기판 장기 호황 예고 - 아주경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xQUJDbGRUdHE2TG9SZGNzeDdiWl90ZTMtdWx5SWNFTXcxUDNod0JIVWRpUVdIbE1YYXp4YmpmLTJhS21wMkFlLXR1UUVGTU5rbEFWTHRTSkpwd9IBWEFVX3lxTE9GaV94Z2l3RjlfaGZrVEZkbFBGWUtWQVRrTk9uQU1KcU5jdEQtZi00VFBkeWpMamdZY21qUGZfajZwVk9heW9NS2M5VFpQdzZqbm5sODRpc1I?oc=5",
-      "date": "2026-12-02 17:47",
-      "company": "",
-      "source": "아주경제"
-    },
-    {
-      "title": "OCI, SK실트론에 2034년까지 반도체 핵심 소재 납품 : 8065억 장기계약 체결로 소재 사업 역량 확보 - 허프포스트코리아",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OWENPX0hjNHJpajZSYUF2a3Z1M3pHcUtyQWt4RWxmaHdmY2xieGhUaElhZ0RaWTV3VHRFM05fUV9iLVBOOHowVTg0M2RGQWY4MzNsbFdqVQ?oc=5",
-      "date": "2026-12-02 17:40",
-      "company": "SK실트론",
-      "source": "허프포스트코리아"
-    },
-    {
-      "title": "OCI, SK실트론과 8065억 반도체용 폴리실리콘 공급계약 - 파이낸셜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wSjFSMjE0RVhMQzUwNU0xbW9zNUdWdWNRUV9hLTRaNUJGeWN3eUxVOTJITGc3dTRMTHRNZHJpXzhaemx4MGJoRDF3dmduaG00cUk0SWcxSVhtQQ?oc=5",
-      "date": "2026-12-02 17:31",
-      "company": "SK실트론",
-      "source": "파이낸셜뉴스"
-    },
-    {
-      "title": "OCI, SK실트론과 8065억 규모 폴리실리콘 공급 계약…2034년까지 협력 연장 - 팝콘뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WZTVEX2p4SDVVM2t5WlZyNmI5dFlKX25IREdlcjFIVzUzcTJFS2hXQW9ZX3Q5OEsxOVNRUkZVQy1FUVNjaXVjQ1dQeUtvaG93R2ZHT0d1OEZhbTZJZ2l2dzFKdXBoVHRMckZYcktn0gFyQVVfeXFMTTZLTlpjN2ZDbVJVbEU1amdTTlBQREVWZjdxUXdTZkhSekphVGRaWjRfTTZfOFUwekY5ajJ3R2liRWRfckdObjVQZ2ZUcnlDOTJzMkRQcE13UjdXeXpxM2pkVlpWVF93a0hVOUNsem56RUxR?oc=5",
-      "date": "2026-12-02 17:30",
-      "company": "SK실트론",
-      "source": "팝콘뉴스"
-    },
-    {
-      "title": "외상값 2000억에도 설비투자 강행…한미반도체, 현금흐름 악화에 한화세미텍·글로벌 장비사까지 ‘이중고’ - 뉴스퀘스트",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QVlM3QU9XR2ZVWkpqeHBzNmN6OE5uY0cwYnc2VHFKcjBDN294ZktOS0VjOWNSdUJqbEM3TkhJZ3ZRQUlBVWttRTZMdFRBRkx2MF9hSVRMX3MtNWdwb2h0ZVVCaXQ1cXdrRzJ1cEpoTQ?oc=5",
-      "date": "2026-12-02 17:16",
-      "company": "한미반도체",
-      "source": "뉴스퀘스트"
-    },
-    {
-      "title": "대신증권 \"AI가 끌어올린 한국 수출…한미반도체·HD현대일렉트릭까지 수혜 기대\" - 핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00WGhFcDZIa1huUWVwSXVLTllqb04xMzFBYVFaSU5YMjZqbWhxOFhEd3NWWWxVZVpjYVlqTlA0SDJHRFBCTFNRMGgwOUlrbFFoUUxFRVRVcWk3VlZCWXZCeTZZbmlDVExiQ21uMW1Qc0Q5aUE?oc=5",
-      "date": "2026-12-02 17:11",
-      "company": "한미반도체",
-      "source": "핀포인트뉴스"
-    },
-    {
-      "title": "OCI, SK실트론과 8000억원 규모 폴리실리콘 LTA 체결 - 디일렉",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SdFdCYWtSanNwZFR0amVUY2RsTEV5QXktbnoyMHBlR2hlcVFBeTh6UG50U0dOUWttanpXUGlCTDV4bjQ4WU9XZURmWGdObENzd1BPY1JYcVktZGFNa0JwNDhVdURoZw?oc=5",
-      "date": "2026-12-02 17:08",
-      "company": "SK실트론",
-      "source": "디일렉"
-    },
-    {
-      "title": "곽동신 한미반도체 회장, 회사 주식 100억원 매수 - 디일렉",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fZnp3bHoxOFB4TElfbDAzQlFRYTJJaGZuQ2cxbnNJeEx1VFAyYmxFczVmeU9uREtOcTl1Ui1WTm96bHpPWi0wQzFMMXNjQVk0WmVScDVFcnRsV2QxUkVzZF9iTGNlQQ?oc=5",
-      "date": "2026-12-02 17:07",
-      "company": "한미반도체",
-      "source": "디일렉"
-    },
-    {
-      "title": "OCI, SK실트론에 2029년부터 6년간 반도체용 폴리실리콘 공급 - 뉴스웨이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhMXBCcV8wUUhYdDU0RU9iUDNNMUpfVUNMM1FjTWFrSUxzczhacGtDT1pBU2kyYkIyNThoWTYwaXNiTjBKX2ljRTVQMjdraXpTZHRDOXVDV19mY29yc0YwWUdtOE1LbFZHVFE?oc=5",
-      "date": "2026-12-02 17:07",
-      "company": "SK실트론",
-      "source": "뉴스웨이"
-    },
-    {
-      "title": "OCI, SK실트론에 8065억원 규모 폴리실리콘 공급 - 이뉴스투데이",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15MzFZeWY1bTlkc05wZENuYTNBTm5PWFRwUW02U3ludG1ZQXZfQVB5UFptejJ3aGJFZ3Z3RlRoNjQzd0JFS2tzeHBYbW9aTUVKeEt5TVVCU1V0UmtVVy0ySzhrOVpzUE0wLXVqek1hTWfSAXRBVV95cUxNb3Z6WkYwMUhKR3J5Q0VpdlZrX0kyelVqdzB2QWM2cVJVcTNUOWFOc2kyTkk4ZXN5RnIzdEhoWWlNRHZhNXNWXzFBMHhXNGF4MGdSYlk5MkxWbXlWQ1NIeDFVVnJUMi1FM3VBenl6YnEwQ1pmWg?oc=5",
-      "date": "2026-12-02 17:05",
-      "company": "SK실트론",
-      "source": "이뉴스투데이"
-    },
-    {
-      "title": "곽동신 한미반도체 회장, 새 공장 2곳 가동 앞두고 100억 추가 매수 - Daum",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQN1VjZVFzVEtoN2ItemtTalVrNzQ0UTIzNUlRZ2dJeEVrU25fTGV0WXNoOXJsbGJDMVJheDZ5M19CaW5KMjBoQmlkQy05RlI1a3FaTUN6TDd5ZzRaVVl6TTdQeDFSR2lQUUE?oc=5",
-      "date": "2026-12-02 17:01",
-      "company": "한미반도체",
-      "source": "Daum"
-    },
-    {
-      "title": "마이크론 주가 $731.58: 공급 계약 2031년 이후까지, 12월 9일 자사주 매입 - FinanceFeeds",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdEhHajNuZDg1ZVhNd2lxeGg1VDd5c2J4dEV4dkM5ZUdHZm1VcnpLNDBxT0ZPdUw2bFdDaUNqZFJ0SnpLUUV0NmY1bTB0SEx3bUVQMm1LYjF5WklDcUs0dHlleTZVaDd5bmVSV19TUWJDNXJjRnctSjR6MC03ODI2YzVTZw?oc=5",
-      "date": "2026-12-02 17:00",
-      "company": "",
-      "source": "FinanceFeeds"
-    },
-    {
-      "title": "OCI, SK실트론과 8065억원 반도체 소재 공급계약 - 이지경제",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CTkt2RU03eVRIa1B5emh1R1MxQkRkdThMOU1lQmJYbzlMYTF0bFBuRzhzTkFGVnE4dW9JNG1NTHA0Y0hqRTZRTW9FYUJhd1FUVXl6WU0xby14MXdiSHhQU2ViSjRLUklVY19ETHVR?oc=5",
-      "date": "2026-12-02 16:59",
-      "company": "SK실트론",
-      "source": "이지경제"
-    },
-    {
-      "title": "[코스피 지수선물 옵션] 효성중공업·LS ELECTRIC 급등…전력기기 선물에 매수세 집중 - 핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZVXRhYmh6WVZ2UWhuVFBBcTBtRWtwVDg2R2hVdHc0X2tVdE5QRFRCdXpocFBVX19uN3RfVllpSXEzUm1tajZKZVZ4Z0xIckVkWmZlUncxd2NpT05DZUtXcDZGbTdTdVZYVHFhY2dMUWZlV1o5Ulhj0gF3QVVfeXFMTllVdGFiaHpZVnZRaG5UUEFxMG1Fa3BUODZHaFV0dzRfa1V0TlBEVEJ1emhwUFVfX243dF9WWWlJcTNSbW1qNkplVnhnTEhyRWRaZmVSdzF3Y2lPTkNlS1dwNkZtN1N1VlhUcWFjZ0xRZmVXWjlSWGM?oc=5",
-      "date": "2026-12-02 16:58",
-      "company": "",
-      "source": "핀포인트뉴스"
-    },
-    {
-      "title": "OCI, SK실트론과 8065억원 장기공급계약… 반도체 소재 사업 기반 강화 - 비즈트리뷴",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjQXZLTkh2X2V4N1VqRTRaUnoyZ18zMktnSTEyUUFxTFBiR3dkZGNZWjZ5SDJsWnVnOUgxcVlNTmxFUlc3Q2VMU3oxZ1I0b1BOYzdZTjZDamxXUjJPWVlYOW1TVmJHdXdpQ1pzVzBDOFE?oc=5",
-      "date": "2026-12-02 16:45",
-      "company": "SK실트론",
-      "source": "비즈트리뷴"
-    },
-    {
-      "title": "삼성전기 미국서 반도체 유리기판 핵심 특허 취득, 장덕현 2028년 양산 위해 평택에 설비투자 돌입 - 비즈니스포스트",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuRExOVmpsVFpFRXZMWWZjTzh4MG1qZDk1QTh6SVJVVGotc2hDMmVqYmNIMFpYT0cxX0pwTDRuYVlmeTdOWXRPUThhZmpEY0UzLWlTeEV2SkljQWpDMHdWSEQ4M1RnZUJCaTZZYkZtUlV4dTA?oc=5",
-      "date": "2026-12-02 16:43",
-      "company": "삼성전기",
-      "source": "비즈니스포스트"
-    },
-    {
-      "title": "OCI, SK실트론과 8065억 폴리실리콘 공급계약 外 - 톱데일리",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Gc3hzMUgtSHVTcXdUVjVJSXR3RFVKWXRRUTJXMXlkYzFzb294bVZyRHZ0aVdRZEVjckh2NzZwMjQ1LXJwelI0b0kyN3hka3BV?oc=5",
-      "date": "2026-12-02 16:42",
-      "company": "SK실트론",
-      "source": "톱데일리"
-    },
-    {
-      "title": "삼성전기 5거래일 연속 상승에도 100만 원 탈환 실패 - CNews",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FU3l5bzhOTWZ2M1Z5a3J5MENzd3FWS1Y2djJjakN2d1lqRTBLRWpvUWVXbUtaX2VvdkF3YTJyT0hYbUM4OEtiUV9QTHhKQ3JmUFY5MzN3Z3dHX1U0Rjk4bjZpQjFla0hxaF9sc2h6a0tmZw?oc=5",
-      "date": "2026-12-02 16:40",
-      "company": "삼성전기",
-      "source": "CNews"
-    },
-    {
-      "title": "OCI, SK실트론에 `8065억원 규모` 반도체용 폴리실리콘 공급 - 디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aNHZudDVMelBZejk1OEQwbGRnOGRZTmhGZTNCU1JaaVotTUVmd1FhY0dXM2JlTEJfYUtpSURvZzVPWmFidFFJaTRMaGFHTkIwcmNiTG1SVmpMQVdRRktsV3JFbTE?oc=5",
-      "date": "2026-12-02 16:38",
-      "company": "SK실트론",
-      "source": "디지털데일리"
-    },
-    {
-      "title": "OCI, SK실트론과 8065억원 규모 폴리실리콘 공급계약 - 브릿지경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Gb29seW1ZYTlraVdLQXJ6QkQ2MTVMVFh4MF95STRZbkNqOHNKNVdlbFBaVXFLdHVkb250dUR2bHEtbG5jLUlfbnVBWkRKemRNU0sySzhOUWJmUQ?oc=5",
-      "date": "2026-12-02 16:35",
-      "company": "SK실트론",
-      "source": "브릿지경제"
     }
   ],
   "jobs": [
@@ -3310,22 +3310,22 @@
       "date": "2026-12-04"
     },
     {
-      "id": "asml-J-00359099",
+      "id": "asml-J-00359320",
       "collector": "asml",
       "company": "ASML 코리아",
-      "title": "Senior Compliance & Control Officer, Asia Procure-to-Pay Vendor Operations",
-      "url": "https://www.asml.com/en/careers/find-your-job/senior-compliance-control-officer-asia-procure-to-pay-vendor-operations-j00359099",
+      "title": "CSCM CM DUV Specialist",
+      "url": "https://www.asml.com/en/careers/find-your-job/cscm-cm-duv-specialist-j00359320",
       "deadline": "",
       "postedDate": "2026-12-02",
       "applyStart": "",
-      "level": "경력",
-      "category": "Finance",
-      "location": "Hwasung, Korea",
+      "level": "신입",
+      "category": "Planning",
+      "location": "Icheon, Korea",
       "rolling": true,
-      "note": "경력 요건 10-15 years · 마감일 미표시",
+      "note": "경력 요건 0-1 year · 마감일 미표시",
       "source": "기업 공식 채용 공고",
       "dateBasis": "공고 등록일",
-      "firstSeen": "2026-12-03",
+      "firstSeen": "2026-12-02",
       "date": "2026-12-02"
     },
     {
@@ -3348,41 +3348,22 @@
       "date": "2026-12-02"
     },
     {
-      "id": "asml-J-00360084",
+      "id": "asml-J-00359099",
       "collector": "asml",
       "company": "ASML 코리아",
-      "title": "[Cymer Pyeongtaek Factory] Logistics Specialist",
-      "url": "https://www.asml.com/en/careers/find-your-job/cymer-pyeongtaek-factory-logistics-specialist-j00360084",
+      "title": "Senior Compliance & Control Officer, Asia Procure-to-Pay Vendor Operations",
+      "url": "https://www.asml.com/en/careers/find-your-job/senior-compliance-control-officer-asia-procure-to-pay-vendor-operations-j00359099",
       "deadline": "",
       "postedDate": "2026-12-02",
       "applyStart": "",
       "level": "경력",
-      "category": "Sourcing and Supply Chain Management",
-      "location": "Pyeong-Taek, Korea",
+      "category": "Finance",
+      "location": "Hwasung, Korea",
       "rolling": true,
       "note": "경력 요건 10-15 years · 마감일 미표시",
       "source": "기업 공식 채용 공고",
       "dateBasis": "공고 등록일",
       "firstSeen": "2026-12-03",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "asml-J-00359320",
-      "collector": "asml",
-      "company": "ASML 코리아",
-      "title": "CSCM CM DUV Specialist",
-      "url": "https://www.asml.com/en/careers/find-your-job/cscm-cm-duv-specialist-j00359320",
-      "deadline": "",
-      "postedDate": "2026-12-02",
-      "applyStart": "",
-      "level": "신입",
-      "category": "Planning",
-      "location": "Icheon, Korea",
-      "rolling": true,
-      "note": "경력 요건 0-1 year · 마감일 미표시",
-      "source": "기업 공식 채용 공고",
-      "dateBasis": "공고 등록일",
-      "firstSeen": "2026-12-02",
       "date": "2026-12-02"
     },
     {
@@ -3418,6 +3399,25 @@
       "location": "Hwasung, Korea",
       "rolling": true,
       "note": "경력 요건 4-9 years · 마감일 미표시",
+      "source": "기업 공식 채용 공고",
+      "dateBasis": "공고 등록일",
+      "firstSeen": "2026-12-03",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "asml-J-00360084",
+      "collector": "asml",
+      "company": "ASML 코리아",
+      "title": "[Cymer Pyeongtaek Factory] Logistics Specialist",
+      "url": "https://www.asml.com/en/careers/find-your-job/cymer-pyeongtaek-factory-logistics-specialist-j00360084",
+      "deadline": "",
+      "postedDate": "2026-12-02",
+      "applyStart": "",
+      "level": "경력",
+      "category": "Sourcing and Supply Chain Management",
+      "location": "Pyeong-Taek, Korea",
+      "rolling": true,
+      "note": "경력 요건 10-15 years · 마감일 미표시",
       "source": "기업 공식 채용 공고",
       "dateBasis": "공고 등록일",
       "firstSeen": "2026-12-03",
@@ -3690,42 +3690,23 @@
       "date": "2026-11-19"
     },
     {
-      "id": "asml-J-00358339",
+      "id": "asml-J-00354264",
       "collector": "asml",
       "company": "ASML 코리아",
-      "title": "PO Operation ( 1Year Contract)",
-      "url": "https://www.asml.com/en/careers/find-your-job/po-operation-1year-contract-j00358339",
+      "title": "Regional Lead Asia, Accounts Receivable & Cash performance",
+      "url": "https://www.asml.com/en/careers/find-your-job/regional-lead-asia-accounts-receivable-cash-performance-j00354264",
       "deadline": "",
-      "postedDate": "2026-11-19",
+      "postedDate": "2026-11-11",
       "applyStart": "",
-      "level": "신입",
-      "category": "Human Resources",
+      "level": "경력",
+      "category": "Finance",
       "location": "Hwasung, Korea",
       "rolling": true,
-      "note": "경력 요건 0-1 year · 마감일 미표시",
+      "note": "경력 요건 10-15 years · 마감일 미표시",
       "source": "기업 공식 채용 공고",
       "dateBasis": "공고 등록일",
-      "firstSeen": "2026-11-19",
-      "date": "2026-11-19"
-    },
-    {
-      "id": "asml-J-00358338",
-      "collector": "asml",
-      "company": "ASML 코리아",
-      "title": "KR/JP Operation",
-      "url": "https://www.asml.com/en/careers/find-your-job/krjp-operation-j00358338",
-      "deadline": "",
-      "postedDate": "2026-11-19",
-      "applyStart": "",
-      "level": "신입",
-      "category": "Human Resources",
-      "location": "Hwasung, Korea",
-      "rolling": true,
-      "note": "경력 요건 0-1 year · 마감일 미표시",
-      "source": "기업 공식 채용 공고",
-      "dateBasis": "공고 등록일",
-      "firstSeen": "2026-11-19",
-      "date": "2026-11-19"
+      "firstSeen": "2026-11-03",
+      "date": "2026-11-11"
     },
     {
       "id": "asml-J-00347976",
@@ -3744,25 +3725,6 @@
       "source": "기업 공식 채용 공고",
       "dateBasis": "공고 등록일",
       "firstSeen": "2026-11-11",
-      "date": "2026-11-11"
-    },
-    {
-      "id": "asml-J-00354264",
-      "collector": "asml",
-      "company": "ASML 코리아",
-      "title": "Regional Lead Asia, Accounts Receivable & Cash performance",
-      "url": "https://www.asml.com/en/careers/find-your-job/regional-lead-asia-accounts-receivable-cash-performance-j00354264",
-      "deadline": "",
-      "postedDate": "2026-11-11",
-      "applyStart": "",
-      "level": "경력",
-      "category": "Finance",
-      "location": "Hwasung, Korea",
-      "rolling": true,
-      "note": "경력 요건 10-15 years · 마감일 미표시",
-      "source": "기업 공식 채용 공고",
-      "dateBasis": "공고 등록일",
-      "firstSeen": "2026-11-03",
       "date": "2026-11-11"
     },
     {
@@ -4011,6 +3973,25 @@
       "dateBasis": "수집 확인일",
       "firstSeen": "2026-11-24",
       "date": "2026-11-24"
+    },
+    {
+      "id": "lam-1099556924612",
+      "collector": "lam",
+      "company": "램리서치 코리아",
+      "title": "KTC Next-Gen Process Engineer 4",
+      "url": "https://careers.lamresearch.com/careers/job/1099556924612",
+      "deadline": "",
+      "postedDate": "2026-12-05",
+      "applyStart": "",
+      "level": "미분류",
+      "category": "Process Engineering",
+      "location": "KR-Yongin-03 (3259)",
+      "rolling": true,
+      "note": "마감일 미표시(상시 모집)",
+      "source": "기업 공식 채용 공고",
+      "dateBasis": "공고 등록일",
+      "firstSeen": "2026-12-05",
+      "date": "2026-12-05"
     },
     {
       "id": "lam-1099557376985",
@@ -5058,25 +5039,6 @@
       "date": "2026-12-04"
     },
     {
-      "id": "amat-790315002826",
-      "collector": "amat",
-      "company": "어플라이드머티어리얼즈 코리아",
-      "title": "Field Service Engineer III (C3) - N. Phoenix, AZ.",
-      "url": "https://careers.appliedmaterials.com/careers/job/790315002826",
-      "deadline": "",
-      "postedDate": "2026-12-03",
-      "applyStart": "",
-      "level": "미분류",
-      "category": "Customer Service & Support",
-      "location": "Phoenix,AZ, Hwaseong-Castle,KOR, Jinan,CHN, Kitakami,JPN, Hangzhou,CHN, Guangzhou,CHN, Penang,MYS, Yongin-Namsa,KOR, Chuzhou,CHN, Imari,JPN, Quanzhou,CHN, Xianyang,CHN, Yamanashi,JPN, Putian,CHN, Xiaogan,CHN, Toufen City, TWN, Seoul,KOR, Ordos City,CHN, Haneda,JPN, Kawasaki,JPN, Xiamen,CHN, Chengdu,CHN, Kunshan,CHN, Paju,KOR, Nanjing,CHN, Gumi,KOR, Chitose,JPN, Chongqing,CHN, Icheon-Gwango,KOR, Hwaseong-Lucestar,KOR, ChunAn,KOR, CheongJu,KOR, Nagasaki,JPN, Bundang,KOR, Yokohama,JPN (inactive), Hefei,CHN, Yokkaichi,JPN, Tokyo,JPN, Pyeongtaek-Mokok,KOR, Hwaseong-Ehwa,KOR, Tachikawa,JPN, Shonai,JPN, Kaohsiung,TWN, Sendai,JPN, Osaka,JPN, Yixing,CHN, Oita,JPN, Nagoya,JPN, Naka,JPN, Icheon-Godam,KOR, Kyoto,JPN, Kumamoto,JPN, Kameyama,JPN, Hiroshima,JPN, Himeji,JPN, Mianyang,CHN, Kamimashiki,JPN, Kanazawa,JPN, Hokuriku,JPN, Nishi Tokyo,JPN, Osan,KOR, Huzhou,CHN, Ningbo,CHN, Taichung,TWN, Tainan,TWN, Linkou,TWN, Hukou,TWN, Qingdao,CHN, Hsinchu,TWN, Zhuzhou,CHN, Guany-in,TWN, Huai'an,CHN, Singapore,SGP, Pyeongtaek-NF Summit,KOR, Changsha,CHN, Xi'an,CHN, Wuxi,CHN, Wuhan,CHN, Tianjin,CHN, Suzhou,CHN, Shenzhen,CHN, Shanghai,CHN, Nanchang,CHN, Langfang,CHN, Hong Kong,CHN, Beijing,CHN, Nomi,JPN, Shaoxing,CHN",
-      "rolling": true,
-      "note": "마감일 미표시(상시 모집)",
-      "source": "기업 공식 채용 공고",
-      "dateBasis": "공고 등록일",
-      "firstSeen": "2026-11-03",
-      "date": "2026-12-03"
-    },
-    {
       "id": "amat-790319835602",
       "collector": "amat",
       "company": "어플라이드머티어리얼즈 코리아",
@@ -5096,23 +5058,23 @@
       "date": "2026-12-03"
     },
     {
-      "id": "amat-790317683942",
+      "id": "amat-790315002826",
       "collector": "amat",
       "company": "어플라이드머티어리얼즈 코리아",
-      "title": "Display Supplier Engineer",
-      "url": "https://careers.appliedmaterials.com/careers/job/790317683942",
+      "title": "Field Service Engineer III (C3) - N. Phoenix, AZ.",
+      "url": "https://careers.appliedmaterials.com/careers/job/790315002826",
       "deadline": "",
-      "postedDate": "2026-12-01",
+      "postedDate": "2026-12-03",
       "applyStart": "",
       "level": "미분류",
-      "category": "Engineering",
-      "location": "Pyeongtaek-Mokok,KOR",
+      "category": "Customer Service & Support",
+      "location": "Phoenix,AZ, Hwaseong-Castle,KOR, Jinan,CHN, Kitakami,JPN, Hangzhou,CHN, Guangzhou,CHN, Penang,MYS, Yongin-Namsa,KOR, Chuzhou,CHN, Imari,JPN, Quanzhou,CHN, Xianyang,CHN, Yamanashi,JPN, Putian,CHN, Xiaogan,CHN, Toufen City, TWN, Seoul,KOR, Ordos City,CHN, Haneda,JPN, Kawasaki,JPN, Xiamen,CHN, Chengdu,CHN, Kunshan,CHN, Paju,KOR, Nanjing,CHN, Gumi,KOR, Chitose,JPN, Chongqing,CHN, Icheon-Gwango,KOR, Hwaseong-Lucestar,KOR, ChunAn,KOR, CheongJu,KOR, Nagasaki,JPN, Bundang,KOR, Yokohama,JPN (inactive), Hefei,CHN, Yokkaichi,JPN, Tokyo,JPN, Pyeongtaek-Mokok,KOR, Hwaseong-Ehwa,KOR, Tachikawa,JPN, Shonai,JPN, Kaohsiung,TWN, Sendai,JPN, Osaka,JPN, Yixing,CHN, Oita,JPN, Nagoya,JPN, Naka,JPN, Icheon-Godam,KOR, Kyoto,JPN, Kumamoto,JPN, Kameyama,JPN, Hiroshima,JPN, Himeji,JPN, Mianyang,CHN, Kamimashiki,JPN, Kanazawa,JPN, Hokuriku,JPN, Nishi Tokyo,JPN, Osan,KOR, Huzhou,CHN, Ningbo,CHN, Taichung,TWN, Tainan,TWN, Linkou,TWN, Hukou,TWN, Qingdao,CHN, Hsinchu,TWN, Zhuzhou,CHN, Guany-in,TWN, Huai'an,CHN, Singapore,SGP, Pyeongtaek-NF Summit,KOR, Changsha,CHN, Xi'an,CHN, Wuxi,CHN, Wuhan,CHN, Tianjin,CHN, Suzhou,CHN, Shenzhen,CHN, Shanghai,CHN, Nanchang,CHN, Langfang,CHN, Hong Kong,CHN, Beijing,CHN, Nomi,JPN, Shaoxing,CHN",
       "rolling": true,
       "note": "마감일 미표시(상시 모집)",
       "source": "기업 공식 채용 공고",
       "dateBasis": "공고 등록일",
       "firstSeen": "2026-11-03",
-      "date": "2026-12-01"
+      "date": "2026-12-03"
     },
     {
       "id": "amat-790319796476",
@@ -5131,6 +5093,25 @@
       "source": "기업 공식 채용 공고",
       "dateBasis": "공고 등록일",
       "firstSeen": "2026-12-01",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "amat-790317683942",
+      "collector": "amat",
+      "company": "어플라이드머티어리얼즈 코리아",
+      "title": "Display Supplier Engineer",
+      "url": "https://careers.appliedmaterials.com/careers/job/790317683942",
+      "deadline": "",
+      "postedDate": "2026-12-01",
+      "applyStart": "",
+      "level": "미분류",
+      "category": "Engineering",
+      "location": "Pyeongtaek-Mokok,KOR",
+      "rolling": true,
+      "note": "마감일 미표시(상시 모집)",
+      "source": "기업 공식 채용 공고",
+      "dateBasis": "공고 등록일",
+      "firstSeen": "2026-11-03",
       "date": "2026-12-01"
     },
     {
@@ -5229,25 +5210,6 @@
       "date": "2026-11-26"
     },
     {
-      "id": "amat-790319711649",
-      "collector": "amat",
-      "company": "어플라이드머티어리얼즈 코리아",
-      "title": "MDP Process Support Engineer",
-      "url": "https://careers.appliedmaterials.com/careers/job/790319711649",
-      "deadline": "",
-      "postedDate": "2026-11-24",
-      "applyStart": "",
-      "level": "미분류",
-      "category": "Engineering",
-      "location": "Hwaseong-Lucestar,KOR",
-      "rolling": true,
-      "note": "마감일 미표시(상시 모집)",
-      "source": "기업 공식 채용 공고",
-      "dateBasis": "공고 등록일",
-      "firstSeen": "2026-11-24",
-      "date": "2026-11-24"
-    },
-    {
       "id": "amat-790319664111",
       "collector": "amat",
       "company": "어플라이드머티어리얼즈 코리아",
@@ -5264,6 +5226,25 @@
       "source": "기업 공식 채용 공고",
       "dateBasis": "공고 등록일",
       "firstSeen": "2026-11-23",
+      "date": "2026-11-24"
+    },
+    {
+      "id": "amat-790319711649",
+      "collector": "amat",
+      "company": "어플라이드머티어리얼즈 코리아",
+      "title": "MDP Process Support Engineer",
+      "url": "https://careers.appliedmaterials.com/careers/job/790319711649",
+      "deadline": "",
+      "postedDate": "2026-11-24",
+      "applyStart": "",
+      "level": "미분류",
+      "category": "Engineering",
+      "location": "Hwaseong-Lucestar,KOR",
+      "rolling": true,
+      "note": "마감일 미표시(상시 모집)",
+      "source": "기업 공식 채용 공고",
+      "dateBasis": "공고 등록일",
+      "firstSeen": "2026-11-24",
       "date": "2026-11-24"
     },
     {
@@ -5590,25 +5571,6 @@
       "date": "2026-10-29"
     },
     {
-      "id": "amat-790319089905",
-      "collector": "amat",
-      "company": "어플라이드머티어리얼즈 코리아",
-      "title": "DLT Technical Product Support(TPS) Engineer",
-      "url": "https://careers.appliedmaterials.com/careers/job/790319089905",
-      "deadline": "",
-      "postedDate": "2026-10-28",
-      "applyStart": "",
-      "level": "미분류",
-      "category": "Engineering",
-      "location": "ChunAn,KOR",
-      "rolling": true,
-      "note": "마감일 미표시(상시 모집)",
-      "source": "기업 공식 채용 공고",
-      "dateBasis": "공고 등록일",
-      "firstSeen": "2026-11-03",
-      "date": "2026-10-28"
-    },
-    {
       "id": "amat-790316062984",
       "collector": "amat",
       "company": "어플라이드머티어리얼즈 코리아",
@@ -5628,6 +5590,25 @@
       "date": "2026-10-28"
     },
     {
+      "id": "amat-790319089905",
+      "collector": "amat",
+      "company": "어플라이드머티어리얼즈 코리아",
+      "title": "DLT Technical Product Support(TPS) Engineer",
+      "url": "https://careers.appliedmaterials.com/careers/job/790319089905",
+      "deadline": "",
+      "postedDate": "2026-10-28",
+      "applyStart": "",
+      "level": "미분류",
+      "category": "Engineering",
+      "location": "ChunAn,KOR",
+      "rolling": true,
+      "note": "마감일 미표시(상시 모집)",
+      "source": "기업 공식 채용 공고",
+      "dateBasis": "공고 등록일",
+      "firstSeen": "2026-11-03",
+      "date": "2026-10-28"
+    },
+    {
       "id": "amat-790318679727",
       "collector": "amat",
       "company": "어플라이드머티어리얼즈 코리아",
@@ -5639,25 +5620,6 @@
       "level": "미분류",
       "category": "Customer Service & Support",
       "location": "Pyeongtaek-NF Summit,KOR",
-      "rolling": true,
-      "note": "마감일 미표시(상시 모집)",
-      "source": "기업 공식 채용 공고",
-      "dateBasis": "공고 등록일",
-      "firstSeen": "2026-11-03",
-      "date": "2026-10-27"
-    },
-    {
-      "id": "amat-790316576093",
-      "collector": "amat",
-      "company": "어플라이드머티어리얼즈 코리아",
-      "title": "Senior Member of Technical Staff (Advanced Packaging Pathfinding)",
-      "url": "https://careers.appliedmaterials.com/careers/job/790316576093",
-      "deadline": "",
-      "postedDate": "2026-10-27",
-      "applyStart": "",
-      "level": "경력",
-      "category": "Engineering",
-      "location": "Singapore,SGP, Tainan,TWN, Boise,ID, Bundang,KOR, Santa Clara,CA, Rehovot,ISR, Heimstetten,DEU",
       "rolling": true,
       "note": "마감일 미표시(상시 모집)",
       "source": "기업 공식 채용 공고",
@@ -5696,6 +5658,25 @@
       "level": "미분류",
       "category": "Customer Service & Support",
       "location": "ChunAn,KOR",
+      "rolling": true,
+      "note": "마감일 미표시(상시 모집)",
+      "source": "기업 공식 채용 공고",
+      "dateBasis": "공고 등록일",
+      "firstSeen": "2026-11-03",
+      "date": "2026-10-27"
+    },
+    {
+      "id": "amat-790316576093",
+      "collector": "amat",
+      "company": "어플라이드머티어리얼즈 코리아",
+      "title": "Senior Member of Technical Staff (Advanced Packaging Pathfinding)",
+      "url": "https://careers.appliedmaterials.com/careers/job/790316576093",
+      "deadline": "",
+      "postedDate": "2026-10-27",
+      "applyStart": "",
+      "level": "경력",
+      "category": "Engineering",
+      "location": "Singapore,SGP, Tainan,TWN, Boise,ID, Bundang,KOR, Santa Clara,CA, Rehovot,ISR, Heimstetten,DEU",
       "rolling": true,
       "note": "마감일 미표시(상시 모집)",
       "source": "기업 공식 채용 공고",
@@ -5818,11 +5799,11 @@
       "date": "2026-10-20"
     },
     {
-      "id": "amat-790318970458",
+      "id": "amat-790318970101",
       "collector": "amat",
       "company": "어플라이드머티어리얼즈 코리아",
-      "title": "SRP(R&D) Customer Engineer",
-      "url": "https://careers.appliedmaterials.com/careers/job/790318970458",
+      "title": "DDP Customer Support Technician",
+      "url": "https://careers.appliedmaterials.com/careers/job/790318970101",
       "deadline": "",
       "postedDate": "2026-10-20",
       "applyStart": "",
@@ -5837,11 +5818,11 @@
       "date": "2026-10-20"
     },
     {
-      "id": "amat-790318970101",
+      "id": "amat-790318970458",
       "collector": "amat",
       "company": "어플라이드머티어리얼즈 코리아",
-      "title": "DDP Customer Support Technician",
-      "url": "https://careers.appliedmaterials.com/careers/job/790318970101",
+      "title": "SRP(R&D) Customer Engineer",
+      "url": "https://careers.appliedmaterials.com/careers/job/790318970458",
       "deadline": "",
       "postedDate": "2026-10-20",
       "applyStart": "",
@@ -5875,25 +5856,6 @@
       "date": "2026-10-20"
     },
     {
-      "id": "amat-790318971181",
-      "collector": "amat",
-      "company": "어플라이드머티어리얼즈 코리아",
-      "title": "CMP Customer Engineer",
-      "url": "https://careers.appliedmaterials.com/careers/job/790318971181",
-      "deadline": "",
-      "postedDate": "2026-10-19",
-      "applyStart": "",
-      "level": "미분류",
-      "category": "Customer Service & Support",
-      "location": "Pyeongtaek-NF Summit,KOR",
-      "rolling": true,
-      "note": "마감일 미표시(상시 모집)",
-      "source": "기업 공식 채용 공고",
-      "dateBasis": "공고 등록일",
-      "firstSeen": "2026-11-03",
-      "date": "2026-10-19"
-    },
-    {
       "id": "amat-790319014774",
       "collector": "amat",
       "company": "어플라이드머티어리얼즈 코리아",
@@ -5905,6 +5867,25 @@
       "level": "미분류",
       "category": "Fulfillmnt",
       "location": "Hwaseong-Lucestar,KOR",
+      "rolling": true,
+      "note": "마감일 미표시(상시 모집)",
+      "source": "기업 공식 채용 공고",
+      "dateBasis": "공고 등록일",
+      "firstSeen": "2026-11-03",
+      "date": "2026-10-19"
+    },
+    {
+      "id": "amat-790318971181",
+      "collector": "amat",
+      "company": "어플라이드머티어리얼즈 코리아",
+      "title": "CMP Customer Engineer",
+      "url": "https://careers.appliedmaterials.com/careers/job/790318971181",
+      "deadline": "",
+      "postedDate": "2026-10-19",
+      "applyStart": "",
+      "level": "미분류",
+      "category": "Customer Service & Support",
+      "location": "Pyeongtaek-NF Summit,KOR",
       "rolling": true,
       "note": "마감일 미표시(상시 모집)",
       "source": "기업 공식 채용 공고",
@@ -6217,25 +6198,6 @@
       "date": "2026-09-03"
     },
     {
-      "id": "amat-790318275977",
-      "collector": "amat",
-      "company": "어플라이드머티어리얼즈 코리아",
-      "title": "EHS Manager, Safety Engineer",
-      "url": "https://careers.appliedmaterials.com/careers/job/790318275977",
-      "deadline": "",
-      "postedDate": "2026-09-02",
-      "applyStart": "",
-      "level": "미분류",
-      "category": "EH&S",
-      "location": "Hwaseong-Castle,KOR",
-      "rolling": true,
-      "note": "마감일 미표시(상시 모집)",
-      "source": "기업 공식 채용 공고",
-      "dateBasis": "공고 등록일",
-      "firstSeen": "2026-11-03",
-      "date": "2026-09-02"
-    },
-    {
       "id": "amat-790318314238",
       "collector": "amat",
       "company": "어플라이드머티어리얼즈 코리아",
@@ -6255,25 +6217,6 @@
       "date": "2026-09-02"
     },
     {
-      "id": "amat-790318241958",
-      "collector": "amat",
-      "company": "어플라이드머티어리얼즈 코리아",
-      "title": "Field Quality Engineer",
-      "url": "https://careers.appliedmaterials.com/careers/job/790318241958",
-      "deadline": "",
-      "postedDate": "2026-09-02",
-      "applyStart": "",
-      "level": "미분류",
-      "category": "Quality",
-      "location": "Hwaseong-Lucestar,KOR, Pyeongtaek-NF Summit,KOR",
-      "rolling": true,
-      "note": "마감일 미표시(상시 모집)",
-      "source": "기업 공식 채용 공고",
-      "dateBasis": "공고 등록일",
-      "firstSeen": "2026-11-03",
-      "date": "2026-09-02"
-    },
-    {
       "id": "amat-790318314248",
       "collector": "amat",
       "company": "어플라이드머티어리얼즈 코리아",
@@ -6285,6 +6228,44 @@
       "level": "미분류",
       "category": "Customer Service & Support",
       "location": "CheongJu,KOR",
+      "rolling": true,
+      "note": "마감일 미표시(상시 모집)",
+      "source": "기업 공식 채용 공고",
+      "dateBasis": "공고 등록일",
+      "firstSeen": "2026-11-03",
+      "date": "2026-09-02"
+    },
+    {
+      "id": "amat-790318275977",
+      "collector": "amat",
+      "company": "어플라이드머티어리얼즈 코리아",
+      "title": "EHS Manager, Safety Engineer",
+      "url": "https://careers.appliedmaterials.com/careers/job/790318275977",
+      "deadline": "",
+      "postedDate": "2026-09-02",
+      "applyStart": "",
+      "level": "미분류",
+      "category": "EH&S",
+      "location": "Hwaseong-Castle,KOR",
+      "rolling": true,
+      "note": "마감일 미표시(상시 모집)",
+      "source": "기업 공식 채용 공고",
+      "dateBasis": "공고 등록일",
+      "firstSeen": "2026-11-03",
+      "date": "2026-09-02"
+    },
+    {
+      "id": "amat-790318241958",
+      "collector": "amat",
+      "company": "어플라이드머티어리얼즈 코리아",
+      "title": "Field Quality Engineer",
+      "url": "https://careers.appliedmaterials.com/careers/job/790318241958",
+      "deadline": "",
+      "postedDate": "2026-09-02",
+      "applyStart": "",
+      "level": "미분류",
+      "category": "Quality",
+      "location": "Hwaseong-Lucestar,KOR, Pyeongtaek-NF Summit,KOR",
       "rolling": true,
       "note": "마감일 미표시(상시 모집)",
       "source": "기업 공식 채용 공고",
@@ -6597,53 +6578,53 @@
       "date": "2025-09-10"
     }
   ],
-  "startedAt": "2026-12-05T02:49:04+09:00",
+  "startedAt": "2026-12-05T11:49:31+09:00",
   "collectors": {
     "tel": {
       "label": "도쿄일렉트론코리아",
       "status": "ok",
       "error": "",
-      "checkedAt": "2026-12-05T02:49:25+09:00",
+      "checkedAt": "2026-12-05T11:49:50+09:00",
       "count": 2,
-      "lastOk": "2026-12-05T02:49:25+09:00"
+      "lastOk": "2026-12-05T11:49:50+09:00"
     },
     "asml": {
       "label": "ASML 코리아",
       "status": "ok",
       "error": "",
-      "checkedAt": "2026-12-05T02:49:25+09:00",
-      "count": 31,
-      "lastOk": "2026-12-05T02:49:25+09:00"
+      "checkedAt": "2026-12-05T11:49:50+09:00",
+      "count": 29,
+      "lastOk": "2026-12-05T11:49:50+09:00"
     },
     "samsung": {
       "label": "삼성전자 DS·삼성전기",
       "status": "ok",
       "error": "",
-      "checkedAt": "2026-12-05T02:49:25+09:00",
+      "checkedAt": "2026-12-05T11:49:50+09:00",
       "count": 1,
-      "lastOk": "2026-12-05T02:49:25+09:00"
+      "lastOk": "2026-12-05T11:49:50+09:00"
     },
     "skcareers": {
       "label": "SK하이닉스·실트론·키파운드리 등 (SK그룹 채용)",
       "status": "ok",
       "error": "",
-      "checkedAt": "2026-12-05T02:49:25+09:00",
+      "checkedAt": "2026-12-05T11:49:50+09:00",
       "count": 8,
-      "lastOk": "2026-12-05T02:49:25+09:00"
+      "lastOk": "2026-12-05T11:49:50+09:00"
     },
     "hynix_hub": {
       "label": "SK하이닉스 인재허브",
       "status": "ok",
       "error": "",
-      "checkedAt": "2026-12-05T02:49:25+09:00",
+      "checkedAt": "2026-12-05T11:49:50+09:00",
       "count": 1,
-      "lastOk": "2026-12-05T02:49:25+09:00"
+      "lastOk": "2026-12-05T11:49:50+09:00"
     },
     "dbhitek": {
       "label": "DB하이텍",
       "status": "error",
       "error": "URLError: <urlopen error timed out>",
-      "checkedAt": "2026-12-05T02:49:25+09:00",
+      "checkedAt": "2026-12-05T11:49:50+09:00",
       "count": 0,
       "lastOk": "2026-11-23T00:41:14+09:00"
     },
@@ -6651,29 +6632,29 @@
       "label": "램리서치 코리아",
       "status": "ok",
       "error": "",
-      "checkedAt": "2026-12-05T02:49:25+09:00",
-      "count": 54,
-      "lastOk": "2026-12-05T02:49:25+09:00"
+      "checkedAt": "2026-12-05T11:49:50+09:00",
+      "count": 55,
+      "lastOk": "2026-12-05T11:49:50+09:00"
     },
     "amat": {
       "label": "어플라이드머티어리얼즈 코리아",
       "status": "ok",
       "error": "",
-      "checkedAt": "2026-12-05T02:49:25+09:00",
+      "checkedAt": "2026-12-05T11:49:50+09:00",
       "count": 82,
-      "lastOk": "2026-12-05T02:49:25+09:00"
+      "lastOk": "2026-12-05T11:49:50+09:00"
     },
     "kla": {
       "label": "KLA 코리아",
       "status": "error",
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "checkedAt": "2026-12-05T02:49:25+09:00",
+      "checkedAt": "2026-12-05T11:49:50+09:00",
       "count": 39,
       "lastOk": "2026-12-01T14:37:38+09:00"
     }
   },
   "careerWatch": {
-    "checkedAt": "2026-12-05T02:51:27+09:00",
+    "checkedAt": "2026-12-05T11:51:53+09:00",
     "total": 26,
     "ok": 6,
     "jsOnly": 1,
@@ -6696,7 +6677,7 @@
         "id": "extra70",
         "name": "Micron",
         "url": "https://careers.micron.com/",
-        "changedAt": "2026-12-05T02:51:27+09:00"
+        "changedAt": "2026-12-05T11:51:53+09:00"
       },
       {
         "id": "extra71",
@@ -6708,7 +6689,7 @@
         "id": "extra73",
         "name": "Qualcomm",
         "url": "https://careers.qualcomm.com/",
-        "changedAt": "2026-12-05T02:51:27+09:00"
+        "changedAt": "2026-12-05T11:51:53+09:00"
       },
       {
         "id": "extra78",
@@ -6738,18 +6719,18 @@
         "id": "extra98",
         "name": "Synopsys",
         "url": "https://www.synopsys.com/careers.html",
-        "changedAt": "2026-12-05T02:51:27+09:00"
+        "changedAt": "2026-12-05T11:51:53+09:00"
       },
       {
         "id": "extra100",
         "name": "Arm",
         "url": "https://careers.arm.com/",
-        "changedAt": "2026-12-05T02:51:27+09:00"
+        "changedAt": "2026-12-05T11:51:53+09:00"
       }
     ]
   },
-  "jobCount": 218,
-  "lastAttempt": "2026-12-05T02:53:34+09:00",
+  "jobCount": 217,
+  "lastAttempt": "2026-12-05T11:53:23+09:00",
   "errors": [
     "고용24 API 키 없음 — 실제 채용공고 수집 비활성",
     "DB하이텍 수집 실패 — URLError: <urlopen error timed out>",
