@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '5 3,9,15,21 * * *'   # UTC 기준 = 한국시간 12:05, 18:05, 00:05, 06:05
   workflow_dispatch:               # Actions 탭에서 「Run workflow」로 수동 실행 가능
+    inputs:
+      test_kakao:
+        description: '카톡 테스트 알림만 보내기 (수집 안 함)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -29,17 +34,37 @@ jobs:
           playwright install --with-deps chromium
         continue-on-error: true      # 실패해도 나머지 수집은 계속
 
+      - name: 카톡 테스트 알림 (수동 실행에서 체크했을 때만)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.test_kakao }}
+        env:
+          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
+          KAKAO_REFRESH_TOKEN: ${{ secrets.KAKAO_REFRESH_TOKEN }}
+          KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
+        run: python cloud_notify.py --test
+
       - name: 수집 실행
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.test_kakao) }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # 선택: 없으면 AI 분석만 건너뜀
           TZ: Asia/Seoul
         run: python updater.py --force
 
+      - name: 카톡 알림 (Secret 이 없으면 건너뜀)
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.test_kakao) }}
+        env:
+          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
+          KAKAO_REFRESH_TOKEN: ${{ secrets.KAKAO_REFRESH_TOKEN }}
+          KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
+          SEMIHUB_PROFILE: ${{ secrets.SEMIHUB_PROFILE }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TZ: Asia/Seoul
+        run: python cloud_notify.py
+
       - name: 결과 저장(커밋)
         run: |
           git config user.name  "semihub-bot"
           git config user.email "semihub-bot@users.noreply.github.com"
-          git add live.json news_archive.json news_state.json career_watch.json
+          git add live.json news_archive.json news_state.json career_watch.json cloud_notify_state.json 2>/dev/null || git add live.json news_archive.json news_state.json career_watch.json
           if git diff --cached --quiet; then
             echo "변경 없음"
           else
