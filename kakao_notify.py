@@ -110,26 +110,20 @@ def _jid(j):
     return str(j.get('id') or j.get('url') or '')
 
 
-def build_message(new_jobs, changed):
-    lines = []
-    if new_jobs:
-        lines.append('[SEMI-HUB] 새 공고 %d건' % len(new_jobs))
-    if changed:
-        lines.append('채용페이지 변경: ' + ', '.join(c.get('name') or '' for c in changed[:4]) + (' 외 %d곳' % (len(changed) - 4) if len(changed) > 4 else ''))
+def build_message(new_jobs, changed, today=None):
+    """새 공고·채용페이지 변경을 구분선·블록 형태로 만든다 (200자 제한 안)."""
+    import kakao_fmt as kf
     if not new_jobs and not changed:
         return ''
+    foot = ''
+    if changed:
+        names = [kf.clip(c.get('name') or '', 12) for c in changed[:3]]
+        foot = '\n'.join([kf.icon('page') + '채용 페이지 변경', '  ' + ', '.join(names) + (' 외 %d곳' % (len(changed) - 3) if len(changed) > 3 else '')])
     if not new_jobs:
-        lines.insert(0, '[SEMI-HUB]')
-    shown = 0
-    for j in new_jobs:
-        dl = j.get('deadline') or ('상시' if j.get('rolling') else '')
-        line = '· %s %s%s' % (j.get('company', ''), (j.get('title') or '')[:24], (' ~' + dl[5:] if dl[:2] == '20' else (' ' + dl if dl else '')))
-        if len('\n'.join(lines + [line])) > MAX_TEXT - 14:
-            break
-        lines.append(line); shown += 1
-    if len(new_jobs) > shown:
-        lines.append('외 %d건 · 앱에서 확인' % (len(new_jobs) - shown))
-    return '\n'.join(lines)
+        return kf.head('page', '채용 페이지 변경') + '\n' + '\n'.join('▪ ' + kf.clip(c.get('name') or '', 20) for c in changed[:5]) + (('\n외 %d곳 · 앱에서 확인' % (len(changed) - 5)) if len(changed) > 5 else '')
+    blocks = [kf.job_block(j, today) for j in new_jobs]
+    msg, _ = kf.fit(kf.head('job', '새 공고 %d건' % len(new_jobs)), blocks, reserve=(len(foot) + 2 if foot else 0))
+    return msg + ('\n\n' + foot if foot else '')
 
 
 def notify_updates(jobs, watch_summary, state_path=STATE, sender=None, config_path=CONFIG, token_path=TOKEN,
@@ -156,7 +150,7 @@ def notify_updates(jobs, watch_summary, state_path=STATE, sender=None, config_pa
             new = [j for j in new if pn.match_job(j, prof)]
     new.sort(key=lambda j: (0 if j.get('collector') else 1, j.get('deadline') or '9999'))
     changed = [] if first else [c for c in (watch_summary or {}).get('changed', []) if '%s@%s' % (c.get('id'), c.get('changedAt')) not in seen_ch]
-    msg = build_message(new, changed)
+    msg = build_message(new, changed, today)
     if msg:
         link = new[0].get('url') if len(new) == 1 and not changed else None
         sender(msg, link)  # 실패하면 예외 → 상태를 저장하지 않아 다음 실행에서 다시 시도
@@ -207,11 +201,11 @@ def _cli():
         s = input('주소 또는 code: ').strip()
         code = urllib.parse.parse_qs(urllib.parse.urlparse(s).query).get('code', [s])[0]
         exchange_code(code, cfg)
-        send('[SEMI-HUB] 카카오톡 알림이 연결되었습니다.')
+        send(__import__('kakao_fmt').notice('ok', '카톡 알림 연결 완료', '새 공고와 일정을 이 채팅으로 알려 드려요.'))
         print('연결 완료. 카톡 "나와의 채팅"을 확인하세요.')
         return 0
     if cmd == 'test':
-        send('[SEMI-HUB] 테스트 알림입니다.')
+        send(__import__('kakao_fmt').notice('ok', '테스트 알림', '이 모양으로 알림이 도착해요.'))
         print('전송했습니다.')
         return 0
     print('사용법: python kakao_notify.py auth | test')

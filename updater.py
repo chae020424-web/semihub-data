@@ -145,6 +145,12 @@ def _recent(ts,hours=None):
 
 def notify_now(current):
     """새 공고·일정·뉴스 카톡 알림 (갱신 직후, 또는 GitHub 에서 최신 데이터를 받은 직후)."""
+    try:
+        import sync_remote
+        if sync_remote.cloud_notify_on():
+            print('[SEMI-HUB] 카톡은 GitHub(클라우드)가 보내도록 설정되어 노트북 발송은 건너뜁니다.'); return
+    except ImportError:
+        pass
     from news_engine import ARCHIVE as _ARC, load_json as _lj
     _news=(_lj(_ARC,[]) or [])+(_lj(Path(__file__).resolve().parent/'tech-news.json',[]) or [])
     from kakao_notify import notify_updates

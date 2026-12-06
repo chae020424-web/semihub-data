@@ -138,13 +138,10 @@ def dday_alerts(user, today, seen=()):
 def dday_message(items):
     if not items:
         return ''
-    lines = ['[SEMI-HUB] 일정 알림']
-    for _, t in items:
-        if len('\n'.join(lines + [t])) > MAX_TEXT:
-            lines.append('외 %d건 · 앱에서 확인' % (len(items) - (len(lines) - 1)))
-            break
-        lines.append(t)
-    return '\n'.join(lines)
+    import kakao_fmt as kf
+    blocks = [['▪ ' + kf.clip(str(t).lstrip('· ').strip(), 34)] for _, t in items]
+    msg, _ = kf.fit(kf.head('sched', '일정 알림 %d건' % len(items)), blocks, gap=False)
+    return msg
 
 
 def news_digest(news, p, today, limit=3, days=3):
@@ -162,15 +159,12 @@ def news_digest(news, p, today, limit=3, days=3):
     top = [x[2] for x in scored[:limit]]
     if not top:
         return '', []
-    lines = ['[SEMI-HUB] 내 관심 뉴스 %d건' % len(scored)]
-    for n in top:
-        line = '· ' + str(n.get('title') or '')[:42]
-        if len('\n'.join(lines + [line])) > MAX_TEXT - 12:
-            break
-        lines.append(line)
-    if len(scored) > len(lines) - 1:
-        lines.append('앱에서 전체 보기')
-    return '\n'.join(lines), [str(n.get('id') or n.get('url') or n.get('title')) for n in top]
+    import kakao_fmt as kf
+    blocks = [['▪ ' + kf.clip(n.get('title'), 38)] for n in top]
+    msg, shown = kf.fit(kf.head('news', '내 관심 뉴스 %d건' % len(scored)), blocks, more='', reserve=12, gap=False)
+    if len(scored) > shown:
+        msg += '\n앱에서 전체 보기'
+    return msg, [str(n.get('id') or n.get('url') or n.get('title')) for n in top]
 
 
 def preview(user, news, jobs, today=None, roles=None, companies=None):

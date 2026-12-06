@@ -30,6 +30,16 @@ def configured():
     return settings() is not None
 
 
+def cloud_notify_on():
+    """remote_config.json 에 "cloud_notify": true 가 있으면 카톡은 GitHub 가 보낸다 → 노트북은 중복 발송을 하지 않는다."""
+    if os.environ.get('SEMIHUB_CLOUD_NOTIFY', '').strip() in ('1', 'true', 'yes'):
+        return True
+    try:
+        return bool(json.loads(CONFIG.read_text(encoding='utf-8')).get('cloud_notify'))
+    except (OSError, ValueError, AttributeError):
+        return False
+
+
 def _url(cfg, name):
     base = os.environ.get('SEMIHUB_REMOTE_BASE') or 'https://raw.githubusercontent.com/%s/%s/' % (cfg['repo'], cfg['branch'])
     return base.rstrip('/') + '/' + name
