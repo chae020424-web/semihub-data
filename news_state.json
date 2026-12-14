@@ -675,10 +675,10 @@
   ],
   "totalBackfillTasks": 672,
   "remainingBackfillTasks": 0,
-  "lastAttempt": "2026-12-13T18:01:01+09:00",
-  "lastSuccess": "2026-12-13T18:01:01+09:00",
+  "lastAttempt": "2026-12-14T09:41:53+09:00",
+  "lastSuccess": "2026-12-14T09:41:53+09:00",
   "articleCount": 12000,
-  "newArticles": 88,
+  "newArticles": 144,
   "errors": [],
   "ai": {
     "ai": 0,
