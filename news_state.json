@@ -675,11 +675,13 @@
   ],
   "totalBackfillTasks": 672,
   "remainingBackfillTasks": 0,
-  "lastAttempt": "2026-12-15T03:49:22+09:00",
-  "lastSuccess": "2026-12-15T03:49:22+09:00",
+  "lastAttempt": "2026-12-16T00:21:24+09:00",
+  "lastSuccess": "2026-12-16T00:21:24+09:00",
   "articleCount": 12000,
-  "newArticles": 196,
-  "errors": [],
+  "newArticles": 345,
+  "errors": [
+    "direct-1: HTTPError"
+  ],
   "ai": {
     "ai": 0,
     "reason": "무료 AI 키 미설정 — 모든 기사에 규칙 기반 기초 기술 설명 적용"
