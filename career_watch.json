@@ -1,7 +1,7 @@
 {
  "amkor": {
   "url": "https://amkor.com/kr/careers/",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "error": "",
   "len": 1413,
   "status": "ok",
@@ -10,17 +10,17 @@
  },
  "extra17": {
   "url": "https://www.yccorp.com/kr/recruit/recruit03.php",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "error": "",
   "len": 1326,
-  "status": "changed",
+  "status": "ok",
   "hash": "a87d30329428e5f073d18e34e49f042672ee40b8",
   "name": "와이씨",
   "changedAt": "2026-12-05T02:51:27+09:00"
  },
  "extra66": {
   "url": "https://careers.tsmc.com/",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "status": "error",
   "error": "HTTPError",
   "name": "TSMC",
@@ -29,7 +29,7 @@
  },
  "extra68": {
   "url": "https://gf.com/careers/",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "error": "",
   "len": 6680,
   "status": "changed",
@@ -39,26 +39,26 @@
  },
  "extra69": {
   "url": "https://jobs.intel.com/",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
-  "status": "js_only",
-  "error": "",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
+  "status": "error",
+  "error": "HTTPError",
   "name": "Intel",
   "len": 0,
   "hash": "afb26fd9105da314ff1a28e0a2fb0aac7dc103ab"
  },
  "extra70": {
   "url": "https://careers.micron.com/",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "error": "",
-  "len": 163079,
+  "len": 163078,
   "status": "changed",
-  "hash": "b7e7c582e5ee89ad1a2ae1840d6b654ecf5edc7b",
+  "hash": "678443df20bbf5147ff4a57356f42d80f6c0538c",
   "name": "Micron",
-  "changedAt": "2026-12-18T09:21:48+09:00"
+  "changedAt": "2026-12-19T04:38:03+09:00"
  },
  "extra71": {
   "url": "https://www.nvidia.com/en-us/about-nvidia/careers/",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "error": "",
   "len": 24233,
   "status": "changed",
@@ -68,7 +68,7 @@
  },
  "extra72": {
   "url": "https://careers.amd.com/",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "error": "URLError",
   "len": 1224,
   "status": "error",
@@ -77,34 +77,34 @@
  },
  "extra73": {
   "url": "https://careers.qualcomm.com/",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "error": "",
-  "len": 178049,
+  "len": 178048,
   "status": "changed",
-  "hash": "ed6806a8e89421dfa2604df43fb72704f3b9f1c5",
+  "hash": "9ef105bd5c92c10b4e213401cfe437b4b35ef688",
   "name": "Qualcomm",
-  "changedAt": "2026-12-18T09:21:48+09:00"
+  "changedAt": "2026-12-19T04:38:03+09:00"
  },
  "extra74": {
   "url": "https://careers.broadcom.com/",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "status": "error",
   "error": "URLError",
   "name": "Broadcom"
  },
  "extra75": {
   "url": "https://www.marvell.com/company/careers.html",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "error": "",
-  "len": 7849,
-  "status": "ok",
-  "hash": "ce0dd74536bc91e488627f569ef8b204e78cabe1",
+  "len": 8818,
+  "status": "changed",
+  "hash": "43d1af2622dc16fe5f27d136ab56f96ff1d20546",
   "name": "Marvell",
-  "changedAt": "2026-11-21T06:45:16+09:00"
+  "changedAt": "2026-12-19T04:38:03+09:00"
  },
  "extra76": {
   "url": "https://careers.ti.com/",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "error": "",
   "len": 17,
   "status": "js_only",
@@ -112,7 +112,7 @@
  },
  "extra77": {
   "url": "https://www.analog.com/en/about-adi/careers.html",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "error": "",
   "len": 4070,
   "status": "ok",
@@ -122,7 +122,7 @@
  },
  "extra78": {
   "url": "https://www.onsemi.com/careers",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "error": "",
   "len": 9014,
   "status": "changed",
@@ -132,17 +132,17 @@
  },
  "extra79": {
   "url": "https://www.infineon.com/cms/en/careers/",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "status": "changed",
   "error": "",
   "name": "Infineon",
-  "len": 63109,
-  "hash": "e9dc462c6adfd6ba9b22acc84cf049e8932453db",
-  "changedAt": "2026-12-18T04:40:14+09:00"
+  "len": 63067,
+  "hash": "444afb0934960bc57ebfa74eb16aeb9ac49a4a8f",
+  "changedAt": "2026-12-19T04:38:03+09:00"
  },
  "extra80": {
   "url": "https://www.nxp.com/company/about-nxp/careers:CAREERS",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "error": "",
   "len": 5984,
   "status": "ok",
@@ -152,7 +152,7 @@
  },
  "extra81": {
   "url": "https://www.st.com/content/st_com/en/about/careers.html",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "error": "",
   "len": 9018,
   "status": "ok",
@@ -162,34 +162,34 @@
  },
  "extra82": {
   "url": "https://www.renesas.com/us/en/about/careers",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "status": "changed",
   "error": "",
   "name": "Renesas",
-  "len": 6998,
-  "hash": "b7adb54297001f122f6fb983c6de11cd6fdf5818",
-  "changedAt": "2026-12-18T09:21:48+09:00"
+  "len": 7010,
+  "hash": "691adfad2d61c1dd3832254d5e0e4b83a8744673",
+  "changedAt": "2026-12-19T04:38:03+09:00"
  },
  "extra85": {
   "url": "https://careers.mediatek.com/",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "status": "error",
   "error": "HTTPError",
   "name": "MediaTek"
  },
  "extra91": {
   "url": "https://www.advantest.com/careers/",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "error": "",
-  "len": 6935,
+  "len": 6925,
   "status": "changed",
-  "hash": "782ea78f3adb4c34d154941013d89e75638415a3",
+  "hash": "823bf37fd219a652fe143236e7bd40bae87f6ef7",
   "name": "Advantest",
-  "changedAt": "2026-12-17T18:29:52+09:00"
+  "changedAt": "2026-12-19T04:38:03+09:00"
  },
  "extra92": {
   "url": "https://www.teradyne.com/careers/",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "error": "",
   "len": 4014,
   "status": "ok",
@@ -199,7 +199,7 @@
  },
  "extra95": {
   "url": "https://www.asm.com/careers",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "error": "",
   "len": 5023,
   "status": "ok",
@@ -208,17 +208,17 @@
  },
  "extra98": {
   "url": "https://www.synopsys.com/careers.html",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "error": "",
-  "len": 2948,
+  "len": 3182,
   "status": "changed",
-  "hash": "046658df0ff75815793768ce0a0fc2ebf9b63538",
+  "hash": "790ef6ed9d416c689769122ad3a651e35c5b78ea",
   "name": "Synopsys",
-  "changedAt": "2026-12-18T09:21:48+09:00"
+  "changedAt": "2026-12-19T04:38:03+09:00"
  },
  "extra99": {
   "url": "https://www.cadence.com/en_US/home/company/careers.html",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "error": "HTTPError",
   "len": 15649,
   "status": "error",
@@ -227,17 +227,17 @@
  },
  "extra100": {
   "url": "https://careers.arm.com/",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "error": "",
-  "len": 7894,
+  "len": 8091,
   "status": "changed",
-  "hash": "d544b640b2e537319f43f8df1c71388125084882",
+  "hash": "fa74b19d5813cc6a5f1ce1527dac4fa09dbe73d9",
   "name": "Arm",
-  "changedAt": "2026-12-18T04:40:14+09:00"
+  "changedAt": "2026-12-19T04:38:03+09:00"
  },
  "extra102": {
   "url": "https://amkor.com/careers/",
-  "checkedAt": "2026-12-18T09:21:48+09:00",
+  "checkedAt": "2026-12-19T04:38:03+09:00",
   "error": "",
   "len": 2107,
   "status": "ok",
